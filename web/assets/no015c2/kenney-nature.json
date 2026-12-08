@@ -1,0 +1,98 @@
+[
+  {
+    "file": "web/assets/no015c2/kenney/nature-kit/flower-reda.glb",
+    "source": "https://github.com/Hidencod/tge-assets/blob/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/flower-reda.glb",
+    "author": "Kenney",
+    "license": "CC0-1.0",
+    "license_url": "https://kenney.nl/assets/nature-kit",
+    "bytes": 7104,
+    "git_blob_sha": "89495cb808c26764598a5aff812848ea4054154a",
+    "triangles": 76,
+    "inspection": "GLB structure/accessors only",
+    "adoption": "staged_not_integrated"
+  },
+  {
+    "file": "web/assets/no015c2/kenney/nature-kit/flower-yellowa.glb",
+    "source": "https://github.com/Hidencod/tge-assets/blob/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/flower-yellowa.glb",
+    "author": "Kenney",
+    "license": "CC0-1.0",
+    "license_url": "https://kenney.nl/assets/nature-kit",
+    "bytes": 7120,
+    "git_blob_sha": "06814b253dff2ad88eedce03f6f2bff1cbdbb688",
+    "triangles": 76,
+    "inspection": "GLB structure/accessors only",
+    "adoption": "staged_not_integrated"
+  },
+  {
+    "file": "web/assets/no015c2/kenney/nature-kit/flower-purplea.glb",
+    "source": "https://github.com/Hidencod/tge-assets/blob/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/flower-purplea.glb",
+    "author": "Kenney",
+    "license": "CC0-1.0",
+    "license_url": "https://kenney.nl/assets/nature-kit",
+    "bytes": 7112,
+    "git_blob_sha": "e9148ac575e064b7233241c71ca3cdadbdb9cfa9",
+    "triangles": 76,
+    "inspection": "GLB structure/accessors only",
+    "adoption": "staged_not_integrated"
+  },
+  {
+    "file": "web/assets/no015c2/kenney/nature-kit/grass-leafslarge.glb",
+    "source": "https://github.com/Hidencod/tge-assets/blob/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/grass-leafslarge.glb",
+    "author": "Kenney",
+    "license": "CC0-1.0",
+    "license_url": "https://kenney.nl/assets/nature-kit",
+    "bytes": 13988,
+    "git_blob_sha": "662b40110f7f45ae508632dce3e8f69e45bd27a9",
+    "triangles": 144,
+    "inspection": "GLB structure/accessors only",
+    "adoption": "staged_not_integrated"
+  },
+  {
+    "file": "web/assets/no015c2/kenney/nature-kit/plant-bushdetailed.glb",
+    "source": "https://github.com/Hidencod/tge-assets/blob/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/plant-bushdetailed.glb",
+    "author": "Kenney",
+    "license": "CC0-1.0",
+    "license_url": "https://kenney.nl/assets/nature-kit",
+    "bytes": 10172,
+    "git_blob_sha": "77b9ff8e77d4b0d7a39918c5edb52629a0ea01db",
+    "triangles": 104,
+    "inspection": "GLB structure/accessors only",
+    "adoption": "staged_not_integrated"
+  },
+  {
+    "file": "web/assets/no015c2/kenney/nature-kit/tree-palmshort.glb",
+    "source": "https://github.com/Hidencod/tge-assets/blob/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/tree-palmshort.glb",
+    "author": "Kenney",
+    "license": "CC0-1.0",
+    "license_url": "https://kenney.nl/assets/nature-kit",
+    "bytes": 15596,
+    "git_blob_sha": "845c63a4df9563f0c499d6858af63e01bd19e50f",
+    "triangles": 190,
+    "inspection": "GLB structure/accessors only",
+    "adoption": "staged_not_integrated"
+  },
+  {
+    "file": "web/assets/no015c2/kenney/nature-kit/tree-tall.glb",
+    "source": "https://github.com/Hidencod/tge-assets/blob/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/tree-tall.glb",
+    "author": "Kenney",
+    "license": "CC0-1.0",
+    "license_url": "https://kenney.nl/assets/nature-kit",
+    "bytes": 7000,
+    "git_blob_sha": "183c2bd2b4f8fdaaceb94523bcb233132307287f",
+    "triangles": 72,
+    "inspection": "GLB structure/accessors only",
+    "adoption": "staged_not_integrated"
+  },
+  {
+    "file": "web/assets/no015c2/kenney/nature-kit/rock-largea.glb",
+    "source": "https://github.com/Hidencod/tge-assets/blob/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/rock-largea.glb",
+    "author": "Kenney",
+    "license": "CC0-1.0",
+    "license_url": "https://kenney.nl/assets/nature-kit",
+    "bytes": 7552,
+    "git_blob_sha": "3df13f56ceaa9da68e02a55e60a6961a33499d42",
+    "triangles": 80,
+    "inspection": "GLB structure/accessors only",
+    "adoption": "staged_not_integrated"
+  }
+]

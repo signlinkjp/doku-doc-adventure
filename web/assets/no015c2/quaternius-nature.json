@@ -1,0 +1,98 @@
+[
+  {
+    "file": "web/assets/no015c2/quaternius/nature_pack/Plant_1.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/blob/e47a86cdc6a7c57ea8c8e515602953da2e24c50e/public/glb/nature_pack/Plant_1.glb",
+    "author": "Quaternius",
+    "license": "CC0-1.0",
+    "license_url": "https://quaternius.com/packs/ultimatenature.html",
+    "bytes": 18416,
+    "git_blob_sha": "021644a35acc74bea4c2de457f6f094940327872",
+    "triangles": 295,
+    "inspection": "GLB structure/accessors only",
+    "adoption": "staged_not_integrated"
+  },
+  {
+    "file": "web/assets/no015c2/quaternius/nature_pack/Plant_2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/blob/e47a86cdc6a7c57ea8c8e515602953da2e24c50e/public/glb/nature_pack/Plant_2.glb",
+    "author": "Quaternius",
+    "license": "CC0-1.0",
+    "license_url": "https://quaternius.com/packs/ultimatenature.html",
+    "bytes": 16040,
+    "git_blob_sha": "b693392dc53c654d80c7b9f11a50264a1e64c1d2",
+    "triangles": 218,
+    "inspection": "GLB structure/accessors only",
+    "adoption": "staged_not_integrated"
+  },
+  {
+    "file": "web/assets/no015c2/quaternius/nature_pack/Plant_3.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/blob/e47a86cdc6a7c57ea8c8e515602953da2e24c50e/public/glb/nature_pack/Plant_3.glb",
+    "author": "Quaternius",
+    "license": "CC0-1.0",
+    "license_url": "https://quaternius.com/packs/ultimatenature.html",
+    "bytes": 34872,
+    "git_blob_sha": "8014c77f46a0533f9a9ae6a2bf2414b68c65ccf3",
+    "triangles": 600,
+    "inspection": "GLB structure/accessors only",
+    "adoption": "staged_not_integrated"
+  },
+  {
+    "file": "web/assets/no015c2/quaternius/nature_pack/Plant_4.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/blob/e47a86cdc6a7c57ea8c8e515602953da2e24c50e/public/glb/nature_pack/Plant_4.glb",
+    "author": "Quaternius",
+    "license": "CC0-1.0",
+    "license_url": "https://quaternius.com/packs/ultimatenature.html",
+    "bytes": 29152,
+    "git_blob_sha": "5b5b00e6d5a206529b5710fadf2416e00aba7242",
+    "triangles": 512,
+    "inspection": "GLB structure/accessors only",
+    "adoption": "staged_not_integrated"
+  },
+  {
+    "file": "web/assets/no015c2/quaternius/nature_pack/Plant_5.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/blob/e47a86cdc6a7c57ea8c8e515602953da2e24c50e/public/glb/nature_pack/Plant_5.glb",
+    "author": "Quaternius",
+    "license": "CC0-1.0",
+    "license_url": "https://quaternius.com/packs/ultimatenature.html",
+    "bytes": 36992,
+    "git_blob_sha": "713258e45d30e51739d4180398dd87774fe82bf1",
+    "triangles": 620,
+    "inspection": "GLB structure/accessors only",
+    "adoption": "staged_not_integrated"
+  },
+  {
+    "file": "web/assets/no015c2/quaternius/nature_pack/Rock_Moss_1.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/blob/e47a86cdc6a7c57ea8c8e515602953da2e24c50e/public/glb/nature_pack/Rock_Moss_1.glb",
+    "author": "Quaternius",
+    "license": "CC0-1.0",
+    "license_url": "https://quaternius.com/packs/ultimatenature.html",
+    "bytes": 6560,
+    "git_blob_sha": "6416ffe51639c45249138b092f8292ec62c4db62",
+    "triangles": 70,
+    "inspection": "GLB structure/accessors only",
+    "adoption": "staged_not_integrated"
+  },
+  {
+    "file": "web/assets/no015c2/quaternius/nature_pack/Rock_Moss_2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/blob/e47a86cdc6a7c57ea8c8e515602953da2e24c50e/public/glb/nature_pack/Rock_Moss_2.glb",
+    "author": "Quaternius",
+    "license": "CC0-1.0",
+    "license_url": "https://quaternius.com/packs/ultimatenature.html",
+    "bytes": 7084,
+    "git_blob_sha": "06eb51cbf77f5bfcee35e6b979d79c533af8eab7",
+    "triangles": 78,
+    "inspection": "GLB structure/accessors only",
+    "adoption": "staged_not_integrated"
+  },
+  {
+    "file": "web/assets/no015c2/quaternius/nature_pack/Bush_1.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/blob/e47a86cdc6a7c57ea8c8e515602953da2e24c50e/public/glb/nature_pack/Bush_1.glb",
+    "author": "Quaternius",
+    "license": "CC0-1.0",
+    "license_url": "https://quaternius.com/packs/ultimatenature.html",
+    "bytes": 21348,
+    "git_blob_sha": "db58091cfc310c34b4ce0339fded9dbd01991e0e",
+    "triangles": 364,
+    "inspection": "GLB structure/accessors only",
+    "adoption": "staged_not_integrated"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "file": "web/assets/no015c2/kenney/city-kit-roads/road-intersection.glb",
+    "source": "https://github.com/Hidencod/tge-assets/blob/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/city-kit-roads/road-intersection.glb",
+    "author": "Kenney",
+    "license": "CC0-1.0",
+    "license_url": "https://kenney.nl/assets/city-kit-roads",
+    "bytes": 19348,
+    "git_blob_sha": "b48e5e355f93f070426468353f8fd75abeffdab3",
+    "triangles": 84,
+    "inspection": "GLB structure/accessors only",
+    "adoption": "staged_not_integrated"
+  },
+  {
+    "file": "web/assets/no015c2/kenney/city-kit-roads/light-square.glb",
+    "source": "https://github.com/Hidencod/tge-assets/blob/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/city-kit-roads/light-square.glb",
+    "author": "Kenney",
+    "license": "CC0-1.0",
+    "license_url": "https://kenney.nl/assets/city-kit-roads",
+    "bytes": 18444,
+    "git_blob_sha": "6ab94fd35afa21760581242a15be5252c59d0c66",
+    "triangles": 60,
+    "inspection": "GLB structure/accessors only",
+    "adoption": "staged_not_integrated"
+  },
+  {
+    "file": "web/assets/no015c2/kenney/city-kit-roads/electricity-wires.glb",
+    "source": "https://github.com/Hidencod/tge-assets/blob/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/city-kit-roads/electricity-wires.glb",
+    "author": "Kenney",
+    "license": "CC0-1.0",
+    "license_url": "https://kenney.nl/assets/city-kit-roads",
+    "bytes": 20408,
+    "git_blob_sha": "ddb30c122aceb1e394a4d0d85cd0e0b6b1b1240d",
+    "triangles": 72,
+    "inspection": "GLB structure/accessors only",
+    "adoption": "staged_not_integrated"
+  },
+  {
+    "file": "web/assets/no015c2/kenney/city-kit-suburban/fence-low.glb",
+    "source": "https://github.com/Hidencod/tge-assets/blob/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/city-kit-suburban/fence-low.glb",
+    "author": "Kenney",
+    "license": "CC0-1.0",
+    "license_url": "https://kenney.nl/assets/city-kit-suburban",
+    "bytes": 30356,
+    "git_blob_sha": "8882edfd66d0c24c1fbb3df85112800208bbf61c",
+    "triangles": 180,
+    "inspection": "GLB structure/accessors only",
+    "adoption": "staged_not_integrated"
+  },
+  {
+    "file": "web/assets/no015c2/kenney/nature-kit/rock-smallflatb.glb",
+    "source": "https://github.com/Hidencod/tge-assets/blob/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/rock-smallflatb.glb",
+    "author": "Kenney",
+    "license": "CC0-1.0",
+    "license_url": "https://kenney.nl/assets/nature-kit",
+    "bytes": 3056,
+    "git_blob_sha": "7bf6574e6f1d565f1997449c886861e85d423892",
+    "triangles": 16,
+    "inspection": "GLB structure/accessors only",
+    "adoption": "staged_not_integrated"
+  },
+  {
+    "file": "web/assets/no015c2/kenney/nature-kit/plant-bushsmall.glb",
+    "source": "https://github.com/Hidencod/tge-assets/blob/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/plant-bushsmall.glb",
+    "author": "Kenney",
+    "license": "CC0-1.0",
+    "license_url": "https://kenney.nl/assets/nature-kit",
+    "bytes": 3212,
+    "git_blob_sha": "de5e7840512f0ca9d465eab5bc7c078bf1d613b0",
+    "triangles": 16,
+    "inspection": "GLB structure/accessors only",
+    "adoption": "staged_not_integrated"
+  }
+]
