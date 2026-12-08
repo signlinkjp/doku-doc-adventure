@@ -1,0 +1,31 @@
+id	zone	name	en	icon	model	src	info	scene	hint
+onioko	sea	オニカサゴの仲間	Scorpionfish	🐟	stonefish	marine8	岩礁などで暮らす魚。棘に注意する。	岩の近くで同行者が魚の棘に触れて負傷しました。	魚を追わず、安全な場所から救助を頼もう。
+smallstone	sea	ヒメオニオコゼ	Small stonefish	🐟	stonefish	marine8	砂地などで見つかる魚。海底に不用意に手足を置かない。	砂地で同行者が足を負傷しました。	海底で原因を探すより、負傷者の安全を優先しよう。
+firecoral	sea	ミレポラサンゴ	Fire coral	🪸	coral	marine8	接触で刺激を生じることがある刺胞動物。	サンゴに触れた同行者が皮膚の痛みを訴えます。	サンゴを触らず、監視員に事故を伝えよう。
+worm	sea	ウミケムシの仲間	Bristle worm	🪱	worm	marine8	海底の石などの周囲にいる。素手で触れない。	同行者が海底の生物に触れ、手に痛みを感じています。	原因生物を捕まえる必要はないよ。
+hydroid	sea	シロガヤの仲間	Stinging hydroid	🪸	coral	marine8	岩礁などの付着生物。接触を避ける。	岩に触れた同行者が皮膚の異常を訴えます。	岩に付着する生物にも注意しよう。
+iramo	sea	イラモ	Stinging hydroid colony	🪸	coral	marine8	岩礁の刺胞動物。見た目だけで安全と判断しない。	岩礁を観察していた人が接触後に痛みを訴えます。	接触を続けず、救助へつなごう。
+lyngbya	beach	リングビア（有毒藻類）	Harmful cyanobacterial mats	🌿	algae	marine8	沖縄で発生が報告された有害な藻状の群体。	浅瀬で藻状のものに触れた人が皮膚の異常を訴えます。	発生情報や遊泳注意表示を確認しよう。
+hanabusa	sea	ハナブサイソギンチャク	Sea anemone	🪸	anemone	marine8	浅い海の砂底などで見られる。触らずに観察する。	浅い海で同行者が生物に触れて負傷しました。	見た目が花のようでも触らないことが大切。
+aconite	mainland	トリカブト類	Aconite	🌺	plant	plant8	食用と確認できない野草は採らない。	山菜を採った同行者が食後に体調不良を訴えます。	採取した場所や食事の情報を医療者に伝えよう。
+datura	mainland	チョウセンアサガオ類	Datura	🌺	plant	plant8	園芸植物は食用の作物と区別する。	家庭菜園の近くの植物を食べた人が体調を崩しました。	庭の植物でも食用とは限らないよ。
+lycoris	mainland	ヒガンバナ	Red spider lily	🌺	plant	plant8	観賞用の植物。食用の植物と混同しない。	花壇の植物を食べた可能性がある人がいます。	食べてよいと確認できない植物は口にしない。
+pokeweed	mainland	ヨウシュヤマゴボウ	American pokeweed	🌿	plant	plant8	野生植物を食用と決めつけない。	散策中に採った植物を食べた人が不調を訴えています。	残った食事や写真の情報を医療者へ伝えよう。
+waterhemlock	mainland	ドクゼリ	Water hemlock	🌿	plant	plant8	水辺の野草を外見だけで判断しない。	 水辺で採った野草を食べた人が体調を崩しました。	水辺の植物にも誤食の危険があるよ。
+omphalotus	mainland	カキシメジ	Poisonous Tricholoma	🍄	mushroom	natural8	野生キノコの食用判断には専門知識が必要。	採取したキノコの料理を食べた人が不調を訴えます。	同じ料理を他の人に提供しないようにしよう。
+amanita	mainland	ドクツルタケ	Destroying angel mushroom	🍄	mushroom	natural8	野生キノコには重い中毒を起こすものもある。	森で採った白いキノコを食べたとの相談がありました。	見た目や体調だけで安全とは判断しないでね。
+kaentake	mainland	カエンタケ	Poison fire coral fungus	🍄	mushroom	natural8	見慣れないキノコに触れたり食べたりしない。	同行者が見慣れないキノコに触れて不安を訴えます。	採取や接触を続けず専門家に相談しよう。
+puffer	beach	フグの自然毒	Pufferfish food hazard	🐟	puffer	natural8	自己判断による調理や食用判断をしない。	持ち帰った魚の料理を食べた人から体調不良の連絡です。	食事を中止し、医療への連絡を優先しよう。
+shellfood	beach	二枚貝の貝毒	Shellfish food hazard	🐚	shell	natural8	採捕規制や食品安全情報を守る。	採取した貝を食べたグループに体調不良が出ています。	採取場所と食事内容を医療者へ伝えよう。
+ciguatera	beach	シガテラ食中毒	Ciguatera food hazard	🐟	stonefish	natural8	地域の魚介類に関する安全情報を守る。	魚料理を食べた旅行者から体調不良の相談です。	魚の外見だけで食品の安全性は分からないよ。
+potato	mainland	ジャガイモの自然毒	Potato food hazard	🥔	food	plant8	発芽や緑化などに注意し、公的な食品安全情報を守る。	調理実習後に参加者が体調を崩しました。	使った食材の状態を確認して医療者に伝えよう。
+gourd	mainland	ユウガオの自然毒	Bottle gourd food hazard	🥒	food	plant8	食用でも食品安全上の注意が必要な場合がある。	家庭料理を食べた人が体調不良を訴えます。	同じ料理の提供を止め、医療へ相談しよう。
+bleach	town	漂白剤の事故	Bleach exposure	🧴	bottle	home8	製品表示に従い安全に保管する。	掃除中に家庭用品が目に入った人がいます。	製品表示を確認し、すぐに適切な救急対応につなごう。
+kerosene	town	灯油の誤飲	Kerosene ingestion accident	🧴	bottle	home8	飲料容器と区別し、専用容器で管理する。	保管していた液体を誤って口にした人がいます。	容器の情報を伝え、自己判断の処置は避けよう。
+soap	town	石けんの誤食	Soap ingestion accident	🧼	food	home8	子どもが手に取れる場所に置かない。	小さな子どもが洗面所の用品を口にしました。	製品と事故状況を確認することが大切だよ。
+shampoo	town	シャンプーの事故	Shampoo exposure	🧴	bottle	home8	子どもの手の届かない場所に保管する。	入浴中に用品が目に入り、痛みを訴える人がいます。	製品ごとの対応を専門家に確認しよう。
+cosmetic	town	化粧品の誤飲	Cosmetic ingestion accident	🧴	medicine	home8	食品とは別の場所に保管する。	化粧台の用品を子どもが口にした可能性があります。	どの製品か確かめ、中毒相談につなごう。
+remover	town	除光液の事故	Nail polish remover accident	🧴	bottle	home8	使い終わったら容器を閉じ、安全な場所に片付ける。	卓上の液体を誤って飲んだ人がいます。	容器を確認し、専門家へ事故状況を伝えよう。
+pesticide	town	家庭用殺虫剤の事故	Household pesticide exposure	🧴	bottle	home8	表示に従って使用し、安全に保管する。	家庭用品の使用後に体調不良を訴える人がいます。	危険な場所に無理に戻らず、専門家に相談しよう。
+fragrance	town	芳香・消臭用品の事故	Air freshener exposure	🧴	bottle	home8	飲料や食品と分けて保管する。	部屋の用品を口にした可能性がある人がいます。	製品の名前や事故状況を確認しよう。
+transfer	town	飲料容器への移し替え事故	Unlabelled container accident	🧴	bottle	transfer8	家庭用品を飲食物の容器に移し替えない。	中身の分からないボトルを飲んだ人から相談です。	内容物を推測で決めつけないことが重要だよ。

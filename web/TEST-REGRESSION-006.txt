@@ -1,0 +1,75 @@
+3D engine: Canvas2D perspective mesh
+PASS 初期画面・FREE
+PASS キーボード移動
+PASS 接近で観察有効
+PASS 観察報酬
+PASS 誤答 HP 低下
+PASS ガイド消費
+PASS 対応マスター・初回報酬
+PASS ビーコン消費
+PASS 重複報酬防止
+PASS 補給箱・再取得防止
+PASS ポイント交換
+PASS FREE上級ロック
+PASS PRO体験・アバター
+PASS イベント完走 fungi
+PASS イベント完走 jelly
+PASS イベント完走 star
+PASS イベント完走 octo
+PASS イベント完走 cleaner
+PASS 全6マスター
+PASS 博物館6件解放
+PASS 保存復元（ストレージ模擬）
+PASS 上級GAME OVER
+PASS 無料復帰
+PASS モバイル横はみ出しなし
+PASS アバター接触イベント
+PASS 30教材・5探索エリア
+PASS 追加イベント hime
+PASS 追加イベント taiwan
+PASS 追加イベント alocasia
+PASS 追加イベント stone
+PASS 追加イベント lion
+PASS 追加イベント catfish
+PASS 追加イベント urchin
+PASS 追加イベント cone
+PASS 追加イベント seasnake
+PASS 追加イベント anemone
+PASS 追加イベント flowerurchin
+PASS 追加イベント anemone2
+PASS 追加イベント coconut
+PASS 追加イベント medicine
+PASS 追加イベント battery
+PASS 追加イベント physalia
+PASS 追加イベント velella
+PASS 追加イベント flower
+PASS 追加イベント veratrum
+PASS 追加イベント gloriosa
+PASS 追加イベント colchicum
+PASS 追加イベント snowflake
+PASS 追加イベント mush2
+PASS 追加イベント mush3
+PASS 全30マスター
+PASS ブーツ取得・装着
+PASS スーツ取得・装着
+PASS 展示室移動
+PASS 潜水
+PASS 浮上
+PASS カメラ回転
+PASS 3D描画キャンバス表示
+PASS 2Dフォールバック切替
+PASS ブランド統一
+PASS FREE協力モード案内
+PASS 博士キャラと探索ヒント
+PASS 博士補給パス消費
+PASS 補給パス重複防止
+PASS アイテムなしでも博士ヒント無料
+PASS ヒント連打防止
+PASS 博士救助・HP安定
+PASS 博士救助でマスター報酬なし
+PASS 自力対応でマスター解放
+PASS アバター新項目保存
+PASS PRO通信未実装を明示
+PASS 全教材ID一意・選択肢妥当・出典設定
+PASS JavaScript実行エラーなし
+73 checks passed

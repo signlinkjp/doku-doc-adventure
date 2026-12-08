@@ -1,0 +1,56 @@
+PASS 40 locale rows
+PASS 40 selectable languages
+PASS English main UI
+PASS English lesson text coverage all 30 (name/info/scene/choices/why)
+PASS English self encounter text coverage
+PASS English emergency screen
+PASS English choices preserve correct index
+PASS English doctor dynamic hint
+PASS English result / reward
+PASS locale switch / main labels / width ja
+PASS locale switch / main labels / width en
+PASS locale switch / main labels / width zh-Hans
+PASS locale switch / main labels / width zh-Hant
+PASS locale switch / main labels / width ko
+PASS locale switch / main labels / width es
+PASS locale switch / main labels / width fr
+PASS locale switch / main labels / width de
+PASS locale switch / main labels / width it
+PASS locale switch / main labels / width pt-BR
+PASS locale switch / main labels / width ru
+PASS locale switch / main labels / width uk
+PASS locale switch / main labels / width th
+PASS locale switch / main labels / width vi
+PASS locale switch / main labels / width id
+PASS locale switch / main labels / width ms
+PASS locale switch / main labels / width fil
+PASS locale switch / main labels / width hi
+PASS locale switch / main labels / width bn
+PASS locale switch / main labels / width ta
+PASS locale switch / main labels / width ar
+PASS locale switch / main labels / width he
+PASS locale switch / main labels / width fa
+PASS locale switch / main labels / width ur
+PASS locale switch / main labels / width tr
+PASS locale switch / main labels / width nl
+PASS locale switch / main labels / width pl
+PASS locale switch / main labels / width sv
+PASS locale switch / main labels / width no
+PASS locale switch / main labels / width da
+PASS locale switch / main labels / width fi
+PASS locale switch / main labels / width el
+PASS locale switch / main labels / width cs
+PASS locale switch / main labels / width ro
+PASS locale switch / main labels / width hu
+PASS locale switch / main labels / width sw
+PASS locale switch / main labels / width af
+PASS locale switch / main labels / width km
+PASS locale switch / main labels / width my
+PASS locale switch / main labels / width ne
+PASS Arabic modal RTL
+PASS fallback notice
+PASS locale and progress restored (mock storage)
+PASS Japanese round trip
+PASS reset retains locale
+PASS no JS errors
+55 checks passed

@@ -1,0 +1,220 @@
+PASS mock storage available
+PASS English draft coverage habu
+PASS English choices and correct answer habu
+PASS English scene displayed habu
+PASS English draft coverage fungi
+PASS English choices and correct answer fungi
+PASS English scene displayed fungi
+PASS English draft coverage jelly
+PASS English choices and correct answer jelly
+PASS English scene displayed jelly
+PASS English draft coverage star
+PASS English choices and correct answer star
+PASS English scene displayed star
+PASS English draft coverage octo
+PASS English choices and correct answer octo
+PASS English scene displayed octo
+PASS English draft coverage cleaner
+PASS English choices and correct answer cleaner
+PASS English scene displayed cleaner
+PASS English draft coverage hime
+PASS English choices and correct answer hime
+PASS English scene displayed hime
+PASS English draft coverage taiwan
+PASS English choices and correct answer taiwan
+PASS English scene displayed taiwan
+PASS English draft coverage stone
+PASS English choices and correct answer stone
+PASS English scene displayed stone
+PASS English draft coverage lion
+PASS English choices and correct answer lion
+PASS English scene displayed lion
+PASS English draft coverage catfish
+PASS English choices and correct answer catfish
+PASS English scene displayed catfish
+PASS English draft coverage urchin
+PASS English choices and correct answer urchin
+PASS English scene displayed urchin
+PASS English draft coverage cone
+PASS English choices and correct answer cone
+PASS English scene displayed cone
+PASS English draft coverage seasnake
+PASS English choices and correct answer seasnake
+PASS English scene displayed seasnake
+PASS English draft coverage anemone
+PASS English choices and correct answer anemone
+PASS English scene displayed anemone
+PASS English draft coverage physalia
+PASS English choices and correct answer physalia
+PASS English scene displayed physalia
+PASS English draft coverage velella
+PASS English choices and correct answer velella
+PASS English scene displayed velella
+PASS English draft coverage coconut
+PASS English choices and correct answer coconut
+PASS English scene displayed coconut
+PASS English draft coverage alocasia
+PASS English choices and correct answer alocasia
+PASS English scene displayed alocasia
+PASS English draft coverage flower
+PASS English choices and correct answer flower
+PASS English scene displayed flower
+PASS English draft coverage veratrum
+PASS English choices and correct answer veratrum
+PASS English scene displayed veratrum
+PASS English draft coverage gloriosa
+PASS English choices and correct answer gloriosa
+PASS English scene displayed gloriosa
+PASS English draft coverage colchicum
+PASS English choices and correct answer colchicum
+PASS English scene displayed colchicum
+PASS English draft coverage snowflake
+PASS English choices and correct answer snowflake
+PASS English scene displayed snowflake
+PASS English draft coverage mush2
+PASS English choices and correct answer mush2
+PASS English scene displayed mush2
+PASS English draft coverage mush3
+PASS English choices and correct answer mush3
+PASS English scene displayed mush3
+PASS English draft coverage flowerurchin
+PASS English choices and correct answer flowerurchin
+PASS English scene displayed flowerurchin
+PASS English draft coverage anemone2
+PASS English choices and correct answer anemone2
+PASS English scene displayed anemone2
+PASS English draft coverage medicine
+PASS English choices and correct answer medicine
+PASS English scene displayed medicine
+PASS English draft coverage battery
+PASS English choices and correct answer battery
+PASS English scene displayed battery
+PASS English draft coverage onioko
+PASS English choices and correct answer onioko
+PASS English scene displayed onioko
+PASS English draft coverage smallstone
+PASS English choices and correct answer smallstone
+PASS English scene displayed smallstone
+PASS English draft coverage firecoral
+PASS English choices and correct answer firecoral
+PASS English scene displayed firecoral
+PASS English draft coverage worm
+PASS English choices and correct answer worm
+PASS English scene displayed worm
+PASS English draft coverage hydroid
+PASS English choices and correct answer hydroid
+PASS English scene displayed hydroid
+PASS English draft coverage iramo
+PASS English choices and correct answer iramo
+PASS English scene displayed iramo
+PASS English draft coverage lyngbya
+PASS English choices and correct answer lyngbya
+PASS English scene displayed lyngbya
+PASS English draft coverage hanabusa
+PASS English choices and correct answer hanabusa
+PASS English scene displayed hanabusa
+PASS English draft coverage aconite
+PASS English choices and correct answer aconite
+PASS English scene displayed aconite
+PASS English draft coverage datura
+PASS English choices and correct answer datura
+PASS English scene displayed datura
+PASS English draft coverage lycoris
+PASS English choices and correct answer lycoris
+PASS English scene displayed lycoris
+PASS English draft coverage pokeweed
+PASS English choices and correct answer pokeweed
+PASS English scene displayed pokeweed
+PASS English draft coverage waterhemlock
+PASS English choices and correct answer waterhemlock
+PASS English scene displayed waterhemlock
+PASS English draft coverage omphalotus
+PASS English choices and correct answer omphalotus
+PASS English scene displayed omphalotus
+PASS English draft coverage amanita
+PASS English choices and correct answer amanita
+PASS English scene displayed amanita
+PASS English draft coverage kaentake
+PASS English choices and correct answer kaentake
+PASS English scene displayed kaentake
+PASS English draft coverage puffer
+PASS English choices and correct answer puffer
+PASS English scene displayed puffer
+PASS English draft coverage shellfood
+PASS English choices and correct answer shellfood
+PASS English scene displayed shellfood
+PASS English draft coverage ciguatera
+PASS English choices and correct answer ciguatera
+PASS English scene displayed ciguatera
+PASS English draft coverage potato
+PASS English choices and correct answer potato
+PASS English scene displayed potato
+PASS English draft coverage gourd
+PASS English choices and correct answer gourd
+PASS English scene displayed gourd
+PASS English draft coverage bleach
+PASS English choices and correct answer bleach
+PASS English scene displayed bleach
+PASS English draft coverage kerosene
+PASS English choices and correct answer kerosene
+PASS English scene displayed kerosene
+PASS English draft coverage soap
+PASS English choices and correct answer soap
+PASS English scene displayed soap
+PASS English draft coverage shampoo
+PASS English choices and correct answer shampoo
+PASS English scene displayed shampoo
+PASS English draft coverage cosmetic
+PASS English choices and correct answer cosmetic
+PASS English scene displayed cosmetic
+PASS English draft coverage remover
+PASS English choices and correct answer remover
+PASS English scene displayed remover
+PASS English draft coverage pesticide
+PASS English choices and correct answer pesticide
+PASS English scene displayed pesticide
+PASS English draft coverage fragrance
+PASS English choices and correct answer fragrance
+PASS English scene displayed fragrance
+PASS English draft coverage transfer
+PASS English choices and correct answer transfer
+PASS English scene displayed transfer
+PASS English draft coverage au_brown
+PASS English choices and correct answer au_brown
+PASS English scene displayed au_brown
+PASS English draft coverage au_redback
+PASS English choices and correct answer au_redback
+PASS English scene displayed au_redback
+PASS English draft coverage au_tiger
+PASS English choices and correct answer au_tiger
+PASS English scene displayed au_tiger
+PASS English draft coverage am_bushmaster
+PASS English choices and correct answer am_bushmaster
+PASS English scene displayed am_bushmaster
+PASS English draft coverage am_frog
+PASS English choices and correct answer am_frog
+PASS English scene displayed am_frog
+PASS English draft coverage am_ant
+PASS English choices and correct answer am_ant
+PASS English scene displayed am_ant
+PASS English draft coverage reef_stone
+PASS English choices and correct answer reef_stone
+PASS English scene displayed reef_stone
+PASS English draft coverage reef_cone
+PASS English choices and correct answer reef_cone
+PASS English scene displayed reef_cone
+PASS English draft coverage reef_jelly
+PASS English choices and correct answer reef_jelly
+PASS English scene displayed reef_jelly
+PASS new English dynamic doctor hint
+DRAWING BUFFERS {'mode': 'low', 'renderer': 'Canvas', 'width': 503, 'height': 209} {'mode': 'auto', 'renderer': 'Canvas', 'width': 755, 'height': 313} {'mode': 'high', 'renderer': 'Canvas', 'width': 1007, 'height': 417}
+PASS quality settings control resolution
+PASS low mode reduces render pixel count vs high
+PASS no hidden 2D rendering in 3D mode
+PASS 2D fallback draws when selected
+PASS mock snapshot survives reload
+PASS portrait retains setting and no overflow
+PASS landscape returns without overflow
+PAGE ERRORS []
+PASS no JS errors
+Total 217 checks passed

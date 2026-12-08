@@ -1,0 +1,16 @@
+PASS empty store
+PASS atomic write/read
+PASS new instance restores unicode bytes
+PASS updated progress
+PASS identical repeat
+PASS reject malformed JSON
+PASS preserve last good after malformed JSON
+PASS reject unsupported version
+PASS preserve last good after unsupported version
+PASS reject missing fields
+PASS preserve last good after missing fields
+PASS reject oversized
+PASS preserve last good after oversized
+PASS corrupt snapshot ignored
+PASS recover corrupt snapshot
+15 checks passed

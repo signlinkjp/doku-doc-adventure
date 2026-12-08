@@ -1,0 +1,50 @@
+[
+  {
+    "id": "nature",
+    "url": "https://github.com/WaviestSun/atelier-packs/releases/download/packs-2/kenney_nature-kit.zip",
+    "status": "FAILED",
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  {
+    "id": "citysub",
+    "url": "https://kenney.nl/media/pages/assets/city-kit-suburban/2c871b7af2-1745479373/kenney_city-kit-suburban_20.zip",
+    "status": "FAILED",
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  {
+    "id": "furniture-kit",
+    "url": "https://github.com/WaviestSun/atelier-packs/releases/download/packs-2/kenney_furniture-kit.zip",
+    "status": "FAILED",
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  {
+    "id": "food-kit",
+    "url": "https://github.com/WaviestSun/atelier-packs/releases/download/packs-2/kenney_food-kit.zip",
+    "status": "FAILED",
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  {
+    "id": "reef",
+    "url": "https://3dassets.dev/download/underwater-reef-worlds-reef-wall-swim-th-641f8845-starter-scene",
+    "status": "FAILED",
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  {
+    "id": "avatar",
+    "url": "https://github.com/WaviestSun/atelier-packs/releases/download/packs-2/Universal-Base-Characters-Standard.zip",
+    "status": "FAILED",
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  {
+    "id": "anim",
+    "url": "https://github.com/WaviestSun/atelier-packs/releases/download/characters-1/Universal-Animation-Library-Standard.zip",
+    "status": "FAILED",
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  {
+    "id": "anim2",
+    "url": "https://github.com/WaviestSun/atelier-packs/releases/download/packs-2/Universal-Animation-Library-2-Standard.zip",
+    "status": "FAILED",
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+  }
+]

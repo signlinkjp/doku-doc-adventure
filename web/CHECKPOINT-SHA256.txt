@@ -1,0 +1,2 @@
+d00ae4e7a8a65d0a8335a2315270a2f0fff9bc219a1ee61f5ef3ec051ea91853  ../DOKU-DOC-ADVENTURE-v0.6.0-No006-source.zip
+d00ae4e7a8a65d0a8335a2315270a2f0fff9bc219a1ee61f5ef3ec051ea91853  ../DOKU-DOC-No007-checkpoint.zip

@@ -1,0 +1,170 @@
+{
+  "sources": {
+    "auBrown": [
+      "Australian Museum: Eastern Brown Snake",
+      "https://australian.museum/learn/animals/reptiles/eastern-brown-snake/"
+    ],
+    "auRed": [
+      "Australian Museum: Redback Spider",
+      "https://australian.museum/learn/animals/spiders/redback-spider/"
+    ],
+    "auTiger": [
+      "Australian Museum: Tiger Snake",
+      "https://australian.museum/learn/animals/reptiles/tiger-snake/"
+    ],
+    "amBush": [
+      "Instituto Nacional de Salud: Lachesis muta",
+      "https://serpientes.ins.gov.co/en/Paginas/files/Lachesis-muta.aspx"
+    ],
+    "amFrog": [
+      "Los Angeles Zoo: Poison Frogs",
+      "https://lazoo.org/explore-your-zoo/our-animals/amphibians/poison-frogs/"
+    ],
+    "amAnt": [
+      "AntWeb: Paraponera clavata",
+      "https://www.antweb.org/description.do?genus=paraponera&rank=species&subregionName=South+America&species=clavata"
+    ],
+    "reefCare": [
+      "Healthdirect: Sea creature bites and stings",
+      "https://www.healthdirect.gov.au/accidents-and-injuries/bites-and-stings/sea-creature-stings"
+    ],
+    "reefCone": [
+      "Australian Museum: Cone shells",
+      "https://australian.museum/learn/animals/molluscs/cone-shells-conus/"
+    ],
+    "reefJelly": [
+      "Healthdirect: Jellyfish stings",
+      "https://www.healthdirect.gov.au/accidents-and-injuries/bites-and-stings/jellyfish-stings"
+    ]
+  },
+  "lessons": [
+    [
+      "au_brown",
+      "australia",
+      "イースタンブラウンスネーク",
+      "Eastern brown snake",
+      "Pseudonaja textilis",
+      "🐍",
+      "elapid",
+      "auBrown",
+      "オーストラリア東部の草地などに生息する毒ヘビ。近づかず距離を保つ。",
+      "草地の小道で同行者がヘビにかまれた。",
+      "走らせず、現地の救急医療につなぐ選択を考えよう。",
+      "snake"
+    ],
+    [
+      "au_redback",
+      "australia",
+      "セアカゴケグモ",
+      "Redback spider",
+      "Latrodectus hasselti",
+      "🕷",
+      "spider",
+      "auRed",
+      "人家周辺などにも見られるクモ。物陰に不用意に手を入れない。",
+      "補給施設の物陰で同行者がクモにかまれ、痛みを訴えた。",
+      "原因を探しに戻るより、専門家への相談を優先しよう。",
+      "other"
+    ],
+    [
+      "au_tiger",
+      "australia",
+      "タイガースネーク",
+      "Tiger snake",
+      "Notechis scutatus",
+      "🐍",
+      "elapid",
+      "auTiger",
+      "オーストラリアの湿地や草地などに生息する毒ヘビ。倒木の周辺にも注意。",
+      "湿った草地の散策中に同行者がヘビにかまれた。",
+      "移動を最小限にして救急機関の指示を受けよう。",
+      "snake"
+    ],
+    [
+      "am_bushmaster",
+      "amazon",
+      "ブッシュマスター",
+      "South American bushmaster",
+      "Lachesis muta",
+      "🐍",
+      "viper",
+      "amBush",
+      "アマゾン流域の熱帯林に生息する毒ヘビ。林床では距離を保つ。",
+      "林床で同行者がヘビにかまれた。研究拠点に通信できる。",
+      "原因の捕獲ではなく、安静と医療への搬送を優先しよう。",
+      "snake"
+    ],
+    [
+      "am_frog",
+      "amazon",
+      "ヤドクガエルの一種",
+      "Poison dart frog",
+      "Ranitomeya uakarii",
+      "🐸",
+      "frog",
+      "amFrog",
+      "アマゾン流域に生息するヤドクガエルの一種。野生の両生類には触れず観察する。",
+      "同行者が野生のカエルに触れた後、体調の異変を訴えた。",
+      "触れる行動を中止し、症状と接触状況を専門家に伝えよう。",
+      "other"
+    ],
+    [
+      "am_ant",
+      "amazon",
+      "サシハリアリ",
+      "Bullet ant",
+      "Paraponera clavata",
+      "🐜",
+      "ant",
+      "amAnt",
+      "中南米の熱帯林に生息するアリ。巣や個体には近づかない。",
+      "樹木の根元で同行者がアリに刺され、痛みを訴えた。",
+      "二次事故を防ぎ、体調の変化を救助担当者に伝えよう。",
+      "other"
+    ],
+    [
+      "reef_stone",
+      "reef",
+      "オニダルマオコゼ類（豪州編）",
+      "Stonefish (Australia)",
+      "Synanceia spp.",
+      "🐟",
+      "stonefish",
+      "reefCare",
+      "豪州の沿岸にも生息する毒棘を持つ魚。海底を不用意に踏まない。",
+      "岩礁で同行者が足を負傷し、強い痛みを訴えた。",
+      "水中で原因を探さず安全な救助と医療につなごう。",
+      "marine"
+    ],
+    [
+      "reef_cone",
+      "reef",
+      "イモガイ類（豪州編）",
+      "Cone shells (Australia)",
+      "Conus spp.",
+      "🐚",
+      "cone",
+      "reefCone",
+      "熱帯海域の巻貝。美しい貝殻でも生きた個体を手に取らない。",
+      "同行者が貝を拾った後、刺傷を訴えた。",
+      "貝を再び触らず、迅速に救急医療へつなごう。",
+      "marine"
+    ],
+    [
+      "reef_jelly",
+      "reef",
+      "ハコクラゲ類（豪州編）",
+      "Box jellyfish (Australia)",
+      "Cubozoa",
+      "🪼",
+      "box-jelly",
+      "reefJelly",
+      "豪州の熱帯沿岸に危険なクラゲがいる。現地の遊泳警告に従う。",
+      "遊泳中の同行者がクラゲとの接触で体調を崩した。",
+      "自分の安全も確保し、監視員と救急機関に連絡しよう。",
+      "marine"
+    ]
+  ],
+  "medicalReference": "https://www.who.int/teams/control-of-neglected-tropical-diseases/snakebite-envenoming/treatment",
+  "review": "draft; not clinician reviewed"
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "path": "packs/nature-kit/grass-large.glb",
+    "bytes": "18504",
+    "git_blob_sha": "546a089b2a0e8f6d42ed948bad396e5169ef7c14",
+    "status": "DRY_RUN"
+  },
+  {
+    "path": "packs/nature-kit/grass-leafs.glb",
+    "bytes": "4608",
+    "git_blob_sha": "1b7754f269370a04750fdb1f61beba6d0a9f0741",
+    "status": "DRY_RUN"
+  },
+  {
+    "path": "packs/nature-kit/grass-leafslarge.glb",
+    "bytes": "13988",
+    "git_blob_sha": "662b40110f7f45ae508632dce3e8f69e45bd27a9",
+    "status": "DRY_RUN"
+  },
+  {
+    "path": "packs/nature-kit/grass.glb",
+    "bytes": "11496",
+    "git_blob_sha": "b30a0a261feb30ed5f85374b32af09a0da68ba91",
+    "status": "DRY_RUN"
+  },
+  {
+    "path": "packs/city-kit-suburban/building-type-a.glb",
+    "bytes": "110408",
+    "git_blob_sha": "4aa2f0d0014f1383fad54acebd53cdf73baa2837",
+    "status": "DRY_RUN"
+  },
+  {
+    "path": "packs/city-kit-suburban/building-type-b.glb",
+    "bytes": "158540",
+    "git_blob_sha": "2d30737ee91302a856e2a02e9fffe73f102e80c3",
+    "status": "DRY_RUN"
+  },
+  {
+    "path": "packs/city-kit-suburban/building-type-c.glb",
+    "bytes": "111408",
+    "git_blob_sha": "defa674771e61714a07e13a55758f6125bd0a7a5",
+    "status": "DRY_RUN"
+  },
+  {
+    "path": "packs/city-kit-suburban/building-type-d.glb",
+    "bytes": "159184",
+    "git_blob_sha": "a80aee888858ada62c511d16ea919e50783c541a",
+    "status": "DRY_RUN"
+  },
+  {
+    "path": "packs/city-kit-roads/road-straight-barrier-end.glb",
+    "bytes": "15096",
+    "git_blob_sha": "fd756b6949cecddeff0d4d273758dd4b908bf2e2",
+    "status": "DRY_RUN"
+  },
+  {
+    "path": "packs/city-kit-roads/road-straight-barrier-half.glb",
+    "bytes": "15540",
+    "git_blob_sha": "4095afede0a89c5c50d650de7bee9ec2b38f90bf",
+    "status": "DRY_RUN"
+  },
+  {
+    "path": "packs/city-kit-roads/road-straight-barrier.glb",
+    "bytes": "15652",
+    "git_blob_sha": "0e8892714ac0a90d7bfc941cc2c1b3ccc1b2d781",
+    "status": "DRY_RUN"
+  },
+  {
+    "path": "packs/city-kit-roads/road-straight-half.glb",
+    "bytes": "16716",
+    "git_blob_sha": "94166caf2609fade2175807c35438368dd9626de",
+    "status": "DRY_RUN"
+  },
+  {
+    "path": "packs/city-kit-commercial/building-a.glb",
+    "bytes": "119976",
+    "git_blob_sha": "351d7193acdde07877fc92ce6a7e60de092355c0",
+    "status": "DRY_RUN"
+  },
+  {
+    "path": "packs/city-kit-commercial/building-b.glb",
+    "bytes": "117452",
+    "git_blob_sha": "a71ea2a4ccdca22181b6506a194094cac60f35e2",
+    "status": "DRY_RUN"
+  },
+  {
+    "path": "packs/city-kit-commercial/building-c.glb",
+    "bytes": "113828",
+    "git_blob_sha": "25296a35058fb056e0c777fe132d3f05c877ebc3",
+    "status": "DRY_RUN"
+  },
+  {
+    "path": "packs/city-kit-commercial/building-d.glb",
+    "bytes": "106200",
+    "git_blob_sha": "a2cc6e10c0b0037b08bb2bf95d849007d07df265",
+    "status": "DRY_RUN"
+  },
+  {
+    "path": "packs/pirate-kit/boat-row-large.glb",
+    "bytes": "26024",
+    "git_blob_sha": "a3e8d81db7a3378e5925e3298179ea7144cfa147",
+    "status": "DRY_RUN"
+  },
+  {
+    "path": "packs/pirate-kit/boat-row-small.glb",
+    "bytes": "27672",
+    "git_blob_sha": "8164b08fda04179d638ebd1840daf33f4fb212f2",
+    "status": "DRY_RUN"
+  },
+  {
+    "path": "packs/pirate-kit/platform-planks.glb",
+    "bytes": "16612",
+    "git_blob_sha": "e3b7d37635d9fd7bc898a4ed87cc668ef518190f",
+    "status": "DRY_RUN"
+  },
+  {
+    "path": "packs/pirate-kit/platform.glb",
+    "bytes": "17760",
+    "git_blob_sha": "4c3aaeca0cc43ec392c36cd97fdf76a25a8b840d",
+    "status": "DRY_RUN"
+  },
+  {
+    "path": "packs/mini-characters/character-female-a.glb",
+    "bytes": "279936",
+    "git_blob_sha": "dc94d308984605963779180b8cb891f5aac04fc4",
+    "status": "DRY_RUN"
+  },
+  {
+    "path": "packs/mini-characters/character-female-b.glb",
+    "bytes": "258632",
+    "git_blob_sha": "176fabdacad758ec267d7ab8e81f206936a25a38",
+    "status": "DRY_RUN"
+  },
+  {
+    "path": "packs/mini-characters/character-female-c.glb",
+    "bytes": "258532",
+    "git_blob_sha": "5f34730fa680acc1cb2bd957008c95e71cb91b7c",
+    "status": "DRY_RUN"
+  },
+  {
+    "path": "packs/mini-characters/character-female-d.glb",
+    "bytes": "265240",
+    "git_blob_sha": "6f3cbedd358c88cf716d5928d915a4f313947992",
+    "status": "DRY_RUN"
+  }
+]

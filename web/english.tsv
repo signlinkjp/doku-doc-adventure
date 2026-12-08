@@ -1,0 +1,274 @@
+生命力（ゲーム）|Health (game)
+研究ポイント|Research points
+対応マスター|Mastered
+ドクドック博士|Dr. Doku Doc
+移動して、生物や補給箱を見つけよう。|Move around to discover wildlife and supply boxes.
+自由探索中。生物のマーカーや補給箱を探そう。|Explore freely. Look for wildlife markers and supply boxes.
+補給箱を発見！|Supply box found!
+獲得済みの仮想展示。地域ボタンで探索へ戻れます。|Unlocked virtual exhibits. Select Regions to return to exploration.
+教育用プロトタイプ・医学監修前。実際の事故では現地の救急機関・医療機関の指示に従ってください。|Educational prototype, not medically reviewed. In a real emergency follow local emergency and medical professionals' instructions.
+ PC：WASD / 矢印キーで移動。| PC: WASD / arrow keys to move.
+亜熱帯の森|Subtropical forest
+サンゴ礁の海|Coral reef
+架空の沖縄の街|Fictional Okinawan town
+日本本土・山里（架空）|Mainland Japan mountain village (fictional)
+架空の沖縄ビーチ|Fictional Okinawan beach
+DOKU DOC MUSEUM・展示室|DOKU DOC MUSEUM · Gallery
+探検家|Explorer
+PRO体験|PRO preview
+世界地図 · 沖縄編|World map · Japan
+海中を移動して危険生物を観察。|Explore underwater and observe hazardous wildlife.
+生活の中の危険を学ぶ。|Learn about everyday hazards.
+亜熱帯の森林を探索。|Explore the forest.
+探索中|Exploring
+移動する|Travel
+海外エリア|Overseas regions
+未制作。PROは海外全域を予定。PRO体験を有効にしても未制作エリアは開きません。|Not built yet. All overseas regions are planned for PRO; preview mode does not unlock unfinished areas.
+新しい探索エリアに到着！|Arrived at a new region!
+観察記録を獲得！ +10 RP|Observation recorded! +10 RP
+観察記録済み|Observation already recorded
+安全な距離からの仮想観察です。|Virtual observation from a safe distance.
+探索へ戻る|Back to exploration
+探索に戻る|Back to exploration
+緊急！アバターの負傷|Emergency! Avatar injured
+救助シミュレーション|Rescue simulation
+架空の事故・実際の事故には使用しないでください|Fictional incident. Do not use this for real emergencies.
+最初の行動は？|What should you do first?
+ガイドを使用（|Use guide (
+博士にヒントを聞く（無料）|Ask the doctor for a hint (free)
+博士に救助を頼む|Ask the doctor for help
+困ったら相談してね。安全を確保することが大切だよ。|Ask me if you need help. Safety comes first.
+動き回るのではなく、早く専門家の助けにつなぐ選択を探そう。|Look for the choice that limits movement and gets professional help promptly.
+自分も危険に巻き込まれないことと、海の救助に連絡することを考えよう。|Think about staying safe yourself and contacting aquatic rescue services.
+症状が軽くても自己判断で放置しない選択を考えよう。|Look for an option that does not ignore an incident just because symptoms are mild.
+博士の救助支援（訓練）|Doctor-assisted rescue (training)
+助けを呼んだよ。医療へ引き継いで、安全拠点で復習しよう。|Help has been called. Hand over to medical professionals and review at the safe base.
+救助は無料。今回は観察記録のみ。対応マスター・初回成功報酬は自分で正しい選択をしたときに獲得できます。HPはゲーム演出です。|Rescue is free. You receive an observation record only. Mastery and first-success rewards require a correct choice by you. HP is fictional.
+安全拠点へ戻る|Return to safe base
+もう一度自分で挑戦|Try again yourself
+ドクドック博士の研究所|Dr. Doku Doc's lab
+こんにちは！ 危険を避けて、観察しながら冒険しよう。|Hello! Avoid hazards and explore through observation.
+探索のヒント|Exploration hint
+地域を選んで観察を始めよう。|Choose a region and begin observing.
+博士の救助について|About doctor-assisted rescue
+事故イベントでいつでも無料で救助を頼めます。自分で正しく対応したときにマスターを獲得します。|You can request rescue for free in any incident event. Correct choices made yourself earn mastery.
+補給パス|Supply pass
+博士からのゲーム内支援物資：ガイドとビーコンを各1つ獲得。|In-game supplies from the doctor: one guide and one beacon.
+補給パスを使う|Use supply pass
+PRO 協力サバイバル|PRO cooperative survival
+PRO 協力モード|PRO co-op
+仲間と協力して、安全な場所へたどり着こう！|Work together to reach safety!
+PRO限定の予定機能です。設定でPRO体験を選択できます。|Planned PRO feature. You can select PRO preview in Settings.
+通信機能は開発予定です。この版ではオンライン対戦・接続はできません。|Multiplayer is planned. Online play and connections are unavailable in this build.
+共同脱出（2〜4人予定）|Co-op escape (planned: 2–4 players)
+チームで救助・安全確認を行い、全員で脱出地点を目指す。|Rescue and check safety together; get everyone to the exit.
+制限時間サバイバル（2〜4人予定）|Timed survival (planned: 2–4 players)
+互いに支援しながら制限時間まで生存。全員生還で成功。|Support each other until time runs out. Everyone survives to win.
+レスキュー協力|Co-op rescue
+知識・装備を共有し、倒れた仲間を専門の救助へ引き継ぐ。実際の応急手当は課金で制限しない。|Share knowledge and equipment, and hand injured teammates over to professional rescue. Basic first-aid education is not paywalled.
+対応成功！|Response successful!
+GAME OVER（訓練）|GAME OVER (training)
+対応を復習しよう|Review your response
+対応マスター獲得！ +30 RP・ビーコン1・ガイド1|Mastery earned! +30 RP, 1 beacon, 1 guide
+再訓練成功。報酬は初回のみ。|Practice successful. Rewards are first-time only.
+訓練上の生命力が0になりました。|Training HP reached zero.
+訓練上の生命力が低下しました。|Training HP decreased.
+HPはゲーム上の演出で、現実の生存率や治療効果を示しません。|HP is fictional and does not represent real survival rates or treatment outcomes.
+ビーコンでゲーム内救助演出を追加（|Add in-game rescue animation with beacon (
+安全拠点から再開|Restart at safe base
+無料で再訓練|Practice again for free
+救助隊到着（ゲーム内）|Rescue team arrived (game)
+救助隊到着 → 医療機関へ引き継ぎ（訓練演出）|Rescue team arrives → handover to medical care (simulation)
+補給箱：ビーコン1・ガイド1・15 RP を獲得！|Supply box: 1 beacon, 1 guide and 15 RP earned!
+装備・補給品|Equipment and supplies
+ビーコン ×|Beacon ×
+ガイド ×|Guide ×
+正しい対応後の救助演出に使用。救急要請そのものは無料です。|Used for the rescue animation after a correct response. Requesting rescue itself is free.
+救助訓練のヒント。正解解説と再挑戦は常に無料。|Hint for rescue training. Explanations and retries are always free.
+探検ブーツ / 🥽 マリンスーツ|Exploration boots / 🥽 Marine suit
+ゲーム内限定の接触判定を軽減。実際の防護性能を示しません。|Reduces contact events in the game only. Does not indicate real protective performance.
+未所持|Not owned
+所持|Owned
+ブーツを外す|Remove boots
+ブーツ装着|Equip boots
+30 RPでブーツ取得|Get boots for 30 RP
+スーツを外す|Remove suit
+スーツ装着|Equip suit
+30 RPでスーツ取得|Get suit for 30 RP
+研究ポイント交換|Exchange research points
+ RP 所持。20 RP → ガイド1冊。| RP available. 20 RP → 1 guide.
+交換する|Exchange
+毒・危険対象図鑑|Hazard field guide
+未発見|Undiscovered
+観察済み|Observed
+救助訓練を復習|Review rescue training
+地域を探索して観察しよう。|Explore regions and observe wildlife.
+DOKU DOC MUSEUM · 仮想展示|DOKU DOC MUSEUM · Virtual exhibits
+対応をマスターした対象が展示されます。3D展示室は試作モデルです。|Mastered subjects are displayed. The 3D gallery uses prototype models.
+未獲得|Locked
+救助訓練で解放|Unlock through rescue training
+3D展示室へ入る|Enter 3D gallery
+展示室へようこそ。地域ボタンから探索へ戻れます。|Welcome to the gallery. Select Regions to return to exploration.
+設定・アバター|Settings and avatar
+名前|Name
+衣装色|Clothing color
+肌色|Skin tone
+帽子色|Hat color
+モード|Mode
+難易度|Difficulty
+サファリ|Safari
+マリン|Marine
+ローズ|Rose
+ブルー|Blue
+ライト|Light
+ミディアム|Medium
+ディープ|Deep
+カーキ|Khaki
+ネイビー|Navy
+赤|Red
+PRO体験（課金なし）|PRO preview (no purchase)
+初級・死亡なし|Beginner (no game over)
+中級|Intermediate
+上級（PRO体験）|Advanced (PRO preview)
+課金機能なし。PRO体験では上級を選べます。保存：|No purchases. PRO preview unlocks Advanced. Save:
+ブラウザ内|Local browser
+利用不可|Unavailable
+保存して戻る|Save and return
+進捗を初期化|Reset progress
+上級にはPRO体験を選択してください。|Select PRO preview to use Advanced.
+進捗初期化|Reset progress
+図鑑・ポイント・装備・アバターが初期化されます。|Guide, points, equipment and avatar will be reset.
+初期化する|Reset
+取り消す|Cancel
+潜水中（ゲーム内）|Diving (game)
+浮上中|Surfacing
+浅瀬に浮上（ゲーム内）|At the surface (game)
+3D描画が中断したため2D表示に切り替えました。|3D rendering interrupted; switched to 2D.
+近くに |Nearby: 
+：観察または救助訓練ができます。|: observation or rescue training is available.
+ハブ|Habu snake
+野生キノコ（種類不明）|Wild mushroom (unknown species)
+ハブクラゲ|Okinawan box jellyfish
+オニヒトデ|Crown-of-thorns starfish
+ヒョウモンダコの仲間|Blue-ringed octopuses
+家庭内の誤飲事故|Accidental household ingestion
+ヒメハブ|Hime habu
+タイワンハブ|Taiwan habu
+オニダルマオコゼ|Reef stonefish
+ミノカサゴの仲間|Lionfish
+ゴンズイ|Striped eel catfish
+ガンガゼ|Long-spined sea urchin
+イモガイの仲間|Cone snails
+ウミヘビの仲間|Sea snakes
+ウンバチイソギンチャク|Venomous sea anemone
+カツオノエボシ|Portuguese man o' war
+カツオノカンムリ|By-the-wind sailor
+ヤシガニの自然毒|Natural toxin in coconut crab
+クワズイモ|Giant taro
+スイセン類|Daffodils
+バイケイソウ類|False hellebores
+グロリオサ|Flame lily
+イヌサフラン|Autumn crocus
+スノーフレーク|Snowflake plant
+ツキヨタケ|Tsukiyotake mushroom
+クサウラベニタケ|Kusaurabenitake mushroom
+ラッパウニ|Flower urchin
+フサウンバチイソギンチャク|Venomous sea anemone (fusa-unbachi)
+医薬品の誤飲|Accidental medication ingestion
+ボタン電池の誤飲|Button battery ingestion
+沖縄の一部の島に生息する毒ヘビ。むやみに近寄らず、安全な距離を保つ。|Venomous snake found on some Okinawan islands. Keep a safe distance.
+同行者がヘビにかまれました。安全な場所で救助を待てる状態です。|A companion was bitten by a snake and can wait for rescue in a safe place.
+探索を続ける|Continue exploring
+動きを抑え、速やかに救助・医療につなぐ|Limit movement and promptly arrange rescue and medical care
+症状が出るまで待つ|Wait for symptoms
+毒ヘビの咬傷は緊急の医療対応が必要です。動きを抑え、速やかに医療機関へつなぎます。|Venomous snakebite requires urgent medical care. Limit movement and promptly arrange medical assistance.
+外見だけで食用かどうかを判断しない。知らないキノコは食べない。地域固有種の教材は今後追加。|Do not judge edibility by appearance alone. Do not eat unfamiliar mushrooms. Regional species lessons are planned.
+同行者が採った野生キノコを食べ、体調が悪くなりました。|A companion feels ill after eating a foraged mushroom.
+直ちに医療機関へ相談・受診する|Seek medical advice and care immediately
+次の観察場所へ向かう|Go to the next observation site
+休憩して様子だけを見る|Rest and simply wait
+野生キノコを食べた後に体調異常があれば、直ちに医療機関を受診します。|Seek medical care immediately if illness follows eating wild mushrooms.
+沖縄の海に生息する危険なクラゲ。遊泳時は遊泳区域や現地の注意情報を確認する。|Hazardous jellyfish in Okinawan waters. Check designated swimming areas and local warnings.
+遊泳中のNPCがクラゲに刺され、助けを求めています。|A swimming NPC has been stung by a jellyfish and asks for help.
+海の中で探索を再開する|Resume underwater exploration
+生物を捕まえて調べる|Catch the animal to examine it
+安全を確保し、監視員・救助隊に知らせる|Ensure safety and alert lifeguards or rescue services
+救助者も危険にさらされないことが重要です。安全に救助を要請し、現地の指示と医療につなぎます。種類によって応急処置は異なります。|Rescuers must avoid danger too. Safely call for help and follow local and medical guidance. First aid differs by species.
+サンゴ礁に生息する棘のあるヒトデ。直接触らず観察する。|A spiny starfish found on coral reefs. Observe without touching.
+同行者が海中で棘に接触し、強い痛みを訴えています。|A companion touched spines underwater and reports severe pain.
+安全に海から上がり、救助・医療につなぐ|Exit the water safely and arrange rescue and medical care
+痛みを無視して泳ぐ|Ignore the pain and swim
+生物を持ち帰る|Take the animal home
+海の危険生物による負傷では、安全に海から上がり、状況に応じた応急対応と医療が必要です。|Marine wildlife injuries require safely leaving the water and appropriate first aid and medical care.
+咬傷が危険なタコの仲間。潮だまりや岩礁では手を入れずに観察する。|Octopuses with hazardous bites. Observe tide pools and reefs without reaching into them.
+海辺でタコにかまれた人がいます。|Someone has been bitten by an octopus at the shore.
+症状がないので放置する|Ignore it because there are no symptoms
+安全を確保し、速やかに救急要請する|Ensure safety and promptly call emergency services
+タコを追いかける|Chase the octopus
+危険な海洋生物による咬傷は軽く見ず、速やかに救急医療につなぎます。|Do not underestimate a bite from hazardous marine wildlife. Arrange emergency medical care promptly.
+家庭用品は元の容器で保管し、子どもの手が届かないよう管理する。|Store household products in their original containers, out of children's reach.
+住民が家庭用品を誤って口にしました。何を飲んだかはまだ不明です。|A resident accidentally swallowed a household product. The substance is not yet known.
+何も確認せず探索へ戻る|Return to exploration without checking
+一人で様子を見る|Wait alone
+製品情報を確認し、中毒相談・救急機関の指示を受ける|Check product information and follow poison centre or emergency service instructions
+物質によって対応が異なります。製品情報を確認し、中毒相談窓口や救急機関の指示を受けます。重い症状は直ちに救急要請。|Responses differ by substance. Check product information and follow poison centre or emergency service guidance. Severe symptoms require immediate emergency assistance.
+沖縄県内の一部に分布する毒ヘビ。安全な距離を保つ。|Venomous snake found in parts of Okinawa. Keep a safe distance.
+沖縄本島北部に定着した外来種。近づかない。|Introduced species established in northern Okinawa Island. Do not approach.
+岩などに似た魚。海底の生物に触れない。|Fish resembling rocks. Do not touch seabed wildlife.
+棘を持つ魚。距離を保って観察する。|Fish with spines. Observe from a distance.
+棘による負傷に注意。触らない。|Spines can injure. Do not touch.
+長い棘を持つウニ。足元に注意する。|Sea urchin with long spines. Watch your step.
+生きた貝に触れたり持ち帰ったりしない。|Do not touch or take home live shells.
+海にすむヘビ。近づいたり捕まえたりしない。|Marine snakes. Do not approach or catch them.
+岩場などでは生物に直接触れない。|Do not directly touch wildlife in rocky areas.
+漂着した個体にも触れない。|Do not touch stranded individuals either.
+海岸で見かけても触れない。|Do not touch them on the shore.
+沖縄県内で自然毒による食中毒事例がある。自分で安全性を判断しない。|Natural toxin food poisoning has occurred in Okinawa. Do not assess safety yourself.
+事故を放置する|Ignore the incident
+探索を優先する|Prioritize exploration
+速やかに医療機関へ相談する|Promptly seek medical advice
+安全を確保し、監視員・救助隊へ知らせる|Ensure safety and alert lifeguards or rescuers
+同行者が食後に体調不良を訴えました。|A companion feels ill after eating.
+同行者がヘビにかまれました。|A companion was bitten by a snake.
+同行者が海の生物との接触で負傷しました。|A companion was injured by contact with marine wildlife.
+自然毒が疑われる場合は自己判断せず医療へ。|If a natural toxin is suspected, seek medical care rather than relying on your own judgement.
+毒ヘビの咬傷は緊急の医療対応が必要です。|Venomous snakebite requires urgent medical care.
+安全確保と早期の救助・医療への引き継ぎを優先します。生物によって応急対応は異なります。|Prioritize safety and prompt rescue and medical handover. First aid differs by species.
+沖縄でも見られる有毒植物。食用と確実に判断できない植物は食べない。|Toxic plant also found in Okinawa. Do not eat plants unless their edibility is certain.
+花壇で見かける植物にも有毒なものがある。食用植物とは区別する。|Some flowerbed plants are toxic. Keep them separate from edible plants.
+山菜採りでは食用と確実に判断できない植物を採らない。|When foraging, do not collect plants unless their edibility is certain.
+園芸植物。食用と混同しないよう保管・栽培場所を分ける。|Garden plant. Keep storage and growing areas separate from edible plants.
+観賞用植物。食用と確実に判断できないものは口にしない。|Ornamental plant. Do not consume anything unless its edibility is certain.
+園芸植物。花壇と家庭菜園は区別する。|Garden plant. Separate flowerbeds from food gardens.
+毒キノコ。外見だけで食用かどうか判断しない。|Toxic mushroom. Do not judge edibility from appearance alone.
+沖縄の海の危険生物。海底の生物に触れない。|Hazardous Okinawan marine wildlife. Do not touch seabed animals.
+岩場の生物には直接触れない。|Do not directly touch wildlife in rocky areas.
+医薬品は安全に管理し、他人の薬を使わない。|Store medicines safely and do not use another person's medicine.
+中毒だけでなく組織損傷につながる危険がある。子どもの手の届かない場所に保管する。|Risk of tissue injury as well as poisoning. Keep out of children's reach.
+症状が出るまで放置する|Ignore it until symptoms appear
+速やかに医療機関・救急へ相談する|Promptly contact medical or emergency services
+同行者が海の生物に接触して負傷しました。|A companion was injured by contact with marine wildlife.
+住民が誤飲した可能性があります。|A resident may have accidentally swallowed something hazardous.
+同行者が食用と判断できないものを口にしました。|A companion ate something of uncertain edibility.
+自己判断で放置せず、速やかに専門家・医療につなぐことが重要です。|Do not dismiss the incident on your own judgement. Arrange professional and medical assistance promptly.
+あなたは探索中に毒ヘビにかまれました。安全な場所で救助を待てる状況です。|You were bitten by a venomous snake while exploring and can wait for rescue in a safe location.
+遊泳中にクラゲに刺されました。近くに監視員がいます。|You were stung by a jellyfish while swimming. A lifeguard is nearby.
+海中で棘に接触し、痛みが出ました。安全に海から上がれる状況です。|You touched spines underwater and feel pain. You can safely exit the water.
+海辺でタコにかまれました。近くに同行者がいます。|You were bitten by an octopus at the shore. A companion is nearby.
+探索中に危険生物との接触で負傷しました。安全を確保して対応を選びましょう。|You were injured by contact with hazardous wildlife while exploring. Ensure safety and choose a response.
+沖縄県：気をつけよう！！海のキケン生物|Okinawa Prefecture: hazardous marine wildlife (Japanese)
+消費者庁：毒キノコによる食中毒に注意|Consumer Affairs Agency: mushroom poisoning (Japanese)
+日本中毒情報センター：中毒事故が起こったら|Japan Poison Information Center: poisoning incidents (Japanese)
+沖縄県：ハブの分布|Okinawa Prefecture: habu distribution (Japanese)
+沖縄県：食中毒に関する情報|Okinawa Prefecture: food poisoning (Japanese)
+厚生労働省：有毒植物による食中毒に注意|MHLW: toxic plant food poisoning (Japanese)
+厚生労働省：自然毒のリスクプロファイル|MHLW: natural toxin risk profiles (Japanese)
+ヒント：安全の確保と専門家への早期連絡を優先。|Hint: prioritize safety and early contact with professionals.
+探索マップ|Exploration map
+三人称3D探索|Third-person 3D exploration
+移動|Move
+上|Up
+左|Left
+下|Down
+右|Right
+閉じる|Close

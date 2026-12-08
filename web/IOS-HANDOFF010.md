@@ -1,0 +1,7 @@
+# No.011 — iOS internal test preparation (not a native project)
+
+1. Use v0.10.0 index.html and embedded assets as offline WebView content; preserve original game behavior. Verify WKWebView supports WebGL and local storage in the chosen packaging strategy. Do not rely on public hosting for bundled assets.
+2. Configure landscape left/right as preferred gameplay orientations and portrait support. Verify safe areas, rotation, small iPhones, iPad layout and interrupted touches; avoid resetting position, depth, points or inventory.
+3. Run native build and simulator tests for launch, all 8 fields, save/restore, language, observation, training, doctor rescue, FREE/PRO preview, offline use, background/resume and external source links. Verify real GPU rendering, context loss fallback, memory, frame timing, heat and battery on physical iPhone. Quality settings must not affect simulation results.
+4. Confirm bundle identifier, signing, version/build, App Store Connect record and privacy declarations against actual app behavior. PRO remains a development-only switch; no paid feature or networking is available.
+5. Before upload: retain build logs, test evidence, known limitations and source backup. Internal TestFlight may follow once native build and essential device checks pass and content is approved for the intended testers. External/public release requires medical review, region-specific safety guidance, localization quality, and truthful store metadata. No automatic Apple submission.

@@ -1,0 +1,47 @@
+PASS landscape layout active
+PASS landscape no page overflow
+PASS world useful height
+PASS pad left, actions right
+PASS forest props
+PASS forest spawn clear
+PASS forest objectives clear
+PASS forest collision center
+PASS forest collision stops approach
+PASS mainland props
+PASS mainland spawn clear
+PASS mainland objectives clear
+PASS mainland collision center
+PASS mainland collision stops approach
+PASS town props
+PASS town spawn clear
+PASS town objectives clear
+PASS town collision center
+PASS town collision stops approach
+PASS beach props
+PASS beach spawn clear
+PASS beach objectives clear
+PASS beach collision center
+PASS beach collision stops approach
+PASS land objective reachability on quarter-unit grid
+PASS town clinic and lab
+PASS forest has tropical trees
+PASS mainland has conifers
+PASS town roads marked
+PASS travel town
+PASS landscape doctor opens
+PASS modal scroll fit
+PASS sea buttons visible
+PASS landscape sea fits
+PASS all sea controls visible without scrolling
+PASS dive target
+PASS portrait enabled
+PASS portrait no horizontal overflow
+PASS rotate retains ocean state
+PASS portrait orientation hint
+PASS landscape reflow
+PASS input cleared after rotate
+PASS 40 locales retained
+PASS english landscape label
+PASS english no horizontal overflow
+PASS no JS errors
+46 checks passed

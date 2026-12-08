@@ -1,0 +1,15 @@
+PASS offline injected page initializes
+PASS native bridge snapshot is valid
+PASS native suspend clears held input
+PASS native snapshot restore
+PASS native write failure surfaced
+PASS native write recovery
+PASS portrait preserves restored progress
+PASS landscape preserves restored progress
+JS errors: []
+PASS native bridge simulation has no JS errors
+UNVERIFIED real file / storage: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/doku_doc_no011/web/index.html
+Call log:
+  - navigating to "file:///mnt/data/doku_doc_no011/web/index.html", waiting until "domcontentloaded"
+
+9 checks passed

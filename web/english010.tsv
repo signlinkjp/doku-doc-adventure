@@ -1,0 +1,40 @@
+id	info	scene	hint
+onioko	A fish found around rocky reefs. Beware of its spines.	A companion was injured by a fish spine near a rock.	Do not pursue the fish; request help from a safe place.
+smallstone	A fish found on sandy seabeds. Avoid placing hands or feet carelessly on the bottom.	A companion injured their foot on a sandy seabed.	Prioritize the injured person's safety over searching the seabed for the cause.
+firecoral	A cnidarian that can irritate skin on contact.	A companion reports skin pain after touching coral.	Avoid touching coral and tell a lifeguard about the incident.
+worm	Found around stones and other surfaces on the seabed. Do not touch with bare hands.	A companion reports hand pain after touching a seabed organism.	You do not need to capture the organism involved.
+hydroid	An organism attached to surfaces such as rocky reefs. Avoid contact.	A companion reports a skin reaction after touching a rock.	Be aware of organisms attached to rocks.
+iramo	A cnidarian found on rocky reefs. Appearance alone cannot establish safety.	A person reports pain after contact while observing a reef.	Stop contact and seek rescue assistance.
+lyngbya	Harmful mats of cyanobacteria have been reported in Okinawa.	A person reports a skin reaction after touching an algae-like mat in shallow water.	Check local bloom reports and swimming advisories.
+hanabusa	Found in shallow marine environments including sandy bottoms. Observe without touching.	A companion was injured after touching an organism in shallow water.	Even if it resembles a flower, avoid touching it.
+aconite	Do not collect wild plants unless their edibility is established.	A companion feels unwell after eating gathered wild plants.	Tell medical staff where the plants were collected and what was eaten.
+datura	Keep ornamental plants separate from food crops.	Someone feels unwell after eating a plant near a vegetable garden.	A garden plant is not necessarily edible.
+lycoris	An ornamental plant. Do not confuse it with edible plants.	Someone may have eaten a plant from a flower bed.	Do not eat plants whose edibility is uncertain.
+pokeweed	Do not assume that wild plants are edible.	Someone feels unwell after eating plants collected on a walk.	Tell medical staff about remaining food or available photographs.
+waterhemlock	Do not judge waterside wild plants by appearance alone.	Someone feels unwell after eating wild plants gathered near water.	Mistaken ingestion can also involve plants growing near water.
+omphalotus	Determining whether wild mushrooms are edible requires expertise.	Someone feels unwell after eating a dish made with gathered mushrooms.	Do not serve the same dish to other people.
+amanita	Some wild mushrooms can cause severe poisoning.	Someone reports having eaten a white mushroom collected in a forest.	Do not assume safety based on appearance or current symptoms.
+kaentake	Do not touch or eat unfamiliar mushrooms.	A companion is worried after touching an unfamiliar mushroom.	Stop collecting or touching it and consult a professional.
+puffer	Do not rely on your own judgment to prepare this fish or decide whether it is edible.	Someone reports feeling ill after eating a fish they brought home.	Stop eating and prioritize contacting medical professionals.
+shellfood	Follow harvesting restrictions and food safety advisories.	A group feels unwell after eating shellfish they collected.	Tell medical staff where the shellfish were collected and what was eaten.
+ciguatera	Follow regional seafood safety advisories.	A traveler reports feeling ill after eating a fish dish.	A fish's appearance alone cannot establish food safety.
+potato	Pay attention to sprouting and greening, and follow official food safety guidance.	A participant feels unwell after a cooking class.	Check the condition of the ingredients used and tell medical staff.
+gourd	Even edible produce can require food safety precautions.	Someone feels unwell after eating a home-cooked meal.	Stop serving the dish and seek medical advice.
+bleach	Follow the product label and store the product safely.	A household product entered someone's eye during cleaning.	Check the product label and promptly seek appropriate emergency guidance.
+kerosene	Keep it in a dedicated container, separate from beverages.	Someone accidentally swallowed a stored liquid.	Report the container information and avoid improvised treatment.
+soap	Keep it out of children's reach.	A young child put a bathroom product in their mouth.	Identify the product and circumstances of the incident.
+shampoo	Store out of children's reach.	Someone reports eye pain after a product entered their eye during bathing.	Ask a professional about the response appropriate to the product.
+cosmetic	Store separately from food.	A child may have swallowed a product from a dressing table.	Identify the product and contact a poison information service.
+remover	Close the container after use and store it safely.	Someone accidentally drank a liquid left on a table.	Identify the container and describe the incident to a professional.
+pesticide	Use according to the label and store safely.	Someone reports feeling unwell after using a household product.	Do not re-enter an unsafe area; consult a professional.
+fragrance	Store separately from food and drinks.	Someone may have swallowed a room fragrance product.	Identify the product and the circumstances of the incident.
+transfer	Do not transfer household products into food or drink containers.	Someone reports drinking from a bottle with unknown contents.	Do not guess what the container held.
+au_brown	A venomous snake found in habitats including eastern Australian grasslands. Keep your distance.	A companion was bitten by a snake on a grassland trail.	Avoid making them run; arrange local emergency medical care.
+au_redback	A spider also found near homes. Avoid reaching into concealed spaces.	A companion reports pain after a spider bite in a sheltered part of the supply station.	Prioritize professional advice over returning to search for the cause.
+au_tiger	A venomous Australian snake found in habitats including wetlands and grasslands. Be cautious around fallen logs.	A companion was bitten by a snake while walking through damp grassland.	Minimize movement and follow emergency service instructions.
+am_bushmaster	A venomous snake of tropical forests in the Amazon basin. Keep your distance on the forest floor.	A companion was bitten on the forest floor. You can contact the research station.	Prioritize keeping them still and arranging medical transport, not capturing the snake.
+am_frog	A poison frog found in the Amazon basin. Observe wild amphibians without touching them.	A companion reports feeling unwell after touching a wild frog.	Stop contact and tell a professional about the symptoms and circumstances.
+am_ant	An ant found in tropical forests of Central and South America. Keep away from nests and individuals.	A companion reports pain after an ant sting at the base of a tree.	Prevent further incidents and tell rescue staff about changes in symptoms.
+reef_stone	A fish with venomous spines found along Australian coasts. Avoid stepping carelessly on the seabed.	A companion reports severe pain after injuring a foot on a reef.	Seek safe rescue and medical care rather than searching underwater for the cause.
+reef_cone	Marine snails of tropical waters. Do not pick up living specimens, even if their shells are beautiful.	A companion reports a sting after picking up a shell.	Do not touch the shell again; promptly arrange emergency medical care.
+reef_jelly	Dangerous jellyfish occur along tropical Australian coasts. Follow local swimming warnings.	A companion became unwell after contact with a jellyfish while swimming.	Ensure your own safety and contact lifeguards and emergency services.

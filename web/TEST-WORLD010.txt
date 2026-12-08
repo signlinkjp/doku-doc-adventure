@@ -1,0 +1,217 @@
+Initial errors: []
+PASS 69 unique lessons
+PASS 40 locale choices
+PASS 69 model mappings
+PASS 8 exploration fields + museum
+PASS FREE locks australia
+PASS FREE locks amazon
+PASS FREE locks reef
+PASS FREE domestic sea
+PASS PRO preview active
+PASS PRO travel australia
+PASS clear spawn australia
+PASS 3 regional lessons australia
+PASS regional supplement australia
+PASS regional lab australia
+PASS regional clinic australia
+PASS obstacles australia
+PASS PRO travel amazon
+PASS clear spawn amazon
+PASS 3 regional lessons amazon
+PASS regional supplement amazon
+PASS regional lab amazon
+PASS regional clinic amazon
+PASS obstacles amazon
+PASS PRO travel reef
+PASS clear spawn reef
+PASS 3 regional lessons reef
+PASS regional supplement reef
+PASS reef dive control
+PASS reef depth target
+PASS near habu
+PASS master habu
+PASS near fungi
+PASS master fungi
+PASS near jelly
+PASS master jelly
+PASS near star
+PASS master star
+PASS near octo
+PASS master octo
+PASS near cleaner
+PASS master cleaner
+PASS near hime
+PASS master hime
+PASS near taiwan
+PASS master taiwan
+PASS near stone
+PASS master stone
+PASS near lion
+PASS master lion
+PASS near catfish
+PASS master catfish
+PASS near urchin
+PASS master urchin
+PASS near cone
+PASS master cone
+PASS near seasnake
+PASS master seasnake
+PASS near anemone
+PASS master anemone
+PASS near physalia
+PASS master physalia
+PASS near velella
+PASS master velella
+PASS near coconut
+PASS master coconut
+PASS near alocasia
+PASS master alocasia
+PASS near flower
+PASS master flower
+PASS near veratrum
+PASS master veratrum
+PASS near gloriosa
+PASS master gloriosa
+PASS near colchicum
+PASS master colchicum
+PASS near snowflake
+PASS master snowflake
+PASS near mush2
+PASS master mush2
+PASS near mush3
+PASS master mush3
+PASS near flowerurchin
+PASS master flowerurchin
+PASS near anemone2
+PASS master anemone2
+PASS near medicine
+PASS master medicine
+PASS near battery
+PASS master battery
+PASS near onioko
+PASS hint onioko
+PASS master onioko
+PASS near smallstone
+PASS hint smallstone
+PASS master smallstone
+PASS near firecoral
+PASS hint firecoral
+PASS master firecoral
+PASS near worm
+PASS hint worm
+PASS master worm
+PASS near hydroid
+PASS hint hydroid
+PASS master hydroid
+PASS near iramo
+PASS hint iramo
+PASS master iramo
+PASS near lyngbya
+PASS hint lyngbya
+PASS master lyngbya
+PASS near hanabusa
+PASS hint hanabusa
+PASS master hanabusa
+PASS near aconite
+PASS hint aconite
+PASS master aconite
+PASS near datura
+PASS hint datura
+PASS master datura
+PASS near lycoris
+PASS hint lycoris
+PASS master lycoris
+PASS near pokeweed
+PASS hint pokeweed
+PASS master pokeweed
+PASS near waterhemlock
+PASS hint waterhemlock
+PASS master waterhemlock
+PASS near omphalotus
+PASS hint omphalotus
+PASS master omphalotus
+PASS near amanita
+PASS hint amanita
+PASS master amanita
+PASS near kaentake
+PASS hint kaentake
+PASS master kaentake
+PASS near puffer
+PASS hint puffer
+PASS master puffer
+PASS near shellfood
+PASS hint shellfood
+PASS master shellfood
+PASS near ciguatera
+PASS hint ciguatera
+PASS master ciguatera
+PASS near potato
+PASS hint potato
+PASS master potato
+PASS near gourd
+PASS hint gourd
+PASS master gourd
+PASS near bleach
+PASS hint bleach
+PASS master bleach
+PASS near kerosene
+PASS hint kerosene
+PASS master kerosene
+PASS near soap
+PASS hint soap
+PASS master soap
+PASS near shampoo
+PASS hint shampoo
+PASS master shampoo
+PASS near cosmetic
+PASS hint cosmetic
+PASS master cosmetic
+PASS near remover
+PASS hint remover
+PASS master remover
+PASS near pesticide
+PASS hint pesticide
+PASS master pesticide
+PASS near fragrance
+PASS hint fragrance
+PASS master fragrance
+PASS near transfer
+PASS hint transfer
+PASS master transfer
+PASS near au_brown
+PASS hint au_brown
+PASS master au_brown
+PASS near au_redback
+PASS hint au_redback
+PASS master au_redback
+PASS near au_tiger
+PASS hint au_tiger
+PASS master au_tiger
+PASS near am_bushmaster
+PASS hint am_bushmaster
+PASS master am_bushmaster
+PASS near am_frog
+PASS hint am_frog
+PASS master am_frog
+PASS near am_ant
+PASS hint am_ant
+PASS master am_ant
+PASS near reef_stone
+PASS hint reef_stone
+PASS master reef_stone
+PASS near reef_cone
+PASS hint reef_cone
+PASS master reef_cone
+PASS near reef_jelly
+PASS hint reef_jelly
+PASS master reef_jelly
+PASS all 69 mastered
+PASS reward once
+PASS museum final page
+PASS downgrade relocates, preserves collection
+PASS English setting preserves progress
+PASS reef dive progression
+PASS portrait retained
+Renderer: Canvas fallback
+PASS no JS errors
+214 checks passed

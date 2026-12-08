@@ -1,0 +1,170 @@
+Initial errors: []
+PASS 60 IDs and sources
+PASS 60 model mappings
+PASS 40 locales
+PASS 30 unique scenes and hints
+PASS new positions clear
+PASS landscape
+PASS nearest habu
+PASS observation and rescue habu
+PASS nearest fungi
+PASS observation and rescue fungi
+PASS nearest jelly
+PASS observation and rescue jelly
+PASS nearest star
+PASS observation and rescue star
+PASS nearest octo
+PASS observation and rescue octo
+PASS nearest cleaner
+PASS observation and rescue cleaner
+PASS nearest hime
+PASS observation and rescue hime
+PASS nearest taiwan
+PASS observation and rescue taiwan
+PASS nearest stone
+PASS observation and rescue stone
+PASS nearest lion
+PASS observation and rescue lion
+PASS nearest catfish
+PASS observation and rescue catfish
+PASS nearest urchin
+PASS observation and rescue urchin
+PASS nearest cone
+PASS observation and rescue cone
+PASS nearest seasnake
+PASS observation and rescue seasnake
+PASS nearest anemone
+PASS observation and rescue anemone
+PASS nearest physalia
+PASS observation and rescue physalia
+PASS nearest velella
+PASS observation and rescue velella
+PASS nearest coconut
+PASS observation and rescue coconut
+PASS nearest alocasia
+PASS observation and rescue alocasia
+PASS nearest flower
+PASS observation and rescue flower
+PASS nearest veratrum
+PASS observation and rescue veratrum
+PASS nearest gloriosa
+PASS observation and rescue gloriosa
+PASS nearest colchicum
+PASS observation and rescue colchicum
+PASS nearest snowflake
+PASS observation and rescue snowflake
+PASS nearest mush2
+PASS observation and rescue mush2
+PASS nearest mush3
+PASS observation and rescue mush3
+PASS nearest flowerurchin
+PASS observation and rescue flowerurchin
+PASS nearest anemone2
+PASS observation and rescue anemone2
+PASS nearest medicine
+PASS observation and rescue medicine
+PASS nearest battery
+PASS observation and rescue battery
+PASS nearest onioko
+PASS hint onioko
+PASS observation and rescue onioko
+PASS nearest smallstone
+PASS hint smallstone
+PASS observation and rescue smallstone
+PASS nearest firecoral
+PASS hint firecoral
+PASS observation and rescue firecoral
+PASS nearest worm
+PASS hint worm
+PASS observation and rescue worm
+PASS nearest hydroid
+PASS hint hydroid
+PASS observation and rescue hydroid
+PASS nearest iramo
+PASS hint iramo
+PASS observation and rescue iramo
+PASS nearest lyngbya
+PASS hint lyngbya
+PASS observation and rescue lyngbya
+PASS nearest hanabusa
+PASS hint hanabusa
+PASS observation and rescue hanabusa
+PASS nearest aconite
+PASS hint aconite
+PASS observation and rescue aconite
+PASS nearest datura
+PASS hint datura
+PASS observation and rescue datura
+PASS nearest lycoris
+PASS hint lycoris
+PASS observation and rescue lycoris
+PASS nearest pokeweed
+PASS hint pokeweed
+PASS observation and rescue pokeweed
+PASS nearest waterhemlock
+PASS hint waterhemlock
+PASS observation and rescue waterhemlock
+PASS nearest omphalotus
+PASS hint omphalotus
+PASS observation and rescue omphalotus
+PASS nearest amanita
+PASS hint amanita
+PASS observation and rescue amanita
+PASS nearest kaentake
+PASS hint kaentake
+PASS observation and rescue kaentake
+PASS nearest puffer
+PASS hint puffer
+PASS observation and rescue puffer
+PASS nearest shellfood
+PASS hint shellfood
+PASS observation and rescue shellfood
+PASS nearest ciguatera
+PASS hint ciguatera
+PASS observation and rescue ciguatera
+PASS nearest potato
+PASS hint potato
+PASS observation and rescue potato
+PASS nearest gourd
+PASS hint gourd
+PASS observation and rescue gourd
+PASS nearest bleach
+PASS hint bleach
+PASS observation and rescue bleach
+PASS nearest kerosene
+PASS hint kerosene
+PASS observation and rescue kerosene
+PASS nearest soap
+PASS hint soap
+PASS observation and rescue soap
+PASS nearest shampoo
+PASS hint shampoo
+PASS observation and rescue shampoo
+PASS nearest cosmetic
+PASS hint cosmetic
+PASS observation and rescue cosmetic
+PASS nearest remover
+PASS hint remover
+PASS observation and rescue remover
+PASS nearest pesticide
+PASS hint pesticide
+PASS observation and rescue pesticide
+PASS nearest fragrance
+PASS hint fragrance
+PASS observation and rescue fragrance
+PASS nearest transfer
+PASS hint transfer
+PASS observation and rescue transfer
+PASS 60 mastered
+PASS repeat rewards prevented
+PASS 60 museum tiles
+PASS museum page 4 remaining 12
+PASS sea travel
+PASS dive target
+PASS language and collection
+PASS Japanese restored
+PASS 60 guide records
+PASS portrait layout and zone preserved
+PASS new model preview rendered
+PASS no JS errors
+168 checks passed

@@ -1,0 +1,110 @@
+[
+  {
+    "file": "ground-grass.glb",
+    "author": "Kenney",
+    "license": "CC0-1.0 (mirror README; original pack catalog corroborates)",
+    "original": "https://kenney.nl/assets/nature-kit",
+    "mirror": "https://github.com/Hidencod/tge-assets/blob/main/packs/nature-kit/ground-grass.glb",
+    "git_blob_sha": "a930ac49ab3d60e94449ce79dd88d420086be5f3",
+    "use": "environment only",
+    "retrieved": "2026-12-08",
+    "sha256": "44f0023bc3c80ce9180a825a34e908c9ff2e6dabf3376a2d180c6d8418991a99",
+    "bytes": 1576,
+    "mesh_count": 1,
+    "vertices": 4,
+    "triangles": 2,
+    "bounds": [
+      [
+        -0.5,
+        -0.05,
+        -0.5
+      ],
+      [
+        0.5,
+        -0.05,
+        0.5
+      ]
+    ],
+    "materials": 1,
+    "images": 0,
+    "animations": 0,
+    "original_triangles": 2,
+    "removed_degenerate_faces": 0,
+    "prepared_sha256": "44f0023bc3c80ce9180a825a34e908c9ff2e6dabf3376a2d180c6d8418991a99",
+    "prepared_bytes": 1576,
+    "result": "PASS_STATIC_GEOMETRY",
+    "integration": "NOT_IN_GAME"
+  },
+  {
+    "file": "ground-riveropen.glb",
+    "author": "Kenney",
+    "license": "CC0-1.0 (mirror README; original pack catalog corroborates)",
+    "original": "https://kenney.nl/assets/nature-kit",
+    "mirror": "https://github.com/Hidencod/tge-assets/blob/main/packs/nature-kit/ground-riveropen.glb",
+    "git_blob_sha": "b15a823e174fb578a810e9ce816fc79ae296126d",
+    "use": "environment only",
+    "retrieved": "2026-12-08",
+    "sha256": "8de650ba6dff0f4dcba078c343b6e9927edc3a32efc9a042850aca45696cc4d5",
+    "bytes": 1852,
+    "mesh_count": 1,
+    "vertices": 8,
+    "triangles": 6,
+    "bounds": [
+      [
+        -0.5,
+        -0.10000000074505806,
+        -0.5
+      ],
+      [
+        0.5,
+        -0.10000000074505806,
+        0.5
+      ]
+    ],
+    "materials": 1,
+    "images": 0,
+    "animations": 0,
+    "original_triangles": 8,
+    "removed_degenerate_faces": 2,
+    "prepared_sha256": "3ebbc26edce53d5e76df0cc99c1c5852e37ef661ba93bdaa8b4624ebd58e0011",
+    "prepared_bytes": 1532,
+    "result": "PASS_STATIC_GEOMETRY_AFTER_CLEANUP",
+    "integration": "NOT_IN_GAME"
+  },
+  {
+    "file": "cliff-corner-rock.glb",
+    "author": "Kenney",
+    "license": "CC0-1.0 (mirror README; original pack catalog corroborates)",
+    "original": "https://kenney.nl/assets/nature-kit",
+    "mirror": "https://github.com/Hidencod/tge-assets/blob/main/packs/nature-kit/cliff-corner-rock.glb",
+    "git_blob_sha": "f88903f53cd857e863722e9bc0b610d3b08b67c6",
+    "use": "environment only",
+    "retrieved": "2026-12-08",
+    "sha256": "36020a0c9f009bf7ab86eb6221d05b40533093d80d609df8cfc1c68a6be76744",
+    "bytes": 2360,
+    "mesh_count": 1,
+    "vertices": 24,
+    "triangles": 12,
+    "bounds": [
+      [
+        -0.5,
+        -0.05,
+        0.33150002360343933
+      ],
+      [
+        -0.33149999380111694,
+        0.95,
+        0.5
+      ]
+    ],
+    "materials": 1,
+    "images": 0,
+    "animations": 0,
+    "original_triangles": 12,
+    "removed_degenerate_faces": 0,
+    "prepared_sha256": "36020a0c9f009bf7ab86eb6221d05b40533093d80d609df8cfc1c68a6be76744",
+    "prepared_bytes": 2360,
+    "result": "PASS_STATIC_GEOMETRY",
+    "integration": "NOT_IN_GAME"
+  }
+]
