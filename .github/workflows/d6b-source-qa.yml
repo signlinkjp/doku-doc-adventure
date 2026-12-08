@@ -1,0 +1,24 @@
+name: D6B source transfer and render verification
+on:
+  push:
+    branches: [develop/no015-d6b-qa]
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Export exact source
+        run: |
+          mkdir -p /tmp/d6b-source
+          git archive HEAD | tar -x -C /tmp/d6b-source
+      - uses: actions/upload-artifact@v4
+        with:
+          name: d6b-source
+          path: /tmp/d6b-source
+          include-hidden-files: true
+          retention-days: 1
