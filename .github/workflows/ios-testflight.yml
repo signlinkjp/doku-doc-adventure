@@ -38,8 +38,8 @@ on:
       upload:
         description: "yes = TestFlight（内部テスト）へアップロード"
         type: choice
-        options: [no, yes]
-        default: no
+        options: ["no", "yes"]
+        default: "no"
 
 permissions:
   contents: read
