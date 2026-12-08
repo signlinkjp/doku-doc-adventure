@@ -1,0 +1,48 @@
+PASS no startup errors
+PASS all 69 lessons, 40 locales, 8 fields
+PASS landscape edge-to-edge
+PASS landscape controls fit
+PASS menu initially closed
+PASS stick right
+PASS release right
+PASS stick down,right
+PASS release down,right
+PASS stick down
+PASS release down
+PASS stick down,left
+PASS release down,left
+PASS stick left
+PASS release left
+PASS stick left,up
+PASS release left,up
+PASS stick up
+PASS release up
+PASS stick right,up
+PASS release right,up
+PASS center dead zone
+PASS stick physically moves avatar
+PASS field drag rotates camera
+PASS two finger move and camera simultaneously
+PASS two finger release clears move
+PASS keyboard retained
+PASS keyboard release
+PASS suspend releases pointer
+PASS menu opens region modal
+PASS sea controls fit
+PASS sea field fullscreen
+PASS dive retained
+PASS portrait edge-to-edge
+PASS portrait controls fit
+PASS rotation preserves zone/depth target
+PASS doctor still reachable
+PASS 40 selectable languages
+PASS English unchanged
+PASS settings accessible
+PASS safe inset HUD margin
+PASS safe inset field still edge-to-edge
+PASS small landscape full field
+PASS small landscape controls fit
+PASS small sea controls clear minimap
+PASS no JavaScript errors
+Renderer: {'mode': 'auto', 'renderer': 'Canvas', 'width': 1001, 'height': 480, 'material': 'flat Canvas', 'rockReady': False, 'gpuError': None, 'draws': 0, 'triangles': 0, 'textured': 0}
+46 checks passed

@@ -1,0 +1,26 @@
+from pathlib import Path
+import re,base64,io
+from PIL import Image
+p=Path(__file__).parent
+s=(p/'index.html').read_text()
+assert 'No.015B GPU' not in s
+# Offline texture with a smaller derivative of existing CC0 material, avoiding file:// CORS and NPOT issues.
+img=Image.open(p/'assets/no014b/rock_01_diff_1k.jpg').convert('RGB').resize((256,256),Image.Resampling.LANCZOS)
+out=io.BytesIO();img.save(out,format='JPEG',quality=78,optimize=True)
+tex='data:image/jpeg;base64,'+base64.b64encode(out.getvalue()).decode()
+vs='''attribute vec3 p; attribute vec3 n; uniform mat4 vp; uniform vec3 pos,sz; uniform mat3 rotation; varying vec3 world,N; varying float dist; void main(){world=rotation*(p*sz)+pos;N=normalize(rotation*(n/max(abs(sz),vec3(.001))));gl_Position=vp*vec4(world,1.);dist=gl_Position.w;}'''
+fs='''precision mediump float; uniform vec3 color,fogColor,eye; uniform vec2 fogRange; uniform float rockMix,roughness,metallic; uniform sampler2D rockTex; varying vec3 world,N; varying float dist;
+const float PI=3.14159265;
+void main(){vec3 n=normalize(N),l=normalize(vec3(-.4,.9,.5)),v=normalize(eye-world),h=normalize(l+v);vec3 weights=pow(abs(n),vec3(4.));weights/=max(.001,weights.x+weights.y+weights.z);vec3 tex=vec3(1.);if(rockMix>.01){tex=texture2D(rockTex,world.zy*.65).rgb*weights.x+texture2D(rockTex,world.xz*.65).rgb*weights.y+texture2D(rockTex,world.xy*.65).rgb*weights.z;}vec3 base=pow(clamp(color*mix(vec3(1.),tex*1.45,rockMix),0.,1.),vec3(2.2));float nl=max(dot(n,l),0.),nv=max(dot(n,v),.001),nh=max(dot(n,h),0.),vh=max(dot(v,h),0.);float a=roughness*roughness,a2=a*a,den=nh*nh*(a2-1.)+1.;float D=a2/max(.001,PI*den*den);float k=(roughness+1.)*(roughness+1.)/8.;float G=nl/(nl*(1.-k)+k)*nv/(nv*(1.-k)+k);vec3 F0=mix(vec3(.04),base,metallic),F=F0+(1.-F0)*pow(1.-vh,5.);vec3 spec=D*G*F/max(.004,4.*nl*nv);vec3 diffuse=(1.-F)*(1.-metallic)*base/PI;vec3 ambient=base*mix(vec3(.34,.31,.27),vec3(.66,.76,.80),n.y*.5+.5);vec3 lit=ambient+(diffuse+spec)*nl*1.6;vec3 srgb=pow(clamp(lit,0.,1.),vec3(1./2.2));float f=smoothstep(fogRange.x,fogRange.y,dist);gl_FragColor=vec4(mix(srgb,fogColor,f),1.);}'''
+start=s.index('let loc={},pp,nn;if(gl)'); end=s.index('\nconst cube=',start)
+block='''// No.015B GPU: physically based direct-light BRDF; no IBL/shadow-map claim.\nlet loc={},pp,nn,rockTex=null,rockReady=false,gpuError=null,stats015B={draws:0,triangles:0,textured:0};\nconst GPU015B_VS=%s;\nconst GPU015B_FS=%s;\nif(gl){try{let prog=gl.createProgram();gl.attachShader(prog,shader(gl.VERTEX_SHADER,GPU015B_VS));gl.attachShader(prog,shader(gl.FRAGMENT_SHADER,GPU015B_FS));gl.linkProgram(prog);if(!gl.getProgramParameter(prog,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(prog));gl.useProgram(prog);gl.enable(gl.DEPTH_TEST);for(let n of ['vp','pos','sz','color','rotation','fogColor','fogRange','eye','rockMix','roughness','metallic','rockTex'])loc[n]=gl.getUniformLocation(prog,n);pp=gl.getAttribLocation(prog,'p');nn=gl.getAttribLocation(prog,'n');rockTex=gl.createTexture();gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,rockTex);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,1,1,0,gl.RGBA,gl.UNSIGNED_BYTE,new Uint8Array([255,255,255,255]));gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);gl.uniform1i(loc.rockTex,0);const image=new Image();image.onload=()=>{try{gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,rockTex);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,image);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);rockReady=gl.getError()===gl.NO_ERROR}catch(e){gpuError=String(e)}};image.onerror=()=>gpuError='Rock texture decode failed';image.src=%s;}catch(e){gpuError=String(e);gl=null;canvas.style.display='none';enabled=false;window.graphicsStatus=()=>({renderer:'2D',error:gpuError});window.render3D=()=>{};return}}\n'''%(repr(vs),repr(fs),repr(tex))
+# repr strings include escaped newlines and no JS invalid escapes.
+s=s[:start]+block+s[end:]
+old='gl.uniform3fv(loc.color,rgb(c));gl.drawArrays(gl.TRIANGLES,0,m.count)'
+new='gl.uniform3fv(loc.color,rgb(c));const rock=m===A006[\'cliff-corner-rock\']&&rockReady&&S.quality!==\'low\';gl.uniform1f(loc.rockMix,rock?.72:0);gl.uniform1f(loc.roughness,rock?.88:.73);gl.uniform1f(loc.metallic,0);gl.drawArrays(gl.TRIANGLES,0,m.count);stats015B.draws++;stats015B.triangles+=m.count/3;if(rock)stats015B.textured++'
+assert s.count(old)==1;s=s.replace(old,new)
+s=s.replace('if(gl){gl.clearColor(0,0,0,0);','if(gl){stats015B={draws:0,triangles:0,textured:0};gl.clearColor(0,0,0,0);',1)
+s=s.replace('if(gl)gl.uniformMatrix4fv(loc.vp,false,new Float32Array(vp));terrain014B(zone);','if(gl){gl.uniformMatrix4fv(loc.vp,false,new Float32Array(vp));gl.uniform3fv(loc.eye,eye)}terrain014B(zone);',1)
+s=s.replace("renderer:gl?'WebGL':'Canvas',width:canvas.width,height:canvas.height}","renderer:gl?'WebGL':'Canvas',width:canvas.width,height:canvas.height,material:gl?'GGX direct-light':'flat Canvas',rockReady,gpuError,draws:stats015B.draws,triangles:stats015B.triangles,textured:stats015B.textured}",1)
+(p/'index.html').write_text(s)
+print('texture derivative',len(out.getvalue()),'bytes; source',len(s.encode()))
