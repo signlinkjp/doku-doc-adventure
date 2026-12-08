@@ -1,0 +1,199 @@
+{
+  "source": "Hidencod/tge-assets",
+  "author": "Kenney",
+  "license": "CC0-1.0",
+  "source_tree": "910146fb1a9e598f9eafd3bf0fa6ef8294d5f693",
+  "checked": "2026-12-09 JST",
+  "role": "background candidate; structural QA only",
+  "results": [
+    {
+      "name": "nature-kit/rock-smalla",
+      "path": "web/assets/no015c/nature-kit/rock-smalla.glb",
+      "source_path": "packs/nature-kit/rock-smalla.glb",
+      "sha": "b10a84af676bd17d0b7dfd2835823cfc3ecc4021",
+      "bytes": 3044,
+      "license_url": "https://kenney.nl/assets/nature-kit",
+      "triangles": 16,
+      "vertices": 60,
+      "local_bounds": [
+        [
+          -0.1804,
+          2.25597316e-17,
+          -0.1804
+        ],
+        [
+          0.1804,
+          0.191224009,
+          0.1804
+        ]
+      ],
+      "meshes": 1,
+      "materials": 2,
+      "textures": 0,
+      "animations": 0,
+      "skins": 0
+    },
+    {
+      "name": "nature-kit/rock-largec",
+      "path": "web/assets/no015c/nature-kit/rock-largec.glb",
+      "source_path": "packs/nature-kit/rock-largec.glb",
+      "sha": "2cdf83e8a9e681a0b1c6aef4d9933d772d3ebc65",
+      "bytes": 7004,
+      "license_url": "https://kenney.nl/assets/nature-kit",
+      "triangles": 72,
+      "vertices": 264,
+      "local_bounds": [
+        [
+          -0.5322049,
+          -2.70716786e-16,
+          -0.507831037
+        ],
+        [
+          0.5322049,
+          0.321112,
+          0.507831037
+        ]
+      ],
+      "meshes": 1,
+      "materials": 2,
+      "textures": 0,
+      "animations": 0,
+      "skins": 0
+    },
+    {
+      "name": "nature-kit/cliff-block-rock",
+      "path": "web/assets/no015c/nature-kit/cliff-block-rock.glb",
+      "source_path": "packs/nature-kit/cliff-block-rock.glb",
+      "sha": "99a0e4e26abd922e93d13d36e79f8639f4e73af0",
+      "bytes": 2776,
+      "license_url": "https://kenney.nl/assets/nature-kit",
+      "triangles": 12,
+      "vertices": 48,
+      "local_bounds": [
+        [
+          -0.5,
+          0,
+          -0.5
+        ],
+        [
+          0.5,
+          1,
+          0.5
+        ]
+      ],
+      "meshes": 1,
+      "materials": 2,
+      "textures": 0,
+      "animations": 0,
+      "skins": 0
+    },
+    {
+      "name": "nature-kit/tree-fat",
+      "path": "web/assets/no015c/nature-kit/tree-fat.glb",
+      "source_path": "packs/nature-kit/tree-fat.glb",
+      "sha": "c62128c0eca4812e6784349b362ce99ac325ef36",
+      "bytes": 5576,
+      "license_url": "https://kenney.nl/assets/nature-kit",
+      "triangles": 50,
+      "vertices": 192,
+      "local_bounds": [
+        [
+          -0.377500027,
+          0,
+          -0.3269245
+        ],
+        [
+          0.377500027,
+          1.15038741,
+          0.3269245
+        ]
+      ],
+      "meshes": 1,
+      "materials": 2,
+      "textures": 0,
+      "animations": 0,
+      "skins": 0
+    },
+    {
+      "name": "nature-kit/plant-bushlarge",
+      "path": "web/assets/no015c/nature-kit/plant-bushlarge.glb",
+      "source_path": "packs/nature-kit/plant-bushlarge.glb",
+      "sha": "6ca5d5cb789507ee647c969b7bd8e6d2c4526b8b",
+      "bytes": 6436,
+      "license_url": "https://kenney.nl/assets/nature-kit",
+      "triangles": 60,
+      "vertices": 132,
+      "local_bounds": [
+        [
+          -0.187155,
+          -7.70262e-18,
+          -0.1678439
+        ],
+        [
+          0.187155,
+          0.24293302,
+          0.1678439
+        ]
+      ],
+      "meshes": 1,
+      "materials": 1,
+      "textures": 0,
+      "animations": 0,
+      "skins": 0
+    },
+    {
+      "name": "city-kit-roads/road-crossing",
+      "path": "web/assets/no015c/city-kit-roads/road-crossing.glb",
+      "source_path": "packs/city-kit-roads/road-crossing.glb",
+      "sha": "240ac05f10d5912cb5a8fb9fbc4dcb58ce82b82e",
+      "bytes": 20152,
+      "license_url": "https://kenney.nl/assets/city-kit-roads",
+      "triangles": 104,
+      "vertices": 140,
+      "local_bounds": [
+        [
+          -0.5,
+          0,
+          -0.5
+        ],
+        [
+          0.5,
+          0.019999999552965164,
+          0.5
+        ]
+      ],
+      "meshes": 1,
+      "materials": 1,
+      "textures": 1,
+      "animations": 0,
+      "skins": 0
+    },
+    {
+      "name": "city-kit-roads/traffic-light-object-horizontal",
+      "path": "web/assets/no015c/city-kit-roads/traffic-light-object-horizontal.glb",
+      "source_path": "packs/city-kit-roads/traffic-light-object-horizontal.glb",
+      "sha": "68981693213b958c95fbb0a4ceb3433bf904c5dd",
+      "bytes": 23124,
+      "license_url": "https://kenney.nl/assets/city-kit-roads",
+      "triangles": 118,
+      "vertices": 196,
+      "local_bounds": [
+        [
+          -0.060100048780441284,
+          -0.030531251803040504,
+          -0.0715937539935112
+        ],
+        [
+          0.037500012665987015,
+          0.030531251803040504,
+          0.0715937539935112
+        ]
+      ],
+      "meshes": 1,
+      "materials": 1,
+      "textures": 1,
+      "animations": 0,
+      "skins": 0
+    }
+  ]
+}
