@@ -1,0 +1,26 @@
+Renderer: Canvas perspective
+PASS Assets real triangle counts
+PASS Land depth HUD hidden
+PASS Sea HUD visible
+PASS Sea starts at surface
+PASS Depth target clamp
+PASS Continuous dive
+PASS Bottom bound
+PASS Surface bound
+PASS Swim acceleration
+PASS Water drag
+PASS Map boundary
+PASS Reef collision horizontal
+PASS Reef collision vertical
+PASS Above reef passable
+PASS Depth-aware contact
+PASS Close underwater contact
+PASS Fish school eight
+PASS Fish move with game clock
+PASS Dive button target
+PASS Actual dive advances
+PASS Depth display updates
+PASS Simulation paused in modal
+PASS Travel resets depth
+PASS No JS errors
+24 checks passed

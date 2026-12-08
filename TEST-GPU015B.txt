@@ -1,0 +1,38 @@
+PASS WebGL shader linked and texture uploaded
+GPU {'version': 'WebGL 1.0 (OpenGL ES 2.0 Chromium)', 'renderer': 'ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)'}
+forest {"mode": "auto", "renderer": "WebGL", "width": 844, "height": 390, "material": "GGX direct-light", "rockReady": true, "gpuError": null, "draws": 488, "triangles": 25943, "textured": 0}
+PASS forest actual WebGL draw calls
+PASS forest no GL errors
+PASS forest screenshot nonblank
+town {"mode": "auto", "renderer": "WebGL", "width": 844, "height": 390, "material": "GGX direct-light", "rockReady": true, "gpuError": null, "draws": 344, "triangles": 10620, "textured": 0}
+PASS town actual WebGL draw calls
+PASS town no GL errors
+PASS town screenshot nonblank
+beach {"mode": "auto", "renderer": "WebGL", "width": 844, "height": 390, "material": "GGX direct-light", "rockReady": true, "gpuError": null, "draws": 236, "triangles": 13346, "textured": 0}
+PASS beach actual WebGL draw calls
+PASS beach no GL errors
+PASS beach screenshot nonblank
+sea {"mode": "auto", "renderer": "WebGL", "width": 844, "height": 390, "material": "GGX direct-light", "rockReady": true, "gpuError": null, "draws": 750, "triangles": 46858, "textured": 12}
+PASS sea actual WebGL draw calls
+PASS sea no GL errors
+PASS sea screenshot nonblank
+mainland {"mode": "auto", "renderer": "WebGL", "width": 844, "height": 390, "material": "GGX direct-light", "rockReady": true, "gpuError": null, "draws": 430, "triangles": 30553, "textured": 0}
+PASS mainland actual WebGL draw calls
+PASS mainland no GL errors
+australia {"mode": "auto", "renderer": "WebGL", "width": 844, "height": 390, "material": "GGX direct-light", "rockReady": true, "gpuError": null, "draws": 249, "triangles": 16103, "textured": 2}
+PASS australia actual WebGL draw calls
+PASS australia no GL errors
+amazon {"mode": "auto", "renderer": "WebGL", "width": 844, "height": 390, "material": "GGX direct-light", "rockReady": true, "gpuError": null, "draws": 343, "triangles": 18767, "textured": 0}
+PASS amazon actual WebGL draw calls
+PASS amazon no GL errors
+reef {"mode": "auto", "renderer": "WebGL", "width": 844, "height": 390, "material": "GGX direct-light", "rockReady": true, "gpuError": null, "draws": 333, "triangles": 20242, "textured": 12}
+PASS reef actual WebGL draw calls
+PASS reef no GL errors
+museum {"mode": "auto", "renderer": "WebGL", "width": 844, "height": 390, "material": "GGX direct-light", "rockReady": true, "gpuError": null, "draws": 37, "triangles": 1968, "textured": 0}
+PASS museum actual WebGL draw calls
+PASS museum no GL errors
+PASS rock texture active on main renderer
+PASS low mode skips rock texture samples
+PASS portrait WebGL dimensions
+PASS no page exceptions
+27 checks passed

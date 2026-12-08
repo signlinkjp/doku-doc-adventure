@@ -1,0 +1,5 @@
+const fs=require('node:fs'),crypto=require('node:crypto'),path=require('node:path');
+const root=path.resolve(__dirname,'..'),ledger=JSON.parse(fs.readFileSync(path.join(root,'web/assets/no015c2/ASSET-LEDGER-ALL.json')));
+const picks={palmLong:'tree-palmtall.glb',palmShort:'tree-palmshort.glb',palmIsland:'PalmTree_4.glb',plant2:'Plant_2.glb',plant4:'Plant_4.glb',plant5:'Plant_5.glb',flowerMix:'Flowers.glb',grassLarge:'grass-leafslarge.glb',bushDetail:'plant-bushdetailed.glb',rockLargeA:'rock-largea.glb',rockLargeC:'rock-largec.glb',mossRock2:'Rock_Moss_2.glb',treeTall:'tree-tall.glb'};
+const convert=require('./convert_assets015d3.cjs');let inputs={};for(const [n,file] of Object.entries(picks)){let row=ledger.find(x=>x.file.endsWith('/'+file)),b=fs.readFileSync(path.join(root,row.file));let sha=crypto.createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');if(sha!==row.git_blob_sha||row.license!=='CC0-1.0')throw Error(file);inputs[n]={row,b64:b.toString('base64')}}
+const data=convert(inputs);if(require.main===module)console.log(JSON.stringify(data));module.exports=()=>data;

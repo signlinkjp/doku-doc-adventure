@@ -1,0 +1,193 @@
+{
+  "source": "Hidencod/tge-assets",
+  "author": "Kenney",
+  "license": "CC0-1.0",
+  "license_url": "https://kenney.nl/assets/nature-kit",
+  "source_tree": "910146fb1a9e598f9eafd3bf0fa6ef8294d5f693",
+  "checked": "2026-12-09 JST",
+  "role": "background candidate; not species identification; structural QA only",
+  "results": [
+    {
+      "name": "tree-palm",
+      "path": "web/assets/no015c/nature-kit/tree-palm.glb",
+      "source_path": "packs/nature-kit/tree-palm.glb",
+      "sha": "dda114da2a44d99ebb1c59e9e7c42714a6b8f371",
+      "bytes": 13616,
+      "triangles": 186,
+      "vertices": 592,
+      "local_bounds": [
+        [
+          -0.467744857,
+          0,
+          -0.50638175
+        ],
+        [
+          0.467744857,
+          1.51459062,
+          0.50638175
+        ]
+      ],
+      "meshes": 1,
+      "materials": 2,
+      "textures": 0,
+      "animations": 0,
+      "skins": 0
+    },
+    {
+      "name": "tree-palmbend",
+      "path": "web/assets/no015c/nature-kit/tree-palmbend.glb",
+      "source_path": "packs/nature-kit/tree-palmbend.glb",
+      "sha": "f1ce81e92c48c980fca2de9f0605702e415efb30",
+      "bytes": 14820,
+      "triangles": 200,
+      "vertices": 656,
+      "local_bounds": [
+        [
+          -0.467744857,
+          0,
+          -0.50638175
+        ],
+        [
+          0.467744857,
+          1.37991071,
+          0.50638175
+        ]
+      ],
+      "meshes": 1,
+      "materials": 2,
+      "textures": 0,
+      "animations": 0,
+      "skins": 0
+    },
+    {
+      "name": "tree-palmtall",
+      "path": "web/assets/no015c/nature-kit/tree-palmtall.glb",
+      "source_path": "packs/nature-kit/tree-palmtall.glb",
+      "sha": "4a2863e7e0f54f23fff2a1a14b81734f145ac0c2",
+      "bytes": 15592,
+      "triangles": 190,
+      "vertices": 712,
+      "local_bounds": [
+        [
+          -0.5171644,
+          0,
+          -0.514597654
+        ],
+        [
+          0.517164767,
+          1.355659,
+          0.5197315
+        ]
+      ],
+      "meshes": 1,
+      "materials": 2,
+      "textures": 0,
+      "animations": 0,
+      "skins": 0
+    },
+    {
+      "name": "plant-flattall",
+      "path": "web/assets/no015c/nature-kit/plant-flattall.glb",
+      "source_path": "packs/nature-kit/plant-flattall.glb",
+      "sha": "892506b42f756ce42a0c0d7dbdadd8c29c07ecc0",
+      "bytes": 3480,
+      "triangles": 32,
+      "vertices": 50,
+      "local_bounds": [
+        [
+          -0.13582781,
+          1.21277386e-31,
+          -0.13582781
+        ],
+        [
+          0.13582781,
+          0.284309417,
+          0.13582781
+        ]
+      ],
+      "meshes": 1,
+      "materials": 1,
+      "textures": 0,
+      "animations": 0,
+      "skins": 0
+    },
+    {
+      "name": "plant-flatshort",
+      "path": "web/assets/no015c/nature-kit/plant-flatshort.glb",
+      "source_path": "packs/nature-kit/plant-flatshort.glb",
+      "sha": "fd2c7d39ede0a4485eea9f11415241bec2c97c35",
+      "bytes": 3936,
+      "triangles": 44,
+      "vertices": 60,
+      "local_bounds": [
+        [
+          -0.138809934,
+          0,
+          -0.138809934
+        ],
+        [
+          0.138809934,
+          0.2350794,
+          0.138809934
+        ]
+      ],
+      "meshes": 1,
+      "materials": 1,
+      "textures": 0,
+      "animations": 0,
+      "skins": 0
+    },
+    {
+      "name": "grass-leafs",
+      "path": "web/assets/no015c/nature-kit/grass-leafs.glb",
+      "source_path": "packs/nature-kit/grass-leafs.glb",
+      "sha": "1b7754f269370a04750fdb1f61beba6d0a9f0741",
+      "bytes": 4608,
+      "triangles": 36,
+      "vertices": 84,
+      "local_bounds": [
+        [
+          -0.123039968,
+          -1.80477853e-16,
+          -0.133426413
+        ],
+        [
+          0.11144603,
+          0.1425,
+          0.123881839
+        ]
+      ],
+      "meshes": 1,
+      "materials": 1,
+      "textures": 0,
+      "animations": 0,
+      "skins": 0
+    },
+    {
+      "name": "plant-bush",
+      "path": "web/assets/no015c/nature-kit/plant-bush.glb",
+      "source_path": "packs/nature-kit/plant-bush.glb",
+      "sha": "11055bbb53a36b6b294eeffc4aabc73214faabed",
+      "bytes": 4396,
+      "triangles": 32,
+      "vertices": 80,
+      "local_bounds": [
+        [
+          -0.198,
+          0,
+          -0.198
+        ],
+        [
+          0.198,
+          0.244443581,
+          0.198
+        ]
+      ],
+      "meshes": 1,
+      "materials": 1,
+      "textures": 0,
+      "animations": 0,
+      "skins": 0
+    }
+  ]
+}

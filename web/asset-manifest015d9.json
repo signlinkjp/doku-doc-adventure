@@ -1,0 +1,409 @@
+{
+  "flatShort": {
+    "source": "web/assets/no015c/nature-kit/plant-flatshort.glb",
+    "sha": "fd2c7d39ede0a4485eea9f11415241bec2c97c35",
+    "license": "CC0-1.0",
+    "tri": 44,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      1,
+      0.84677,
+      1
+    ],
+    "motion": 0
+  },
+  "grassSmall": {
+    "source": "web/assets/no015c/nature-kit/grass-leafs.glb",
+    "sha": "1b7754f269370a04750fdb1f61beba6d0a9f0741",
+    "license": "CC0-1.0",
+    "tri": 36,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      0.9113,
+      0.55381,
+      1
+    ],
+    "motion": 0
+  },
+  "bushLow": {
+    "source": "web/assets/no015c/nature-kit/plant-bush.glb",
+    "sha": "11055bbb53a36b6b294eeffc4aabc73214faabed",
+    "license": "CC0-1.0",
+    "tri": 32,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      1,
+      0.61728,
+      1
+    ],
+    "motion": 0
+  },
+  "rockSmall": {
+    "source": "web/assets/no015c/nature-kit/rock-smalla.glb",
+    "sha": "b10a84af676bd17d0b7dfd2835823cfc3ecc4021",
+    "license": "CC0-1.0",
+    "tri": 16,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      1,
+      0.53,
+      1
+    ],
+    "motion": 0
+  },
+  "cliffRock": {
+    "source": "web/assets/no015c/nature-kit/cliff-block-rock.glb",
+    "sha": "99a0e4e26abd922e93d13d36e79f8639f4e73af0",
+    "license": "CC0-1.0",
+    "tri": 12,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      1,
+      1,
+      1
+    ],
+    "motion": 0
+  },
+  "bushLarge": {
+    "source": "web/assets/no015c/nature-kit/plant-bushlarge.glb",
+    "sha": "6ca5d5cb789507ee647c969b7bd8e6d2c4526b8b",
+    "license": "CC0-1.0",
+    "tri": 60,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      1,
+      0.64902,
+      0.89682
+    ],
+    "motion": 0
+  },
+  "bushTiny": {
+    "source": "web/assets/no015c2/kenney/nature-kit/plant-bushsmall.glb",
+    "sha": "de5e7840512f0ca9d465eab5bc7c078bf1d613b0",
+    "license": "CC0-1.0",
+    "tri": 16,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      1,
+      0.54127,
+      0.87823
+    ],
+    "motion": 0
+  },
+  "boat": {
+    "source": "web/assets/no015c/quaternius/cute_fish_pack/Boat.glb",
+    "sha": "08282c980db5262beec5c134b685deaaa3254f8f",
+    "license": "CC0-1.0",
+    "tri": 224,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      0.51813,
+      0.22303,
+      1
+    ],
+    "motion": 0
+  },
+  "fish2": {
+    "source": "web/assets/no015c/quaternius/fish_pack/Fish2.glb",
+    "sha": "668ef09904b6f1d07c1967c06fedf3aa33869e50",
+    "license": "CC0-1.0",
+    "tri": 502,
+    "frames": 16,
+    "duration": 1.2916666269302368,
+    "joints": 8,
+    "channels": 5,
+    "span": [
+      0.28155,
+      0.60862,
+      1
+    ],
+    "motion": 219.2336
+  },
+  "fish3": {
+    "source": "web/assets/no015c/quaternius/fish_pack/Fish3.glb",
+    "sha": "347d16837b0336cb88f8ae9c2a13992cb1e57426",
+    "license": "CC0-1.0",
+    "tri": 686,
+    "frames": 16,
+    "duration": 1.2916666269302368,
+    "joints": 6,
+    "channels": 3,
+    "span": [
+      0.29003,
+      0.52074,
+      1
+    ],
+    "motion": 217.9996
+  },
+  "manta": {
+    "source": "web/assets/no015c/quaternius/fish_pack/Manta_ray.glb",
+    "sha": "65dc6843be24b4e5488eff3f96ad4d659d7cd78c",
+    "license": "CC0-1.0",
+    "tri": 696,
+    "frames": 16,
+    "duration": 4.208333492279053,
+    "joints": 13,
+    "channels": 10,
+    "span": [
+      0.71577,
+      0.33725,
+      1
+    ],
+    "motion": 220.9414
+  },
+  "crossing": {
+    "source": "web/assets/no015c/city-kit-roads/road-crossing.glb",
+    "sha": "240ac05f10d5912cb5a8fb9fbc4dcb58ce82b82e",
+    "license": "CC0-1.0",
+    "tri": 104,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      1,
+      0.02,
+      1
+    ],
+    "motion": 0,
+    "atlasSize": [
+      512,
+      512
+    ],
+    "atlasKey": "a48e2962661ae44368ffddf3054f80ed8491d082b757dcc3011184cd9a98b185"
+  },
+  "traffic": {
+    "source": "web/assets/no015c/city-kit-roads/traffic-light-object-horizontal.glb",
+    "sha": "68981693213b958c95fbb0a4ceb3433bf904c5dd",
+    "license": "CC0-1.0",
+    "tri": 118,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      0.68162,
+      0.42645,
+      1
+    ],
+    "motion": 0,
+    "atlasSize": [
+      512,
+      512
+    ],
+    "atlasKey": "a48e2962661ae44368ffddf3054f80ed8491d082b757dcc3011184cd9a98b185"
+  },
+  "houseH": {
+    "source": "web/assets/no015c/city-kit-suburban/building-type-h.glb",
+    "sha": "2441f1499866c613e5a252fd0f71a197b67cde1e",
+    "license": "CC0-1.0",
+    "tri": 770,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      1,
+      0.56731,
+      0.70462
+    ],
+    "motion": 0,
+    "atlasSize": [
+      512,
+      512
+    ],
+    "atlasKey": "9b5de86078c25ef02351a80d35ff3c978693a1044565b73eedd9ae9b5b80665d"
+  },
+  "houseI": {
+    "source": "web/assets/no015c/city-kit-suburban/building-type-i.glb",
+    "sha": "51b06da11236b8539f22f488edc65a38bb10900e",
+    "license": "CC0-1.0",
+    "tri": 800,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      1,
+      0.57331,
+      0.79914
+    ],
+    "motion": 0,
+    "atlasSize": [
+      512,
+      512
+    ],
+    "atlasKey": "9b5de86078c25ef02351a80d35ff3c978693a1044565b73eedd9ae9b5b80665d"
+  },
+  "houseA": {
+    "source": "web/assets/no015c/city-kit-suburban/building-type-a.glb",
+    "sha": "4aa2f0d0014f1383fad54acebd53cdf73baa2837",
+    "license": "CC0-1.0",
+    "tri": 1174,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      1,
+      0.64119,
+      0.79088
+    ],
+    "motion": 0,
+    "atlasSize": [
+      512,
+      512
+    ],
+    "atlasKey": "9b5de86078c25ef02351a80d35ff3c978693a1044565b73eedd9ae9b5b80665d"
+  },
+  "pole": {
+    "source": "web/assets/no015c/city-kit-roads/electricity-pole-single.glb",
+    "sha": "964e7244f06bd4300b8d5f137f044a704994ea19",
+    "license": "CC0-1.0",
+    "tri": 176,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      0.15064,
+      1,
+      0.40805
+    ],
+    "motion": 0,
+    "atlasSize": [
+      512,
+      512
+    ],
+    "atlasKey": "a48e2962661ae44368ffddf3054f80ed8491d082b757dcc3011184cd9a98b185"
+  },
+  "road": {
+    "source": "web/assets/no015c/city-kit-roads/road-straight.glb",
+    "sha": "8707b6f3bf7c6f5fda3bb01f164a9ef0b09f6eb2",
+    "license": "CC0-1.0",
+    "tri": 44,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      1,
+      0.02,
+      1
+    ],
+    "motion": 0,
+    "atlasSize": [
+      512,
+      512
+    ],
+    "atlasKey": "a48e2962661ae44368ffddf3054f80ed8491d082b757dcc3011184cd9a98b185"
+  },
+  "intersection": {
+    "source": "web/assets/no015c2/kenney/city-kit-roads/road-intersection.glb",
+    "sha": "b48e5e355f93f070426468353f8fd75abeffdab3",
+    "license": "CC0-1.0",
+    "tri": 84,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      1,
+      0.02,
+      1
+    ],
+    "motion": 0,
+    "atlasSize": [
+      512,
+      512
+    ],
+    "atlasKey": "a48e2962661ae44368ffddf3054f80ed8491d082b757dcc3011184cd9a98b185"
+  },
+  "streetLight": {
+    "source": "web/assets/no015c2/kenney/city-kit-roads/light-square.glb",
+    "sha": "6ab94fd35afa21760581242a15be5252c59d0c66",
+    "license": "CC0-1.0",
+    "tri": 60,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      0.08333,
+      1,
+      0.39583
+    ],
+    "motion": 0,
+    "atlasSize": [
+      512,
+      512
+    ],
+    "atlasKey": "a48e2962661ae44368ffddf3054f80ed8491d082b757dcc3011184cd9a98b185"
+  },
+  "wires": {
+    "source": "web/assets/no015c2/kenney/city-kit-roads/electricity-wires.glb",
+    "sha": "ddb30c122aceb1e394a4d0d85cd0e0b6b1b1240d",
+    "license": "CC0-1.0",
+    "tri": 72,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      1,
+      0.12786,
+      0.36568
+    ],
+    "motion": 0,
+    "atlasSize": [
+      512,
+      512
+    ],
+    "atlasKey": "a48e2962661ae44368ffddf3054f80ed8491d082b757dcc3011184cd9a98b185"
+  },
+  "fence": {
+    "source": "web/assets/no015c2/kenney/city-kit-suburban/fence-low.glb",
+    "sha": "8882edfd66d0c24c1fbb3df85112800208bbf61c",
+    "license": "CC0-1.0",
+    "tri": 180,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      1,
+      0.13333,
+      0.65686
+    ],
+    "motion": 0,
+    "atlasSize": [
+      512,
+      512
+    ],
+    "atlasKey": "9b5de86078c25ef02351a80d35ff3c978693a1044565b73eedd9ae9b5b80665d"
+  }
+}

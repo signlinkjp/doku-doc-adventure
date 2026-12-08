@@ -1,0 +1,36 @@
+PASS forest canvas dimensions
+PASS forest full viewport and no errors
+PASS forest screenshot is not blank
+PASS mainland canvas dimensions
+PASS mainland full viewport and no errors
+PASS mainland screenshot is not blank
+PASS town canvas dimensions
+PASS town full viewport and no errors
+PASS town screenshot is not blank
+PASS beach canvas dimensions
+PASS beach full viewport and no errors
+PASS beach screenshot is not blank
+PASS australia canvas dimensions
+PASS australia full viewport and no errors
+PASS australia screenshot is not blank
+PASS amazon canvas dimensions
+PASS amazon full viewport and no errors
+PASS amazon screenshot is not blank
+PASS sea canvas dimensions
+PASS sea full viewport and no errors
+PASS sea screenshot is not blank
+PASS reef canvas dimensions
+PASS reef full viewport and no errors
+PASS reef screenshot is not blank
+PASS museum canvas dimensions
+PASS museum full viewport and no errors
+PASS museum screenshot is not blank
+PASS boundary camera rotation 0
+PASS boundary camera rotation 1
+PASS boundary camera rotation 2
+PASS boundary camera rotation 3
+PASS quality buffer scaling retained
+PASS portrait viewport
+PASS no JS errors
+Renderer: {'mode': 'high', 'renderer': 'Canvas', 'width': 780, 'height': 1688}
+34 checks passed

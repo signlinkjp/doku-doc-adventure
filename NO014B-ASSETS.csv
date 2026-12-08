@@ -1,0 +1,6 @@
+asset,source,creator,license,obtained_at,format,bytes,polygons,usage,status,verification
+rock_01_diff_1k.jpg,https://polyhaven.com/a/rock_01,Poly Haven,CC0,2026-12-09,1024x1024 JPEG,688083,not applicable,2D fallback rock,downloaded and adopted,MD5 5897cd4496982b03cad0c3e2358486c0
+cliff-corner-rock.glb,No014 inherited,see web/assets/no005b/ASSET-PROVENANCE.json,CC0,prior version,GLB,see package,see prior QA,legacy rock,retained,prior provenance
+Kenney Nature Kit,https://kenney.nl/assets/nature-kit,Kenney,CC0,not obtained,3D pack,not obtained,unknown,forest candidates,unacquired,download not completed
+Quaternius nature pack,https://quaternius.com/,Quaternius,individual license needs verification,not obtained,3D pack,not obtained,unknown,forest candidates,unacquired,license/file not verified
+Okinawa-specific venomous fauna,not identified,unknown,not verified,not obtained,GLB,not obtained,unknown,education,unacquired,scientific review required

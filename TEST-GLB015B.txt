@@ -1,0 +1,14 @@
+PASS cliff-corner-rock directly decoded GLB
+PASS cliff-corner-rock WebGL actual draw
+PASS cliff-corner-rock nonblank canvas
+PASS ground-grass directly decoded GLB
+PASS ground-grass WebGL actual draw
+PASS ground-grass nonblank canvas
+PASS ground-riveropen directly decoded GLB
+PASS ground-riveropen WebGL actual draw
+PASS ground-riveropen nonblank canvas
+PASS camera drag changes rendered image
+PASS bad magic rejected
+PASS truncated sample rejected
+PASS no JS errors
+13 checks passed

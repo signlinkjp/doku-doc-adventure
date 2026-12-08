@@ -1,0 +1,38 @@
+{
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "version": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+  "base": [
+    179,
+    134,
+    84,
+    255
+  ],
+  "scan": [
+    182,
+    119,
+    91,
+    255
+  ],
+  "water": [
+    175,
+    121,
+    94,
+    255
+  ],
+  "normal": [
+    154,
+    98,
+    72,
+    255
+  ],
+  "forest": [
+    174,
+    131,
+    82,
+    255
+  ],
+  "fnv": [
+    "62e39c96",
+    "e8ff1e12"
+  ]
+}

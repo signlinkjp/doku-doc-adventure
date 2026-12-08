@@ -1,0 +1,214 @@
+{
+  "source": "trebeljahr/quaternius-showcase",
+  "author": "Quaternius",
+  "license": "CC0-1.0",
+  "source_tree": "e47a86cdc6a7c57ea8c8e515602953da2e24c50e",
+  "checked": "2026-12-09 JST",
+  "role": "background candidates; structural QA only; animation and render not tested; no species identity",
+  "results": [
+    {
+      "name": "fish_pack/Fish1",
+      "path": "web/assets/no015c/quaternius/fish_pack/Fish1.glb",
+      "source_path": "public/glb/fish_pack/Fish1.glb",
+      "sha": "e8aa413678c052df80fb84908754a637c428ad4f",
+      "bytes": 70268,
+      "license_url": "https://quaternius.com/packs/animatedfish.html",
+      "triangles": 544,
+      "vertices": 1130,
+      "local_bounds": [
+        [
+          -0.00576770352199674,
+          -0.0302587784826756,
+          -0.0119923101738095
+        ],
+        [
+          0.00576770352199674,
+          0.0495761521160603,
+          0.0146669046953321
+        ]
+      ],
+      "meshes": 1,
+      "materials": 3,
+      "textures": 0,
+      "animations": [
+        "Armature|Swim"
+      ],
+      "skins": 1,
+      "extensions": []
+    },
+    {
+      "name": "fish_pack/Fish2",
+      "path": "web/assets/no015c/quaternius/fish_pack/Fish2.glb",
+      "source_path": "public/glb/fish_pack/Fish2.glb",
+      "sha": "668ef09904b6f1d07c1967c06fedf3aa33869e50",
+      "bytes": 63620,
+      "license_url": "https://quaternius.com/packs/animatedfish.html",
+      "triangles": 502,
+      "vertices": 996,
+      "local_bounds": [
+        [
+          -0.00643697893247008,
+          -0.0334209017455578,
+          -0.0286392401903868
+        ],
+        [
+          0.00643697893247008,
+          0.0653210505843163,
+          0.032853402197361
+        ]
+      ],
+      "meshes": 1,
+      "materials": 3,
+      "textures": 0,
+      "animations": [
+        "Armature|Swim.001"
+      ],
+      "skins": 1,
+      "extensions": []
+    },
+    {
+      "name": "fish_pack/Fish3",
+      "path": "web/assets/no015c/quaternius/fish_pack/Fish3.glb",
+      "source_path": "public/glb/fish_pack/Fish3.glb",
+      "sha": "347d16837b0336cb88f8ae9c2a13992cb1e57426",
+      "bytes": 81508,
+      "license_url": "https://quaternius.com/packs/animatedfish.html",
+      "triangles": 686,
+      "vertices": 1394,
+      "local_bounds": [
+        [
+          -0.00480240397155285,
+          -0.0312420669943094,
+          -0.0171988811343908
+        ],
+        [
+          0.00480240397155285,
+          0.0475291907787323,
+          0.0234348773956299
+        ]
+      ],
+      "meshes": 1,
+      "materials": 3,
+      "textures": 0,
+      "animations": [
+        "Armature|Swim"
+      ],
+      "skins": 1,
+      "extensions": []
+    },
+    {
+      "name": "fish_pack/Manta_ray",
+      "path": "web/assets/no015c/quaternius/fish_pack/Manta_ray.glb",
+      "source_path": "public/glb/fish_pack/Manta_ray.glb",
+      "sha": "65dc6843be24b4e5488eff3f96ad4d659d7cd78c",
+      "bytes": 101788,
+      "license_url": "https://quaternius.com/packs/animatedfish.html",
+      "triangles": 696,
+      "vertices": 1432,
+      "local_bounds": [
+        [
+          -0.0419429764151573,
+          -0.026085838675499,
+          -0.00670304335653782
+        ],
+        [
+          0.0419429875910282,
+          0.0911735668778419,
+          0.00671666208654642
+        ]
+      ],
+      "meshes": 1,
+      "materials": 2,
+      "textures": 0,
+      "animations": [
+        "Armature|Swim"
+      ],
+      "skins": 1,
+      "extensions": []
+    },
+    {
+      "name": "cute_fish_pack/Boat",
+      "path": "web/assets/no015c/quaternius/cute_fish_pack/Boat.glb",
+      "source_path": "public/glb/cute_fish_pack/Boat.glb",
+      "sha": "08282c980db5262beec5c134b685deaaa3254f8f",
+      "bytes": 13720,
+      "license_url": "https://quaternius.com/packs/cutefish.html",
+      "triangles": 224,
+      "vertices": 402,
+      "local_bounds": [
+        [
+          -0.0233437847346067,
+          -0.0418885983526707,
+          -0.000282125256489962
+        ],
+        [
+          0.0233437847346067,
+          0.0482185482978821,
+          0.0198144428431988
+        ]
+      ],
+      "meshes": 1,
+      "materials": 2,
+      "textures": 0,
+      "animations": [],
+      "skins": 0,
+      "extensions": []
+    },
+    {
+      "name": "nature_pack/PalmTree_4",
+      "path": "web/assets/no015c/quaternius/nature_pack/PalmTree_4.glb",
+      "source_path": "public/glb/nature_pack/PalmTree_4.glb",
+      "sha": "72dde62346675942307fb84ab1d9e56b7eacc86d",
+      "bytes": 63764,
+      "license_url": "https://quaternius.com/packs/ultimatenature.html",
+      "triangles": 1052,
+      "vertices": 2192,
+      "local_bounds": [
+        [
+          -0.0106873055920005,
+          -0.0139787243679166,
+          -0.0000166435493156314
+        ],
+        [
+          0.0127122793346643,
+          0.0119225811213255,
+          0.0347052440047264
+        ]
+      ],
+      "meshes": 1,
+      "materials": 4,
+      "textures": 0,
+      "animations": [],
+      "skins": 0,
+      "extensions": []
+    },
+    {
+      "name": "nature_pack/Flowers",
+      "path": "web/assets/no015c/quaternius/nature_pack/Flowers.glb",
+      "source_path": "public/glb/nature_pack/Flowers.glb",
+      "sha": "6f04023b0915f2cdbfac18292c2ef90feaaee866",
+      "bytes": 26560,
+      "license_url": "https://quaternius.com/packs/ultimatenature.html",
+      "triangles": 408,
+      "vertices": 848,
+      "local_bounds": [
+        [
+          -0.00359849026426673,
+          -0.00114138424396515,
+          -0.0000936545766307972
+        ],
+        [
+          0.00129639217630029,
+          0.00499540846794844,
+          0.00819581840187311
+        ]
+      ],
+      "meshes": 1,
+      "materials": 3,
+      "textures": 0,
+      "animations": [],
+      "skins": 0,
+      "extensions": []
+    }
+  ]
+}

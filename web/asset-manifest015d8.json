@@ -1,0 +1,210 @@
+{
+  "palmLong": {
+    "source": "web/assets/no015c/nature-kit/tree-palmtall.glb",
+    "sha": "4a2863e7e0f54f23fff2a1a14b81734f145ac0c2",
+    "license": "CC0-1.0",
+    "tri": 190,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      0.76297,
+      1,
+      0.76297
+    ],
+    "motion": 0
+  },
+  "palmShort": {
+    "source": "web/assets/no015c2/kenney/nature-kit/tree-palmshort.glb",
+    "sha": "845c63a4df9563f0c499d6858af63e01bd19e50f",
+    "license": "CC0-1.0",
+    "tri": 190,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      0.97926,
+      1,
+      0.97926
+    ],
+    "motion": 0
+  },
+  "palmIsland": {
+    "source": "web/assets/no015c/quaternius/nature_pack/PalmTree_4.glb",
+    "sha": "72dde62346675942307fb84ab1d9e56b7eacc86d",
+    "license": "CC0-1.0",
+    "tri": 1052,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      0.67391,
+      1,
+      0.74596
+    ],
+    "motion": 0
+  },
+  "plant2": {
+    "source": "web/assets/no015c2/quaternius/nature_pack/Plant_2.glb",
+    "sha": "b693392dc53c654d80c7b9f11a50264a1e64c1d2",
+    "license": "CC0-1.0",
+    "tri": 218,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      0.38655,
+      1,
+      0.38654
+    ],
+    "motion": 0
+  },
+  "plant4": {
+    "source": "web/assets/no015c2/quaternius/nature_pack/Plant_4.glb",
+    "sha": "5b5b00e6d5a206529b5710fadf2416e00aba7242",
+    "license": "CC0-1.0",
+    "tri": 512,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      0.90429,
+      0.38294,
+      1
+    ],
+    "motion": 0
+  },
+  "plant5": {
+    "source": "web/assets/no015c2/quaternius/nature_pack/Plant_5.glb",
+    "sha": "713258e45d30e51739d4180398dd87774fe82bf1",
+    "license": "CC0-1.0",
+    "tri": 620,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      1,
+      0.79465,
+      0.98557
+    ],
+    "motion": 0
+  },
+  "flowerMix": {
+    "source": "web/assets/no015c/quaternius/nature_pack/Flowers.glb",
+    "sha": "6f04023b0915f2cdbfac18292c2ef90feaaee866",
+    "license": "CC0-1.0",
+    "tri": 408,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      0.59049,
+      1,
+      0.74031
+    ],
+    "motion": 0
+  },
+  "grassLarge": {
+    "source": "web/assets/no015c2/kenney/nature-kit/grass-leafslarge.glb",
+    "sha": "662b40110f7f45ae508632dce3e8f69e45bd27a9",
+    "license": "CC0-1.0",
+    "tri": 144,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      0.97658,
+      0.29242,
+      1
+    ],
+    "motion": 0
+  },
+  "bushDetail": {
+    "source": "web/assets/no015c2/kenney/nature-kit/plant-bushdetailed.glb",
+    "sha": "77b9ff8e77d4b0d7a39918c5edb52629a0ea01db",
+    "license": "CC0-1.0",
+    "tri": 104,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      1,
+      0.59815,
+      1
+    ],
+    "motion": 0
+  },
+  "rockLargeA": {
+    "source": "web/assets/no015c2/kenney/nature-kit/rock-largea.glb",
+    "sha": "3df13f56ceaa9da68e02a55e60a6961a33499d42",
+    "license": "CC0-1.0",
+    "tri": 80,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      0.77296,
+      0.25582,
+      1
+    ],
+    "motion": 0
+  },
+  "rockLargeC": {
+    "source": "web/assets/no015c/nature-kit/rock-largec.glb",
+    "sha": "2cdf83e8a9e681a0b1c6aef4d9933d772d3ebc65",
+    "license": "CC0-1.0",
+    "tri": 72,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      1,
+      0.30168,
+      0.9542
+    ],
+    "motion": 0
+  },
+  "mossRock2": {
+    "source": "web/assets/no015c2/quaternius/nature_pack/Rock_Moss_2.glb",
+    "sha": "06eb51cbf77f5bfcee35e6b979d79c533af8eab7",
+    "license": "CC0-1.0",
+    "tri": 78,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      0.8855,
+      1,
+      0.94026
+    ],
+    "motion": 0
+  },
+  "treeTall": {
+    "source": "web/assets/no015c2/kenney/nature-kit/tree-tall.glb",
+    "sha": "183c2bd2b4f8fdaaceb94523bcb233132307287f",
+    "license": "CC0-1.0",
+    "tri": 72,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      0.23676,
+      1,
+      0.27339
+    ],
+    "motion": 0
+  }
+}

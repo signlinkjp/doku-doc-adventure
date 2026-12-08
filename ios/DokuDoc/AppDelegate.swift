@@ -51,13 +51,22 @@ final class GameViewController: UIViewController, WKNavigationDelegate, WKUIDele
         web.backgroundColor = view.backgroundColor
         web.scrollView.contentInsetAdjustmentBehavior = .never
         web.scrollView.bounces = false
+        web.scrollView.isScrollEnabled = false
         web.allowsBackForwardNavigationGestures = false
         web.translatesAutoresizingMaskIntoConstraints = false
         view.addSubview(web)
-        let safe = view.safeAreaLayoutGuide
-        NSLayoutConstraint.activate([web.leadingAnchor.constraint(equalTo: safe.leadingAnchor), web.trailingAnchor.constraint(equalTo: safe.trailingAnchor), web.topAnchor.constraint(equalTo: safe.topAnchor), web.bottomAnchor.constraint(equalTo: safe.bottomAnchor)])
+        NSLayoutConstraint.activate([web.leadingAnchor.constraint(equalTo: view.leadingAnchor), web.trailingAnchor.constraint(equalTo: view.trailingAnchor), web.topAnchor.constraint(equalTo: view.topAnchor), web.bottomAnchor.constraint(equalTo: view.bottomAnchor)])
         loadGame()
     }
+    override func viewSafeAreaInsetsDidChange() {
+        super.viewSafeAreaInsetsDidChange()
+        syncSafeArea()
+    }
+    private func syncSafeArea() {
+        let a = view.safeAreaInsets
+        web?.evaluateJavaScript("document.documentElement.style.setProperty('--native-left','\(a.left)px');document.documentElement.style.setProperty('--native-right','\(a.right)px');document.documentElement.style.setProperty('--native-top','\(a.top)px');document.documentElement.style.setProperty('--native-bottom','\(a.bottom)px');", completionHandler: nil)
+    }
+    func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) { syncSafeArea() }
     private func loadGame() {
         guard let url = gameURL else { return }
         let uc = web.configuration.userContentController

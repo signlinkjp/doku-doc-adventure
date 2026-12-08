@@ -1,0 +1,10 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+root=Path(__file__).resolve().parent
+with sync_playwright() as w:
+ b=w.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox','--enable-unsafe-swiftshader','--use-angle=swiftshader']);p=b.new_page(viewport={'width':844,'height':390});err=[];p.on('pageerror',lambda e:err.append(str(e)))
+ pre='<script>Object.defineProperty(window,"localStorage",{value:{getItem:()=>null,setItem:()=>{}}});</script>'
+ p.set_content((root/'index.html').read_text().replace('<script>',pre+'<script>',1));p.wait_for_function('window.modelCoverage');p.evaluate('if(is3DActive())$("view").click()')
+ checks=p.evaluate('''()=>{let a=[];const ck=(n,v)=>{if(!v)throw Error(n);a.push(n)};for(let z of ['forest','mainland','town','beach','australia','amazon']){let props=Land.props(z);ck(z+' props',props.length>0);ck(z+' spawn clear',!Land.hit(z,5,5));ck(z+' objectives clear',entries.filter(e=>e.zone===z).every(e=>!Land.hit(z,e.x,e.z))&&!Land.hit(z,...zones[z].supply));let o=props[0];ck(z+' collision center',Land.hit(z,o.x,o.z));let x=o.x-o.w/2-.28,y=o.z;for(let i=0;i<15;i++){let p=Land.step(z,x,y,1,0,.05);x=p.x;y=p.z}ck(z+' approach blocked',!Land.hit(z,x,y)&&x<o.x);let q=[[20,20]],seen=new Set(['20,20']);for(let i=0;i<q.length;i++){let [x,y]=q[i];for(let [dx,dz] of [[1,0],[-1,0],[0,1],[0,-1]]){let X=x+dx,Y=y+dz,k=X+','+Y;if(X<2||Y<2||X>46||Y>46||seen.has(k)||Land.hit(z,X/4,Y/4))continue;seen.add(k);q.push([X,Y])}}ck(z+' initial objectives reachable', [...entries.filter(e=>e.zone===z).map(e=>[e.x,e.z]),zones[z].supply].every(([x,y])=>q.some(([X,Y])=>Math.hypot(X/4-x,Y/4-y)<.6)))}ck('town clinic and lab',Land.props('town').some(o=>o.kind==='clinic')&&Land.props('town').some(o=>o.kind==='lab'));ck('forest palm',Land.props('forest').some(o=>o.kind==='palm'));ck('mainland conifers',Land.props('mainland').some(o=>o.kind==='pine'));ck('town roads',Land.path('town',6,2)&&!Land.path('town',2,2));return a}''')
+ for c in checks:print('PASS',c,flush=True)
+ assert not err,err;print('PASS no JavaScript errors',flush=True);b.close()

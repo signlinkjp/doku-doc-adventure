@@ -1,0 +1,8 @@
+asset,source,author,license,acquired_at,format,bytes,triangles,usage,status
+cliff-corner-rock,No013 included provenance,see web/assets/no005b/ASSET-PROVENANCE.json,CC0-1.0,No013 inherited,GLB,see packaged file,see previous QA,rock,existing retained
+ground-grass,No013 included provenance,see web/assets/no005b/ASSET-PROVENANCE.json,CC0-1.0,No013 inherited,GLB,see packaged file,see previous QA,ground,existing retained
+ground-riveropen,No013 included provenance,see web/assets/no005b/ASSET-PROVENANCE.json,CC0-1.0,No013 inherited,GLB,see packaged file,see previous QA,water,existing retained
+Okinawa-inspired landmark geometry,original No014 code,project original,original,2026-12-09,procedural JS,embedded,variable,background,adopted schematic
+Poly Haven rock_01,https://polyhaven.com/a/rock_01,Poly Haven,CC0,not downloaded,texture,not acquired,not applicable,limestone candidate,unacquired
+ambientCG materials,https://ambientcg.com/gallery,ambientCG,CC0,not downloaded,textures,not acquired,not applicable,ground candidate,unacquired
+Kenney Mini Market,https://kenney.nl/assets/mini-market,Kenney,CC0,not downloaded,asset pack,not acquired,not checked,shops candidate,unacquired

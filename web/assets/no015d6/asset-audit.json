@@ -1,0 +1,209 @@
+{
+  "octo": {
+    "source": "blue-ringed-octopus.glb",
+    "sha256": "fccf8313b1bd350d270acdba20a8727cd9c997bc66f9dbc22e86805a23dc1103",
+    "bytes": 2011540,
+    "tri": 19770,
+    "vertices": 14432,
+    "uv_degenerate_triangles": 0,
+    "geometry_degenerate_triangles": 0,
+    "tangent_fallback_vertices": 0,
+    "map_sizes": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "map_mean_rgb": [
+      [
+        179.17,
+        165.49,
+        118.53
+      ],
+      [
+        127.7,
+        127.1,
+        253.56
+      ],
+      [
+        254.47,
+        141.26,
+        1.18
+      ]
+    ],
+    "span": [
+      1.0,
+      0.4579218383846237,
+      0.9814910147631813
+    ],
+    "skins": 0,
+    "animations": 0,
+    "alpha": "OPAQUE",
+    "occlusion_declared": false,
+    "license": "not embedded; user supplied, prior listing CC0, verify before release",
+    "publisher_url": "https://mint.gg/free-3d-models/blue-ringed-octopus",
+    "publisher_license": "CC0 1.0 Universal",
+    "publisher_file_bytes_and_triangles_match": true,
+    "independent_download_hash_match": "not verified",
+    "runtime_texture_sizes": [
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ]
+    ]
+  },
+  "stone": {
+    "source": "stonefish.glb",
+    "sha256": "3b369f247a7c319ed45aefe728862413409df845ecf99bdbda5d0429eba22701",
+    "bytes": 2584816,
+    "tri": 18996,
+    "vertices": 14634,
+    "uv_degenerate_triangles": 0,
+    "geometry_degenerate_triangles": 0,
+    "tangent_fallback_vertices": 0,
+    "map_sizes": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "map_mean_rgb": [
+      [
+        81.95,
+        71.63,
+        57.07
+      ],
+      [
+        127.67,
+        127.04,
+        252.6
+      ],
+      [
+        254.28,
+        221.46,
+        1.24
+      ]
+    ],
+    "span": [
+      0.8338692996529329,
+      0.8782114938857797,
+      1.0
+    ],
+    "skins": 0,
+    "animations": 0,
+    "alpha": "OPAQUE",
+    "occlusion_declared": false,
+    "license": "not embedded; user supplied, prior listing CC0, verify before release",
+    "publisher_url": "https://mint.gg/free-3d-models/stonefish",
+    "publisher_license": "CC0 1.0 Universal",
+    "publisher_file_bytes_and_triangles_match": true,
+    "independent_download_hash_match": "not verified",
+    "runtime_texture_sizes": [
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ]
+    ]
+  },
+  "jelly": {
+    "source": "box-jellyfish.glb",
+    "sha256": "ded50692bc61d4b2a1c18505f9704eb88443254b93d6e158a1375e13e42bad39",
+    "bytes": 1849264,
+    "tri": 19336,
+    "vertices": 18226,
+    "uv_degenerate_triangles": 2,
+    "geometry_degenerate_triangles": 2,
+    "tangent_fallback_vertices": 4,
+    "map_sizes": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ],
+    "map_mean_rgb": [
+      [
+        113.44,
+        150.68,
+        180.3
+      ],
+      [
+        127.68,
+        126.98,
+        254.36
+      ],
+      [
+        254.4,
+        133.98,
+        70.91
+      ]
+    ],
+    "span": [
+      0.5911315967500332,
+      1.0,
+      0.4637964846780809
+    ],
+    "skins": 0,
+    "animations": 0,
+    "alpha": "OPAQUE",
+    "occlusion_declared": false,
+    "license": "not embedded; user supplied, prior listing CC0, verify before release",
+    "publisher_url": "https://mint.gg/free-3d-models/box-jellyfish",
+    "publisher_license": "CC0 1.0 Universal",
+    "publisher_file_bytes_and_triangles_match": true,
+    "independent_download_hash_match": "not verified",
+    "runtime_texture_sizes": [
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ]
+    ]
+  }
+}

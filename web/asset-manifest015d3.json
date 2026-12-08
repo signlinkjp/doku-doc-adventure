@@ -1,0 +1,155 @@
+{
+  "palmBent": {
+    "source": "web/assets/no015c/nature-kit/tree-palmbend.glb",
+    "sha": "f1ce81e92c48c980fca2de9f0605702e415efb30",
+    "license": "CC0-1.0",
+    "tri": 200,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      0.67793,
+      1,
+      0.73393
+    ],
+    "motion": 0,
+    "degenerateAcrossFrames": 0
+  },
+  "plant1": {
+    "source": "web/assets/no015c2/quaternius/nature_pack/Plant_1.glb",
+    "sha": "021644a35acc74bea4c2de457f6f094940327872",
+    "license": "CC0-1.0",
+    "tri": 295,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      1,
+      0.42229,
+      0.7871
+    ],
+    "motion": 0,
+    "degenerateAcrossFrames": 0
+  },
+  "plant3": {
+    "source": "web/assets/no015c2/quaternius/nature_pack/Plant_3.glb",
+    "sha": "8014c77f46a0533f9a9ae6a2bf2414b68c65ccf3",
+    "license": "CC0-1.0",
+    "tri": 600,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      1,
+      0.86605,
+      0.89237
+    ],
+    "motion": 0,
+    "degenerateAcrossFrames": 0
+  },
+  "palmTall": {
+    "source": "web/assets/no015c/nature-kit/tree-palmdetailedtall.glb",
+    "sha": "4b8a5138d0cad20ae512c914caa9854df3954b5a",
+    "license": "CC0-1.0",
+    "tri": 336,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      0.72663,
+      1,
+      0.72663
+    ],
+    "motion": 0,
+    "degenerateAcrossFrames": 0
+  },
+  "bush": {
+    "source": "web/assets/no015c2/quaternius/nature_pack/Bush_1.glb",
+    "sha": "db58091cfc310c34b4ce0339fded9dbd01991e0e",
+    "license": "CC0-1.0",
+    "tri": 364,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      0.78604,
+      0.73475,
+      1
+    ],
+    "motion": 0,
+    "degenerateAcrossFrames": 0
+  },
+  "mossRock": {
+    "source": "web/assets/no015c2/quaternius/nature_pack/Rock_Moss_1.glb",
+    "sha": "6416ffe51639c45249138b092f8292ec62c4db62",
+    "license": "CC0-1.0",
+    "tri": 70,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      0.51085,
+      1,
+      0.4913
+    ],
+    "motion": 0,
+    "degenerateAcrossFrames": 0
+  },
+  "flowerYellow": {
+    "source": "web/assets/no015c2/kenney/nature-kit/flower-yellowa.glb",
+    "sha": "06814b253dff2ad88eedce03f6f2bff1cbdbb688",
+    "license": "CC0-1.0",
+    "tri": 76,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      0.82648,
+      1,
+      0.94057
+    ],
+    "motion": 0,
+    "degenerateAcrossFrames": 3
+  },
+  "flowerPurple": {
+    "source": "web/assets/no015c2/kenney/nature-kit/flower-purplea.glb",
+    "sha": "e9148ac575e064b7233241c71ca3cdadbdb9cfa9",
+    "license": "CC0-1.0",
+    "tri": 76,
+    "frames": 1,
+    "duration": 0,
+    "joints": 0,
+    "channels": 0,
+    "span": [
+      0.65607,
+      1,
+      0.74664
+    ],
+    "motion": 0,
+    "degenerateAcrossFrames": 1
+  },
+  "fish": {
+    "source": "web/assets/no015c/quaternius/fish_pack/Fish1.glb",
+    "sha": "e8aa413678c052df80fb84908754a637c428ad4f",
+    "license": "CC0-1.0",
+    "tri": 544,
+    "frames": 16,
+    "duration": 1.2916666269302368,
+    "joints": 8,
+    "channels": 5,
+    "span": [
+      0.16294,
+      0.3303,
+      1
+    ],
+    "motion": 106.3161,
+    "degenerateAcrossFrames": 0
+  }
+}

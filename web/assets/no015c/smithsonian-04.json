@@ -1,0 +1,65 @@
+{
+  "source": "ayahuoskar/web-ocean-3d-sea-of-thieves",
+  "source_tree": "1480fa7737aa10d2e08349b3b1b125128848c8d5",
+  "source_license_file": "https://github.com/ayahuoskar/web-ocean-3d-sea-of-thieves/blob/main/ASSET_LICENSES.md",
+  "author": "The Smithsonian Institution",
+  "license": "CC0-1.0",
+  "checked": "2026-12-09 JST",
+  "modifications": "Upstream mirror processed original scans: decimation, welding, Meshopt, WebP; LOD1 copies, unmodified by us. Not verified as Okinawa specimens.",
+  "results": [
+    {
+      "name": "seriatopora_coral_lod1",
+      "path": "web/assets/no015c/smithsonian/seriatopora_coral_lod1.glb",
+      "source_path": "public/models/dressing/seriatopora_coral_lod1.glb",
+      "sha": "9fa9454bd8b7a1e9553f3a6d24372dadcc48a0f3",
+      "bytes": 119308,
+      "triangles_declared": 5516,
+      "vertices_declared": 2433,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "textures": 3,
+      "original_url": "https://sketchfab.com/3d-models/seriatopora-hystrix-b6be88ce19e14e5bb038918d111430d5",
+      "official_record": "https://www.si.edu/object/seriatopora-hystrix%3Anmnhinvertebratezoology_17764",
+      "status": "container/header/accessor-count QA only; compressed geometry not decoded; hold for loader and regional/ecological QA"
+    },
+    {
+      "name": "goniastrea_coral_lod1",
+      "path": "web/assets/no015c/smithsonian/goniastrea_coral_lod1.glb",
+      "source_path": "public/models/dressing/goniastrea_coral_lod1.glb",
+      "sha": "33a36f2cbfd197a12a981233c3088303a6ed484a",
+      "bytes": 99756,
+      "triangles_declared": 4170,
+      "vertices_declared": 2003,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "textures": 3,
+      "original_url": "https://sketchfab.com/3d-models/goniastrea-favulus-526ede8a83f943ee868d6991a6d5a533",
+      "official_record": "https://3d.si.edu/object/3d/goniastrea-favulus%3A7e4dcb32-b69c-4905-aca5-05c0bea7019d",
+      "status": "container/header/accessor-count QA only; compressed geometry not decoded; hold for loader and regional/ecological QA"
+    },
+    {
+      "name": "stylaster_coral_lod1",
+      "path": "web/assets/no015c/smithsonian/stylaster_coral_lod1.glb",
+      "source_path": "public/models/dressing/stylaster_coral_lod1.glb",
+      "sha": "975792784dee6bd84441338076fd6a01b5972741",
+      "bytes": 86204,
+      "triangles_declared": 2959,
+      "vertices_declared": 1275,
+      "extensions_required": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "textures": 3,
+      "original_url": "https://sketchfab.com/3d-models/stylaster-sanguineus-4f1ddd8352944d16bf3b821b3e71b473",
+      "official_record": "https://3d.si.edu/object/3d/stylaster-sanguineus-valenciennes%3A6e2f027e-f89b-484b-b6c8-4a8df886ba8b",
+      "status": "container/header/accessor-count QA only; compressed geometry not decoded; hold for loader and regional/ecological QA"
+    }
+  ]
+}

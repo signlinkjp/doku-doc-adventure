@@ -1,0 +1,7 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+import json,sys,time
+p=Path(__file__).resolve().parent;h=(p/'index.html').read_text();out=Path(sys.argv[1]);out.parent.mkdir(parents=True,exist_ok=True)
+with sync_playwright() as w:
+ b=w.chromium.launch(executable_path='/usr/bin/chromium',headless=False,args=['--no-sandbox','--disable-dev-shm-usage','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']);pg=b.new_page(viewport={'width':844,'height':390});errs=[];pg.on('pageerror',lambda e:errs.append(str(e)))
+ pg.set_content(h.replace('<script>','<script>Object.defineProperty(window,"localStorage",{value:{getItem:()=>null,setItem:()=>{}}});</script><script>',1));pg.wait_for_function('window.performanceReport9&&graphicsStatus().rockReady',timeout=30000);pg.evaluate('S.zone="forest";S.x=5;S.z=5;S.quality="auto";lastWild=1e12;entries.forEach(e=>contactSeen.add(e.id));update();settings()');pg.locator('#perfStart9').click();start=time.monotonic();pg.wait_for_function('!performanceReport9().running&&performanceReport9().samples>0',timeout=60000);r=pg.evaluate('performanceReport9()');r['wallSeconds']=round(time.monotonic()-start,2);r['testRenderer']='Chromium ANGLE SwiftShader (software)';assert r['durationMs']>=30000 and r['samples']>3 and r['frameGapP95Ms']>0 and not errs,r;out.write_text(json.dumps(r,indent=2));print('PASS real-duration 30s collector',r,flush=True);b.close()
