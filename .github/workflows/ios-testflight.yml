@@ -6,7 +6,7 @@
 #   signing=automatic : Xcode の自動署名（ASC API キーが必要）。
 #   upload=yes     : IPA を TestFlight（内部テスト）へアップロードする。App Store 提出はしない。
 #
-# このアプリは完全オフライン（外部通信なし）。Web 教材は 1 枚の index.html に同梱。
+# このアプリは完全オフライン（外部通信なし）。Web 教材は index.html とオフライン2D用岩画像に同梱。
 # 構成は signlinkjp/blow-magic（2026-12-07 にこの方式で TestFlight 送信成功）と同系。
 #
 # 必要な Secrets（signing=manual / upload のとき）:
@@ -28,13 +28,13 @@ on:
         options: [none, manual, automatic]
         default: none
       marketing_version:
-        description: "Marketing version（空 = プロジェクトの値 0.11.0）"
+        description: "Marketing version（空 = プロジェクトの値。upload=yes では明示必須）"
         required: false
         default: ""
       build_number:
-        description: "Build number（CURRENT_PROJECT_VERSION、空 = 1）"
+        description: "Build number（空 = プロジェクトの値。upload=yes では明示必須）"
         required: false
-        default: "1"
+        default: ""
       upload:
         description: "yes = TestFlight（内部テスト）へアップロード"
         type: choice
@@ -67,7 +67,7 @@ jobs:
         run: |
           set -euo pipefail
           cmp web/index.html ios/DokuDoc/Web/index.html
-          test "$(ls ios/DokuDoc/Web | tr -d ' ')" = "index.html"
+          python3 ios/scripts/preflight_d9.py
           echo "bundled HTML is byte-identical to web/index.html"
           wc -c web/index.html
 
@@ -75,8 +75,9 @@ jobs:
         run: |
           set -euo pipefail
           python -m pip install --upgrade pip
-          python -m pip install playwright
+          python -m pip install playwright pillow numpy
           python -m playwright install --with-deps chromium
+          sudo apt-get install -y xvfb
           CHROME="$(ls "$HOME"/.cache/ms-playwright/chromium-*/chrome-linux*/chrome | head -1)"
           test -n "$CHROME"
           sudo ln -sf "$CHROME" /usr/bin/chromium
@@ -90,27 +91,33 @@ jobs:
           python test_world009.py | tee "$RUNNER_TEMP/testlogs/world.log"
           test "$(grep -c '^PASS' "$RUNNER_TEMP/testlogs/world.log")" = "214"
 
-      - name: Land, ocean, locales
+      - name: Current land, ocean, locales, fullscreen and boundaries
         run: |
           set -euo pipefail
           cd web
-          python test_land008.py | tee "$RUNNER_TEMP/testlogs/land.log"
-          test "$(grep -c '^PASS' "$RUNNER_TEMP/testlogs/land.log")" = "46"
-          python test_ocean.py | tee "$RUNNER_TEMP/testlogs/ocean.log"
-          test "$(grep -c '^PASS' "$RUNNER_TEMP/testlogs/ocean.log")" = "24"
-          python test_locales008.py | tee "$RUNNER_TEMP/testlogs/locales.log"
-          test "$(grep -c '^PASS' "$RUNNER_TEMP/testlogs/locales.log")" = "55"
+          python test_land015d9.py | tee "$RUNNER_TEMP/testlogs/land.log"
+          python test_ocean015d9.py | tee "$RUNNER_TEMP/testlogs/ocean.log"
+          python test_locales008_012.py | tee "$RUNNER_TEMP/testlogs/locales.log"
+          python test_wide015.py | tee "$RUNNER_TEMP/testlogs/wide.log"
+          python test_fullscreen012.py | tee "$RUNNER_TEMP/testlogs/fullscreen.log"
 
-      - name: Quality, render, native bridge (offline)
+      - name: Quality, offline bridge and source asset verification
         run: |
           set -euo pipefail
           cd web
           python test_quality010.py | tee "$RUNNER_TEMP/testlogs/quality.log"
           test "$(grep -c '^PASS' "$RUNNER_TEMP/testlogs/quality.log")" = "217"
-          python test_render008.py | tee "$RUNNER_TEMP/testlogs/render.log"
-          test "$(grep -c '^PASS' "$RUNNER_TEMP/testlogs/render.log")" = "70"
           python test_ios011.py | tee "$RUNNER_TEMP/testlogs/bridge.log"
           test "$(grep -c '^PASS' "$RUNNER_TEMP/testlogs/bridge.log")" = "11"
+          python test_assets015d9.py | tee "$RUNNER_TEMP/testlogs/assets-source.log"
+
+      - name: Full WebGL render, observation and performance diagnostics
+        run: |
+          set -euo pipefail
+          xvfb-run -a python web/test_full_render_d8.py . --out "$RUNNER_TEMP/testlogs/fields" | tee "$RUNNER_TEMP/testlogs/fields.log"
+          xvfb-run -a python web/test_d7.py "$RUNNER_TEMP/testlogs/observation" | tee "$RUNNER_TEMP/testlogs/observation.log"
+          xvfb-run -a python web/test_d9.py "$RUNNER_TEMP/testlogs/assets" | tee "$RUNNER_TEMP/testlogs/assets.log"
+          xvfb-run -a python web/test_render015d9.py | tee "$RUNNER_TEMP/testlogs/models.log"
 
       - name: Keep the test logs
         if: always()
@@ -133,10 +140,10 @@ jobs:
       PROJECT: ios/DokuDoc.xcodeproj
       SCHEME: DokuDoc
       DEFAULT_BUNDLE_ID: jp.signlink.DokuDocAdventure
-      DEFAULT_MARKETING_VERSION: "0.11.0"
       BUILD_NUMBER_INPUT: ${{ inputs.build_number }}
       MARKETING_VERSION_INPUT: ${{ inputs.marketing_version }}
       SIGNING: ${{ inputs.signing }}
+      UPLOAD: ${{ inputs.upload }}
     steps:
       - uses: actions/checkout@v4
 
@@ -147,27 +154,12 @@ jobs:
           xcode-select -p
           xcodebuild -version
 
-      - name: Verify the project settings
+      - name: Verify project identity, offline bundle and resolve version
         run: |
           set -euo pipefail
           xcodebuild -list -project "$PROJECT"
-          grep -q "PRODUCT_BUNDLE_IDENTIFIER = $DEFAULT_BUNDLE_ID;" "$PROJECT/project.pbxproj"
-          grep -q "DEVELOPMENT_TEAM = TGBNH8WJV6;" "$PROJECT/project.pbxproj"
-          grep -q "MARKETING_VERSION = $DEFAULT_MARKETING_VERSION;" "$PROJECT/project.pbxproj"
-          grep -q "CURRENT_PROJECT_VERSION = 1;" "$PROJECT/project.pbxproj"
-          echo "project: $DEFAULT_BUNDLE_ID / $DEFAULT_MARKETING_VERSION / team TGBNH8WJV6"
-
-      - name: Resolve the version and build number
-        run: |
-          set -euo pipefail
-          MV="${MARKETING_VERSION_INPUT:-$DEFAULT_MARKETING_VERSION}"
-          BUILD="${BUILD_NUMBER_INPUT:-1}"
-          case "$BUILD" in
-            ''|*[!0-9]*) echo "build_number must be a positive integer: $BUILD" >&2; exit 1 ;;
-          esac
-          echo "MARKETING_VERSION=$MV" >> "$GITHUB_ENV"
-          echo "BUILD_NUMBER=$BUILD" >> "$GITHUB_ENV"
-          echo "archiving $DEFAULT_BUNDLE_ID $MV ($BUILD)"
+          python3 ios/scripts/preflight_d9.py --signing "$SIGNING" --upload "$UPLOAD" \
+            --marketing-version "$MARKETING_VERSION_INPUT" --build-number "$BUILD_NUMBER_INPUT" --github-env "$GITHUB_ENV"
 
       - name: Write the App Store Connect key
         if: inputs.signing != 'none'
@@ -266,7 +258,9 @@ jobs:
           test -d "$APP"
           test -f "$APP/DokuDoc"
           test -f "$APP/Web/index.html"
-          test "$(ls "$APP/Web" | tr -d ' ')" = "index.html"
+          test -f "$APP/Web/assets/no014b/rock_01_diff_1k.jpg"
+          cmp "$APP/Web/assets/no014b/rock_01_diff_1k.jpg" web/assets/no014b/rock_01_diff_1k.jpg
+          test "$(find "$APP/Web" -type f | wc -l | tr -d ' ')" = "2"
           cmp "$APP/Web/index.html" web/index.html
           test -f "$APP/PrivacyInfo.xcprivacy"
           test -f "$APP/Assets.car"
