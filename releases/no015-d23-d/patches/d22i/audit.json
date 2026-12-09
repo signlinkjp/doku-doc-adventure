@@ -1,0 +1,25 @@
+{
+  "source": "https://polyhaven.com/a/island_tree_01",
+  "sha256": "bb64180bcffad912898cef12aa8327011ef92c5459ea1f376f2f73de5d7cdb9f",
+  "alpha": "Original leaf BLEND material uses RGB JPEG without alpha. Explicit leaf geometry; preview opaque.",
+  "parts": [
+    {
+      "part": "bark",
+      "original_triangles": 34787,
+      "game_triangles": 9235,
+      "vertices": 4707
+    },
+    {
+      "part": "leaves",
+      "original_triangles": 1060032,
+      "game_triangles": 14400,
+      "vertices": 18000
+    },
+    {
+      "part": "branches",
+      "original_triangles": 504584,
+      "game_triangles": 11992,
+      "vertices": 7890
+    }
+  ]
+}

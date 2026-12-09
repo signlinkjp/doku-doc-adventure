@@ -1,0 +1,6 @@
+# No.015-D23-B verified runtime / native source
+- Japan: `japan/web/index.html` and `japan/ios/DokuDoc/Web/index.html` are identical. Xcode project: `japan/ios/DokuDoc.xcodeproj`.
+- Development: `development/web/index.html` (109 entries; not for Japan TestFlight). Both include latest game-side assets in HTML, plus local fallback rock asset.
+- Source originals, full earlier test history and licenses remain in D22-H full source + Island Tree 01/02 original ZIPs. This is a runtime/native synchronization payload, not a replacement for the archival source.
+- `qa` contains actual Swift and one-frame-per-zone Chromium/SwiftShader evidence. Not live gameplay, device FPS or medical QA. Screen images show unfinished simple scenery.
+- Local native preflight: `python3 japan/ios/scripts/preflight_d9.py` (upload no). On macOS with Xcode installed, after confirming no paid action: `xcodebuild -project japan/ios/DokuDoc.xcodeproj -scheme DokuDoc -configuration Release -destination 'generic/platform=iOS' -archivePath /tmp/DokuDoc-D23B.xcarchive CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO archive`. Confirm scheme first with `xcodebuild -list`. No upload/signing; actual Xcode build not run. Preserve existing main/workflow; do not run old root workflow for this isolated package. App Store Connect version/build availability and review still required.

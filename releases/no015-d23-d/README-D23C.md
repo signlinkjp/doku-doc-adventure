@@ -1,0 +1,1 @@
+D23-C incremental runtime/native source. Prior README/QA describe D23-B. Run Japan offline preflight and use macOS Xcode for unsigned archive only. Do not upload to Apple. Medical review, device QA and ASC verification remain pending.

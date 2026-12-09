@@ -1,0 +1,15 @@
+{
+  "edition": "japan",
+  "bundleId": "jp.signlink.DokuDocAdventure",
+  "team": "TGBNH8WJV6",
+  "projectVersion": "0.15.0",
+  "projectBuild": "3",
+  "archiveVersion": "0.15.0",
+  "archiveBuild": "3",
+  "htmlBytes": 29924225,
+  "sha256": "fcd6da380d79414eb72aa01f1f56818669a8922e3ddc4d4b8af63cbdc358cd43",
+  "signing": "none",
+  "upload": "no",
+  "nativeBuildVerified": false,
+  "appStoreConnectVerified": false
+}
