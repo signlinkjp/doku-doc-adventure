@@ -1,0 +1,105 @@
+name: D24B Japan Build 3 signed internal-only export
+on:
+  push:
+    branches: [develop/no015-d23-staging]
+    paths:
+      - '.github/workflows/d24b-japan-signed.yml'
+permissions:
+  contents: read
+concurrency:
+  group: doku-doc-d24b-japan-build3
+  cancel-in-progress: false
+jobs:
+  signed:
+    runs-on: macos-26
+    timeout-minutes: 40
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      RELEASE_DIR: releases/no015-d23-d
+    steps:
+      - name: Checkout exact revision
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify immutable Japan release and SDK
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 "$RELEASE_DIR/patches/d23d/build_japan.py" "$RELEASE_DIR"
+          node "$RELEASE_DIR/patches/d23d/test_quality.js"
+          SDK="$(xcrun --sdk iphoneos --show-sdk-version)"
+          test "${SDK%%.*}" -ge 26
+          xcodebuild -version
+          xcodebuild -help > "$RUNNER_TEMP/d24b-xcode-help.txt" 2>&1
+          grep -q testFlightInternalTestingOnly "$RUNNER_TEMP/d24b-xcode-help.txt"
+      - name: Read-only ASC app and Build 3 check
+        env:
+          ASC_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+          ASC_ISSUER: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+          ASC_KEY: ${{ secrets.APP_STORE_CONNECT_PRIVATE_KEY }}
+        run: ruby patches/no015-d24b/check_asc.rb
+      - name: Reuse existing manual signing and export internal-only IPA
+        shell: bash
+        env:
+          ASC_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+          ASC_ISSUER: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+          ASC_KEY: ${{ secrets.APP_STORE_CONNECT_PRIVATE_KEY }}
+          TEAM: ${{ secrets.IOS_TEAM_ID }}
+          CERT: ${{ secrets.IOS_DIST_CERT_P12_BASE64 }}
+          CERT_PASS: ${{ secrets.IOS_DIST_CERT_PASSWORD }}
+          PROFILE_NAME: ${{ secrets.IOS_PROVISIONING_PROFILE_NAME }}
+          PROFILE: ${{ secrets.IOS_PROVISIONING_PROFILE_BASE64 }}
+        run: |
+          set -euo pipefail
+          umask 077
+          test "$TEAM" = TGBNH8WJV6
+          test -n "$CERT" && test -n "$PROFILE_NAME" && test -n "$ASC_KEY" && test -n "$ASC_ID" && test -n "$ASC_ISSUER"
+          work="$(mktemp -d "$RUNNER_TEMP/d24b.XXXXXX")"
+          kc="$work/signing.keychain-db"
+          key="$work/AuthKey_${ASC_ID}.p8"
+          trap 'security delete-keychain "$kc" >/dev/null 2>&1 || true; rm -rf "$work"' EXIT
+          pw="$(uuidgen)"
+          security create-keychain -p "$pw" "$kc"
+          security set-keychain-settings -lut 3600 "$kc"
+          security unlock-keychain -p "$pw" "$kc"
+          security list-keychains -d user -s "$kc"
+          printf '%s' "$CERT" | base64 -D > "$work/dist.p12"
+          security import "$work/dist.p12" -k "$kc" -P "$CERT_PASS" -T /usr/bin/codesign -T /usr/bin/security >/dev/null
+          security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k "$pw" "$kc" >/dev/null
+          security find-identity -v -p codesigning "$kc" > "$work/identities"
+          grep -q 'Apple Distribution' "$work/identities"
+          echo 'Existing distribution identity import: PASS'
+          printf '%s\n' "$ASC_KEY" > "$key"
+          if [[ -n "$PROFILE" ]]; then
+            printf '%s' "$PROFILE" | base64 -D > "$work/profile.mobileprovision"
+            security cms -D -i "$work/profile.mobileprovision" > "$work/profile.plist"
+            uuid=$(/usr/libexec/PlistBuddy -c 'Print UUID' "$work/profile.plist")
+            mkdir -p "$HOME/Library/MobileDevice/Provisioning Profiles"
+            cp "$work/profile.mobileprovision" "$HOME/Library/MobileDevice/Provisioning Profiles/$uuid.mobileprovision"
+          fi
+          auth=(-allowProvisioningUpdates -authenticationKeyPath "$key" -authenticationKeyID "$ASC_ID" -authenticationKeyIssuerID "$ASC_ISSUER")
+          xcodebuild -project "$RELEASE_DIR/japan/ios/DokuDoc.xcodeproj" -scheme DokuDoc -configuration Release -destination generic/platform=iOS -archivePath "$work/D24B.xcarchive" DEVELOPMENT_TEAM="$TEAM" CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY="Apple Distribution" PROVISIONING_PROFILE_SPECIFIER="$PROFILE_NAME" MARKETING_VERSION=0.15.0 CURRENT_PROJECT_VERSION=3 "${auth[@]}" > "$work/archive.log" 2>&1 || { grep -E 'error:|ARCHIVE FAILED' "$work/archive.log" | tail -20 || true; exit 1; }
+          app="$work/D24B.xcarchive/Products/Applications/DokuDoc.app"
+          codesign --verify --deep --strict "$app"
+          cmp "$app/Web/index.html" "$RELEASE_DIR/japan/web/index.html"
+          cmp "$app/Web/assets/no014b/rock_01_diff_1k.jpg" "$RELEASE_DIR/japan/web/assets/no014b/rock_01_diff_1k.jpg"
+          test -f "$app/Assets.car" && test -f "$app/PrivacyInfo.xcprivacy"
+          echo 'Signed archive and resources: PASS'
+          python3 - "$work/ExportOptions.plist" <<'PY'
+          import os, plistlib, sys
+          with open(sys.argv[1], 'wb') as f:
+              plistlib.dump(dict(method='app-store-connect',destination='export',signingStyle='manual',teamID=os.environ['TEAM'],provisioningProfiles={'jp.signlink.DokuDocAdventure':os.environ['PROFILE_NAME']},testFlightInternalTestingOnly=True,manageAppVersionAndBuildNumber=False,uploadSymbols=True),f)
+          PY
+          xcodebuild -exportArchive -archivePath "$work/D24B.xcarchive" -exportOptionsPlist "$work/ExportOptions.plist" -exportPath "$work/ipa" "${auth[@]}" > "$work/export.log" 2>&1 || { grep -E 'error:|EXPORT FAILED' "$work/export.log" | tail -20 || true; exit 1; }
+          shopt -s nullglob
+          files=("$work"/ipa/*.ipa)
+          test "${#files[@]}" -eq 1
+          unzip -q "${files[0]}" -d "$work/unpacked"
+          exported="$work/unpacked/Payload/DokuDoc.app"
+          codesign --verify --deep --strict "$exported"
+          test "$(/usr/libexec/PlistBuddy -c 'Print CFBundleIdentifier' "$exported/Info.plist")" = jp.signlink.DokuDocAdventure
+          test "$(/usr/libexec/PlistBuddy -c 'Print CFBundleShortVersionString' "$exported/Info.plist")" = 0.15.0
+          test "$(/usr/libexec/PlistBuddy -c 'Print CFBundleVersion' "$exported/Info.plist")" = 3
+          cmp "$exported/Web/index.html" "$RELEASE_DIR/japan/web/index.html"
+          echo 'D24B signed internal-only export verification: PASS' | tee -a "$GITHUB_STEP_SUMMARY"
+          echo 'No Apple upload. No public IPA artifact. Temporary files removed after validation.' >> "$GITHUB_STEP_SUMMARY"
