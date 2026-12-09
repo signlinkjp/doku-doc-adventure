@@ -1,0 +1,50 @@
+name: D24 Japan unsigned Xcode validation
+on:
+  push:
+    branches: [develop/no015-d23-staging]
+    paths:
+      - '.github/workflows/d24-japan-unsigned.yml'
+permissions:
+  contents: read
+concurrency:
+  group: doku-doc-d24-japan-unsigned
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: macos-15
+    timeout-minutes: 30
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      RELEASE_DIR: releases/no015-d23-d
+    steps:
+      - name: Checkout exact revision
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify release, edition and hashes before building
+        run: python3 "$RELEASE_DIR/patches/d23d/build_japan.py" "$RELEASE_DIR"
+      - name: Toolchain and regression tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version
+          node "$RELEASE_DIR/patches/d23d/test_quality.js"
+          swiftc "$RELEASE_DIR/japan/ios/DokuDoc/SaveStore.swift" "$RELEASE_DIR/japan/ios/Tests/main.swift" -o "$RUNNER_TEMP/d24-save-test"
+          "$RUNNER_TEMP/d24-save-test"
+      - name: Unsigned iOS Release archive (no secrets or upload)
+        shell: bash
+        run: python3 "$RELEASE_DIR/patches/d23d/build_japan.py" "$RELEASE_DIR" --archive "$RUNNER_TEMP/D24-Japan.xcarchive"
+      - name: Validate archived application resources
+        shell: bash
+        run: |
+          set -euo pipefail
+          app="$RUNNER_TEMP/D24-Japan.xcarchive/Products/Applications/DokuDoc.app"
+          test -f "$app/DokuDoc"
+          test -f "$app/PrivacyInfo.xcprivacy"
+          cmp "$app/Web/index.html" "$RELEASE_DIR/japan/web/index.html"
+          cmp "$app/Web/assets/no014b/rock_01_diff_1k.jpg" "$RELEASE_DIR/japan/web/assets/no014b/rock_01_diff_1k.jpg"
+          test "$(/usr/libexec/PlistBuddy -c 'Print CFBundleIdentifier' "$app/Info.plist")" = jp.signlink.DokuDocAdventure
+          test "$(/usr/libexec/PlistBuddy -c 'Print CFBundleShortVersionString' "$app/Info.plist")" = 0.15.0
+          test "$(/usr/libexec/PlistBuddy -c 'Print CFBundleVersion' "$app/Info.plist")" = 3
+          echo 'D24 UNSIGNED ARCHIVE VERIFIED — not installable, not submitted.' | tee -a "$GITHUB_STEP_SUMMARY"
