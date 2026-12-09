@@ -1,0 +1,86 @@
+name: D24A Japan submission SDK and signing readiness
+on:
+  push:
+    branches: [develop/no015-d23-staging]
+    paths:
+      - '.github/workflows/d24a-japan-readiness.yml'
+permissions:
+  contents: read
+concurrency:
+  group: doku-doc-d24a-japan-readiness
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: macos-26
+    timeout-minutes: 30
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      RELEASE_DIR: releases/no015-d23-d
+    steps:
+      - name: Checkout exact revision
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Require submission-compatible toolchain
+        shell: bash
+        run: |
+          set -euo pipefail
+          xcodebuild -version
+          SDK="$(xcrun --sdk iphoneos --show-sdk-version)"
+          echo "iOS SDK: $SDK"
+          test "${SDK%%.*}" -ge 26
+          XCODE="$(xcodebuild -version | awk 'NR==1 {print $2}')"
+          test "${XCODE%%.*}" -ge 26
+      - name: Verify immutable Japan release and tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 "$RELEASE_DIR/patches/d23d/build_japan.py" "$RELEASE_DIR"
+          node "$RELEASE_DIR/patches/d23d/test_quality.js"
+          swiftc "$RELEASE_DIR/japan/ios/DokuDoc/SaveStore.swift" "$RELEASE_DIR/japan/ios/Tests/main.swift" -o "$RUNNER_TEMP/d24a-save-test"
+          "$RUNNER_TEMP/d24a-save-test"
+      - name: Unsigned Release archive using submission-compatible SDK
+        run: python3 "$RELEASE_DIR/patches/d23d/build_japan.py" "$RELEASE_DIR" --archive "$RUNNER_TEMP/D24A-Japan.xcarchive"
+      - name: Validate archived app
+        shell: bash
+        run: |
+          set -euo pipefail
+          app="$RUNNER_TEMP/D24A-Japan.xcarchive/Products/Applications/DokuDoc.app"
+          test -f "$app/DokuDoc"
+          test -f "$app/PrivacyInfo.xcprivacy"
+          test -f "$app/Assets.car"
+          cmp "$app/Web/index.html" "$RELEASE_DIR/japan/web/index.html"
+          cmp "$app/Web/assets/no014b/rock_01_diff_1k.jpg" "$RELEASE_DIR/japan/web/assets/no014b/rock_01_diff_1k.jpg"
+          test "$(/usr/libexec/PlistBuddy -c 'Print CFBundleIdentifier' "$app/Info.plist")" = jp.signlink.DokuDocAdventure
+          test "$(/usr/libexec/PlistBuddy -c 'Print CFBundleShortVersionString' "$app/Info.plist")" = 0.15.0
+          test "$(/usr/libexec/PlistBuddy -c 'Print CFBundleVersion' "$app/Info.plist")" = 3
+          echo 'D24A compatible unsigned archive verified' >> "$GITHUB_STEP_SUMMARY"
+      - name: Check existing signing configuration without revealing secrets
+        shell: bash
+        env:
+          ASC_KEY: ${{ secrets.APP_STORE_CONNECT_PRIVATE_KEY }}
+          ASC_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+          ASC_ISSUER: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+          TEAM: ${{ secrets.IOS_TEAM_ID }}
+          CERT: ${{ secrets.IOS_DIST_CERT_P12_BASE64 }}
+          CERT_PASS: ${{ secrets.IOS_DIST_CERT_PASSWORD }}
+          PROFILE: ${{ secrets.IOS_PROVISIONING_PROFILE_BASE64 }}
+          PROFILE_NAME: ${{ secrets.IOS_PROVISIONING_PROFILE_NAME }}
+        run: |
+          set -euo pipefail
+          if [[ -n "$ASC_KEY" && -n "$ASC_ID" && -n "$ASC_ISSUER" && "$TEAM" == TGBNH8WJV6 ]]; then
+            echo 'ASC credentials and expected team: present (validity unverified)' | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            echo '::warning::ASC credentials or expected team not confirmed'
+          fi
+          if [[ -n "$CERT" && -n "$CERT_PASS" && -n "$PROFILE_NAME" ]]; then
+            echo 'Manual signing credential configuration: present (validity unverified)' | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            echo '::warning::Manual signing credential configuration not fully present'
+          fi
+          if [[ -n "$PROFILE" ]]; then
+            echo 'Stored profile: present (validity unverified)' | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            echo 'Stored profile: absent; use existing approved provisioning route' | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
+          echo 'No credentials printed; no signing or Apple upload performed.' >> "$GITHUB_STEP_SUMMARY"
