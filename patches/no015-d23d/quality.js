@@ -1,0 +1,6 @@
+// D23-D: render-only performance guard; no changes to gameplay or saves.
+const qualityBudgetD23D={maxAutoPixels:1100000,autoHz:30,slowGap:50,slowSubmit:22};
+let budgetStateD23D={mode:null,zone:null,scale:1.5,slow:0,fast:0};
+function pixelRatioD23D(q,w,h,dpr,scale){const base=Math.min(q==='low'?1:q==='high'?2:scale,dpr||1);return q==='auto'&&w>0&&h>0?Math.min(base,Math.sqrt(qualityBudgetD23D.maxAutoPixels/(w*h))):base;}
+function adaptD23D(q,zone,gap,submit){let b=budgetStateD23D;if(q!==b.mode||zone!==b.zone){budgetStateD23D={mode:q,zone,scale:1.5,slow:0,fast:0};return 1.5;}if(q!=='auto'||gap<=0||gap>=250)return b.scale;if(gap>qualityBudgetD23D.slowGap||submit>qualityBudgetD23D.slowSubmit){b.slow++;b.fast=0;}else if(gap<=40&&submit<13){b.fast++;b.slow=0;}else{b.slow=b.fast=0;}if(b.slow>=12){b.scale=Math.max(.75,b.scale-.25);b.slow=0;}if(b.fast>=120){b.scale=Math.min(1.5,b.scale+.25);b.fast=0;}return b.scale;}
+window.deviceQualityD23D=()=>({mode:S.quality,zone:S.zone,targetHz:S.quality==='auto'?30:S.quality==='low'?30:null,autoScale:budgetStateD23D.scale,maxAutoPixels:qualityBudgetD23D.maxAutoPixels,pixels:canvas.width*canvas.height,submitMs:perf8.lastMs,frameGapMs:perf8.frameGap,frames:perf8.frames,renderer:gl?'WebGL':'Canvas'});
