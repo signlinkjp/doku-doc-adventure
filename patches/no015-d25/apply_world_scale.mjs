@@ -41,7 +41,7 @@ window.worldScaleD25=()=>({zone:S.zone,extent:fieldSizeD25(S.zone),humanScale:hu
  rep("vp=camera(eye,[S.x,y+.83,S.z],w/h)","vp=camera(eye,[S.x,y+.83*humanScaleD25(zone),S.z],w/h)");
  rep("shadowAt013(5.85,6.55,.6,.42,zone);doctorModel(t,5.85,6.55,0,.4);shadowAt013(S.x,S.z,.65,.45,zone)","shadowAt013(5.85,6.55,.6*humanScaleD25(zone),.42*humanScaleD25(zone),zone);doctorModel(t,5.85,6.55,0,.4,humanScaleD25(zone));shadowAt013(S.x,S.z,.65*humanScaleD25(zone),.45*humanScaleD25(zone),zone)");
  // Keep the established reef size and avoid the expanded sea obstacles affecting it.
- rep("const hit=(x,z,y)=>obstacles.some(o=>","const hit=(x,z,y)=>obstacles.some(o=>o.x<fieldSizeD25(S.zone)&&o.z<fieldSizeD25(S.zone)&&");
+ rep("if(Math.hypot(x-S.x,z-S.z)>17)continue;mesh(A006['cliff-corner-rock']","if(x>=fieldSizeD25(zone)||z>=fieldSizeD25(zone)||Math.hypot(x-S.x,z-S.z)>17)continue;mesh(A006['cliff-corner-rock']");
  // Retain fixed spawn and educational anchors, but expose broad fields without expanding draw radius.
  return {s,changes:changes.reduce((a,b)=>a+b,0)};
 }
