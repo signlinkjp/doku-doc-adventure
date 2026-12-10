@@ -70,6 +70,9 @@ jobs:
           grep -q 'Apple Distribution' "$work/identities"
           echo 'Existing distribution identity import: PASS'
           printf '%s\n' "$ASC_KEY" > "$key"
+                    mkdir -p "$HOME/.appstoreconnect/private_keys"
+          printf '%s\n' "$ASC_KEY" > "$HOME/.appstoreconnect/private_keys/AuthKey_${ASC_ID}.p8"
+          chmod 600 "$HOME/.appstoreconnect/private_keys/AuthKey_${ASC_ID}.p8"
           if [[ -n "$PROFILE" ]]; then
             printf '%s' "$PROFILE" | base64 -D > "$work/profile.mobileprovision"
             security cms -D -i "$work/profile.mobileprovision" > "$work/profile.plist"
