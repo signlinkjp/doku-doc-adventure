@@ -62,7 +62,7 @@ jobs:
           security create-keychain -p "$pw" "$kc"
           security set-keychain-settings -lut 3600 "$kc"
           security unlock-keychain -p "$pw" "$kc"
-          security list-keychains -d user -s "$kc"
+          security list-keychains -d user -s "$kc" $(security list-keychains -d user | tr -d '"')
           printf '%s' "$CERT" | base64 -D > "$work/dist.p12"
           security import "$work/dist.p12" -k "$kc" -P "$CERT_PASS" -T /usr/bin/codesign -T /usr/bin/security >/dev/null
           security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k "$pw" "$kc" >/dev/null
@@ -78,8 +78,9 @@ jobs:
             cp "$work/profile.mobileprovision" "$HOME/Library/MobileDevice/Provisioning Profiles/$uuid.mobileprovision"
           fi
           auth=(-allowProvisioningUpdates -authenticationKeyPath "$key" -authenticationKeyID "$ASC_ID" -authenticationKeyIssuerID "$ASC_ISSUER")
-          xcodebuild -project "$RELEASE_DIR/japan/ios/DokuDoc.xcodeproj" -scheme DokuDoc -configuration Release -destination generic/platform=iOS -archivePath "$work/D24B.xcarchive" DEVELOPMENT_TEAM="$TEAM" CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY="Apple Distribution" PROVISIONING_PROFILE_SPECIFIER="$PROFILE_NAME" MARKETING_VERSION=0.15.0 CURRENT_PROJECT_VERSION=3 "${auth[@]}" > "$work/archive.log" 2>&1 || { grep -E 'error:|ARCHIVE FAILED' "$work/archive.log" | tail -20 || true; exit 1; }
+          xcodebuild -project "$RELEASE_DIR/japan/ios/DokuDoc.xcodeproj" -scheme DokuDoc -configuration Release -destination generic/platform=iOS -archivePath "$work/D24B.xcarchive" DEVELOPMENT_TEAM="$TEAM" CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY="Apple Distribution" PROVISIONING_PROFILE_SPECIFIER="$PROFILE_NAME" OTHER_CODE_SIGN_FLAGS="--keychain $kc" MARKETING_VERSION=0.15.0 CURRENT_PROJECT_VERSION=3 "${auth[@]}" archive > "$work/archive.log" 2>&1 || { grep -E 'error:|ARCHIVE FAILED' "$work/archive.log" | tail -20 || true; tail -40 "$work/archive.log" || true; exit 1; }
           app="$work/D24B.xcarchive/Products/Applications/DokuDoc.app"
+          test -d "$app" || { echo '::error::archive produced no Products/Applications/DokuDoc.app'; ls -R "$work" | head -60; exit 1; }
           codesign --verify --deep --strict "$app"
           cmp "$app/Web/index.html" "$RELEASE_DIR/japan/web/index.html"
           cmp "$app/Web/assets/no014b/rock_01_diff_1k.jpg" "$RELEASE_DIR/japan/web/assets/no014b/rock_01_diff_1k.jpg"
@@ -90,7 +91,7 @@ jobs:
           with open(sys.argv[1], 'wb') as f:
               plistlib.dump(dict(method='app-store-connect',destination='export',signingStyle='manual',teamID=os.environ['TEAM'],provisioningProfiles={'jp.signlink.DokuDocAdventure':os.environ['PROFILE_NAME']},testFlightInternalTestingOnly=True,manageAppVersionAndBuildNumber=False,uploadSymbols=True),f)
           PY
-          xcodebuild -exportArchive -archivePath "$work/D24B.xcarchive" -exportOptionsPlist "$work/ExportOptions.plist" -exportPath "$work/ipa" "${auth[@]}" > "$work/export.log" 2>&1 || { grep -E 'error:|EXPORT FAILED' "$work/export.log" | tail -20 || true; exit 1; }
+          xcodebuild -exportArchive -archivePath "$work/D24B.xcarchive" -exportOptionsPlist "$work/ExportOptions.plist" -exportPath "$work/ipa" "${auth[@]}" > "$work/export.log" 2>&1 || { grep -E 'error:|EXPORT FAILED' "$work/export.log" | tail -20 || true; tail -40 "$work/export.log" || true; exit 1; }
           shopt -s nullglob
           files=("$work"/ipa/*.ipa)
           test "${#files[@]}" -eq 1
@@ -102,4 +103,8 @@ jobs:
           test "$(/usr/libexec/PlistBuddy -c 'Print CFBundleVersion' "$exported/Info.plist")" = 3
           cmp "$exported/Web/index.html" "$RELEASE_DIR/japan/web/index.html"
           echo 'D24B signed internal-only export verification: PASS' | tee -a "$GITHUB_STEP_SUMMARY"
-          echo 'No Apple upload. No public IPA artifact. Temporary files removed after validation.' >> "$GITHUB_STEP_SUMMARY"
+          echo 'Internal-only IPA verified. Uploading this build once to TestFlight internal testing.'
+          xcrun altool --upload-app --type ios --file "${files[0]}" --apiKey "$ASC_ID" --apiIssuer "$ASC_ISSUER" --verbose 2>&1 | tee "$work/upload.txt"
+          grep -qE 'No errors uploading|UPLOAD SUCCEEDED' "$work/upload.txt" || { echo '::error::altool did not report a successful upload'; exit 1; }
+          echo 'TestFlight internal upload: PASS (0.15.0 build 3)' | tee -a "$GITHUB_STEP_SUMMARY"
+          echo 'No App Store submission. No public IPA artifact. Temporary files removed after validation.' >> "$GITHUB_STEP_SUMMARY"
