@@ -54,10 +54,10 @@ const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
 for(const [name,h] of Object.entries(manifest)){if(hash(fs.readFileSync(path.join(base,name)))!==h)throw Error('Base checksum mismatch '+name);}
 const outputs=files.map(name=>patch(fs.readFileSync(path.join(base,name),'utf8')));
 if(outputs[1].s!==outputs[2].s)throw Error('Japan Web/iOS mismatch');
-for(const {s} of outputs){for(const m of s.matchAll(/<script(?:\\s[^>]*)?>([\\s\\S]*?)<\\/script>/gi)){const result=spawnSync(process.execPath,['--check'],{input:m[1],maxBuffer:4*1024*1024});if(result.status!==0)throw Error(String(result.stderr||result.error));}}
+for(const {s} of outputs){for(const m of s.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/gi)){const result=spawnSync(process.execPath,['--check'],{input:m[1],maxBuffer:4*1024*1024});if(result.status!==0)throw Error(String(result.stderr||result.error));}}
 fs.cpSync(base,dest,{recursive:true,errorOnExist:true,force:false});
 files.forEach((name,i)=>{fs.writeFileSync(path.join(dest,name),outputs[i].s);manifest[name]=hash(Buffer.from(outputs[i].s));});
-const note='D25 world scale candidate. Prior D23/D24 QA and fixed checksum gates are historical, not D25 evidence. New device/regression checks required before distribution.\\n';
+const note='D25 world scale candidate. Prior D23/D24 QA and fixed checksum gates are historical, not D25 evidence. New device/regression checks required before distribution.\n';
 fs.writeFileSync(path.join(dest,'README-D25.md'),note);manifest['README-D25.md']=hash(Buffer.from(note));
-fs.writeFileSync(path.join(dest,'MANIFEST.json'),JSON.stringify(manifest,null,2)+'\\n');
+fs.writeFileSync(path.join(dest,'MANIFEST.json'),JSON.stringify(manifest,null,2)+'\n');
 console.log(JSON.stringify(files.map((file,i)=>({file,changes:outputs[i].changes,sha256:manifest[file]})),null,2));
