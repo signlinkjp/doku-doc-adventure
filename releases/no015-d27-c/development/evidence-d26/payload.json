@@ -1,0 +1,26 @@
+{
+  "index_html": 22638,
+  "boot": {
+    "data/curriculum.js": 151142,
+    "data/terrain-maps.js": 780089,
+    "app/main.js": 134078,
+    "app/render.js": 166753
+  },
+  "boot_bytes": 1232062,
+  "lazy": {
+    "data/atlas.js": 31194,
+    "data/meshes.js": 24244,
+    "data/nature.js": 2804682,
+    "data/curriculum.js": 151142,
+    "data/assets8.js": 106302,
+    "data/terrain-maps.js": 780089,
+    "data/islands.js": 5754339,
+    "data/scans.js": 488350,
+    "data/wild.js": 19979626,
+    "data/assets9.js": 663448,
+    "data/imported.js": 205795,
+    "data/textures.js": 3640027
+  },
+  "lazy_bytes": 34629238,
+  "total": 35883938
+}

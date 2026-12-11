@@ -1,0 +1,28 @@
+{
+  "type": "original procedural textures derived in part from inherited CC0 rock diffuse",
+  "source": "https://polyhaven.com/a/rock_01",
+  "source_sha256": "0b5f0418eb1e686190c5d33bb54c400b1f9ed58813b5e34aa5e573a5197302b5",
+  "maps": {
+    "forest": {
+      "size": [
+        512,
+        512
+      ],
+      "sha256": "ff33ab9136ef9e6adeb5813563c4a27605e9e28f8c7c0b4a4d6abe4ce087e940"
+    },
+    "sand": {
+      "size": [
+        512,
+        512
+      ],
+      "sha256": "b734b8f70e8314308c2f3813c06efcdeb3eb1d812bae5ba3f8350dcdbfbd54e1"
+    },
+    "dirt": {
+      "size": [
+        512,
+        512
+      ],
+      "sha256": "ff6349b0b05ec0a46d8d0821bb60b2facbb73ac613185b9d31355f9e6fbfbb37"
+    }
+  }
+}
