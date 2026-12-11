@@ -1,13 +1,7 @@
 /* D27B: integrated with D26 geometry, entries, save and training. Classic script. */
 const D27Z=new Set(['forest','mainland','town','beach','sea']);
-function habitatAt27(zone,x,z){
- const tags=new Set(); if(zone==='sea'){const near=Ocean.obstacles.some(o=>Math.hypot(o.x-x,o.z-z)<4);tags.add(near?'reef':'sandy_bottom');if(z<fieldSizeD26(zone)*.25)tags.add('shallow_water');return tags;}
- if(zone==='beach'){tags.add(z<fieldSizeD26(zone)*.25?'shallow_water':'beach');tags.add('sand');return tags;}
- const props=Land.visible(zone,x,z,9),trees=props.filter(o=>['pine','tropical','palm','canopy'].includes(o.kind)),build=props.some(o=>['lab','clinic','house'].includes(o.kind));
- if(zone==='town'||build){tags.add('garden');tags.add('street');}if(trees.length){tags.add('forest');}else tags.add('grass');
- // Riverbanks and deadwood substrates are not yet modeled; never infer them from a path or tree density.
- return tags;
-}
+/* D27-C: the substrate model (water, deadwood, rock pools, deep forest) lives in explore-d27c.js. */
+function habitatAt27(zone,x,z){return habitatAt27C(zone,x,z)}
 const placement27={};
 function applyHabitat27(){
  const occupied=new Map(entries.map(e=>[e.id,[e.x,e.z,e.zone]]));

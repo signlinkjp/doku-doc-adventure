@@ -1,0 +1,176 @@
+{
+ "pass": [
+  "index.html still under 64KB",
+  "boot payload under 1.6MB including the D27-C scripts",
+  "D26 lazy payload unchanged (10 deferred data files, wild > 10MB)",
+  "CC0 scenery payload is lazy and small (< 1.2MB)",
+  "index.html loads the D27-C scripts in order",
+  "boot with no page error",
+  "100 lessons keep a habitat record (76 wild + 24 exhibits)",
+  "no wild species left as \"candidate\"",
+  "every wild species stands on one of its habitats",
+  "every wild species has a habitat label",
+  "habitat note text shows the label and the fictional caveat",
+  "exhibits stay exhibits",
+  "all 100 Japan lessons carry their habitat record in the dev build too",
+  "the 9 dev-only lessons add no habitat claim",
+  "streams exist in forest and mainland",
+  "stream channel is carved below the water surface",
+  "marsh pond exists",
+  "fallen logs are solid props in the land zones",
+  "logs are not inside the water",
+  "mossy stones and stumps are props too",
+  "beach has tide pools and a rocky shore",
+  "relief is flat at base camp and non-zero inland",
+  "relief is flattened on the diagonal trail",
+  "water keeps grass and decor out (no plants in the stream)",
+  "all entries clear of colliders and spaced >=3m",
+  "all 100 sites reachable from the UI",
+  "development edition 109 lessons / 14 Asia stations",
+  "development keeps its own release flag",
+  "creature spread kept (mainland > 120, sea > 80)",
+  "forest WebGL draw without GL error",
+  "mainland WebGL draw without GL error",
+  "asia_east WebGL draw without GL error",
+  "stream surface + banks drawn",
+  "marsh pond drawn with reeds",
+  "understorey adds ferns and saplings",
+  "fallen log drawn next to the player",
+  "coral garden drawn in the sea",
+  "shoreline, foam and tide pools drawn",
+  "CC0 scenery payload loaded (trunk/stump/roots/rocks/bed083/floor037)",
+  "CC0 props actually drawn (trunk + bank ground)",
+  "CC0 prop models stay small (<= 6k triangles each)",
+  "every wild species has a motion profile",
+  "procedural poses change over time",
+  "motion stays bounded",
+  "GLB motion modes assigned (crawl/swim/idle/threat)",
+  "procedural body transform is applied (rotation/scale/bob)",
+  "onihitode GLB still drawn",
+  "onihitode model is the converted GLB",
+  "no page error after the full run"
+ ],
+ "fail": [],
+ "fields": [
+  {
+   "zone": "forest",
+   "g": {
+    "mode": "high",
+    "renderer": "WebGL",
+    "width": 390,
+    "height": 844,
+    "material": "GGX direct-light",
+    "realism015D": true,
+    "snakePoses": 24,
+    "geometry015D2": {
+     "tile": 960,
+     "ridge": 20,
+     "stone0": 42,
+     "stone1": 42,
+     "stone2": 42,
+     "roots": 294,
+     "fern": 448,
+     "fin0": 10,
+     "fin1": 10,
+     "head": 120,
+     "tail": 6
+    },
+    "rockReady": true,
+    "gpuError": null,
+    "draws": 149,
+    "triangles": 69876,
+    "textured": 0
+   },
+   "err": 0
+  },
+  {
+   "zone": "mainland",
+   "g": {
+    "mode": "high",
+    "renderer": "WebGL",
+    "width": 390,
+    "height": 844,
+    "material": "GGX direct-light",
+    "realism015D": true,
+    "snakePoses": 24,
+    "geometry015D2": {
+     "tile": 960,
+     "ridge": 20,
+     "stone0": 42,
+     "stone1": 42,
+     "stone2": 42,
+     "roots": 294,
+     "fern": 448,
+     "fin0": 10,
+     "fin1": 10,
+     "head": 120,
+     "tail": 6
+    },
+    "rockReady": true,
+    "gpuError": null,
+    "draws": 206,
+    "triangles": 53338,
+    "textured": 7
+   },
+   "err": 0
+  },
+  {
+   "zone": "asia_east",
+   "g": {
+    "mode": "high",
+    "renderer": "WebGL",
+    "width": 390,
+    "height": 844,
+    "material": "GGX direct-light",
+    "realism015D": true,
+    "snakePoses": 24,
+    "geometry015D2": {
+     "tile": 960,
+     "ridge": 20,
+     "stone0": 42,
+     "stone1": 42,
+     "stone2": 42,
+     "roots": 294,
+     "fern": 448,
+     "fin0": 10,
+     "fin1": 10,
+     "head": 120,
+     "tail": 6
+    },
+    "rockReady": true,
+    "gpuError": null,
+    "draws": 233,
+    "triangles": 119213,
+    "textured": 4
+   },
+   "err": 0
+  }
+ ],
+ "spread": {
+  "forest": {
+   "n": 6,
+   "minD": 3.44,
+   "span": 140
+  },
+  "sea": {
+   "n": 19,
+   "minD": 4.49,
+   "span": 144
+  },
+  "town": {
+   "n": 8,
+   "minD": 4.47,
+   "span": 140
+  },
+  "beach": {
+   "n": 8,
+   "minD": 5,
+   "span": 156
+  },
+  "mainland": {
+   "n": 59,
+   "minD": 3.79,
+   "span": 236
+  }
+ }
+}

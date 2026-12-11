@@ -66,9 +66,9 @@
         },
         "rockReady": true,
         "gpuError": null,
-        "draws": 193,
-        "triangles": 123604,
-        "textured": 11
+        "draws": 231,
+        "triangles": 142624,
+        "textured": 19
       },
       "f": {
         "materials": {
@@ -83,8 +83,8 @@
         "autoScale": 1.5,
         "quality": "high",
         "zone": "forest",
-        "samples": 7,
-        "p95FrameMs": 233.30000000000018,
+        "samples": 3,
+        "p95FrameMs": 216.5,
         "renderer": "WebGL"
       },
       "err": 0
@@ -114,9 +114,9 @@
         },
         "rockReady": true,
         "gpuError": null,
-        "draws": 125,
-        "triangles": 39566,
-        "textured": 4
+        "draws": 142,
+        "triangles": 35712,
+        "textured": 10
       },
       "f": {
         "materials": {
@@ -131,8 +131,8 @@
         "autoScale": 1.5,
         "quality": "high",
         "zone": "mainland",
-        "samples": 1,
-        "p95FrameMs": 83.39999999999964,
+        "samples": 0,
+        "p95FrameMs": null,
         "renderer": "WebGL"
       },
       "err": 0
@@ -163,7 +163,7 @@
         "rockReady": true,
         "gpuError": null,
         "draws": 100,
-        "triangles": 8450,
+        "triangles": 11510,
         "textured": 0
       },
       "f": {
@@ -179,8 +179,8 @@
         "autoScale": 1.5,
         "quality": "high",
         "zone": "town",
-        "samples": 5,
-        "p95FrameMs": 133.29999999999927,
+        "samples": 7,
+        "p95FrameMs": 150,
         "renderer": "WebGL"
       },
       "err": 0
@@ -210,8 +210,8 @@
         },
         "rockReady": true,
         "gpuError": null,
-        "draws": 118,
-        "triangles": 7920,
+        "draws": 114,
+        "triangles": 14250,
         "textured": 14
       },
       "f": {
@@ -227,8 +227,8 @@
         "autoScale": 1.5,
         "quality": "high",
         "zone": "beach",
-        "samples": 14,
-        "p95FrameMs": 66.69999999999709,
+        "samples": 10,
+        "p95FrameMs": 83.40000000000146,
         "renderer": "WebGL"
       },
       "err": 0
@@ -258,9 +258,9 @@
         },
         "rockReady": true,
         "gpuError": null,
-        "draws": 98,
-        "triangles": 33844,
-        "textured": 22
+        "draws": 471,
+        "triangles": 66012,
+        "textured": 38
       },
       "f": {
         "materials": {
@@ -275,8 +275,8 @@
         "autoScale": 1.5,
         "quality": "high",
         "zone": "sea",
-        "samples": 11,
-        "p95FrameMs": 100,
+        "samples": 9,
+        "p95FrameMs": 66.69999999999709,
         "renderer": "WebGL"
       },
       "err": 0
@@ -323,8 +323,8 @@
         "autoScale": 1.5,
         "quality": "high",
         "zone": "museum",
-        "samples": 7,
-        "p95FrameMs": 133.40000000000146,
+        "samples": 2,
+        "p95FrameMs": 83.39999999999782,
         "renderer": "WebGL"
       },
       "err": 0
@@ -334,8 +334,8 @@
     "forest": {
       "n": 6,
       "districts": 24,
-      "minD": 4.96,
-      "span": 143.2,
+      "minD": 3.31,
+      "span": 139.7,
       "extent": 160,
       "hit": 0,
       "kinds": [
@@ -348,8 +348,8 @@
     "sea": {
       "n": 19,
       "districts": 24,
-      "minD": 3.53,
-      "span": 141.1,
+      "minD": 4.49,
+      "span": 143.8,
       "extent": 160,
       "hit": 0,
       "kinds": [
@@ -359,8 +359,8 @@
     "town": {
       "n": 8,
       "districts": 24,
-      "minD": 4.14,
-      "span": 140,
+      "minD": 4.47,
+      "span": 140.5,
       "extent": 160,
       "hit": 0,
       "kinds": [
@@ -387,8 +387,8 @@
     "mainland": {
       "n": 59,
       "districts": 63,
-      "minD": 3.16,
-      "span": 238.8,
+      "minD": 3.79,
+      "span": 236,
       "extent": 240,
       "hit": 0,
       "kinds": [

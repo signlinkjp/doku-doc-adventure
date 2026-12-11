@@ -1,0 +1,84 @@
+[
+ {
+  "shot": "03-forest-pond",
+  "note": "marsh pond + reeds",
+  "zone": "forest",
+  "x": 38,
+  "z": 72,
+  "g": {
+   "mode": "high",
+   "renderer": "WebGL",
+   "width": 390,
+   "height": 844,
+   "material": "GGX direct-light",
+   "realism015D": true,
+   "snakePoses": 24,
+   "geometry015D2": {
+    "tile": 960,
+    "ridge": 20,
+    "stone0": 42,
+    "stone1": 42,
+    "stone2": 42,
+    "roots": 294,
+    "fern": 448,
+    "fin0": 10,
+    "fin1": 10,
+    "head": 120,
+    "tail": 6
+   },
+   "rockReady": true,
+   "gpuError": null,
+   "draws": 103,
+   "triangles": 40059,
+   "textured": 11
+  },
+  "sc": {
+   "tiles": 0,
+   "stream": 1,
+   "pond": 1,
+   "shore": 0,
+   "pool": 0,
+   "log": 2,
+   "fern": 21,
+   "sapling": 1,
+   "reed": 10,
+   "rock": 0,
+   "coral": 0,
+   "fan": 0,
+   "kelp": 0,
+   "reefGardens": 220,
+   "streams": 2,
+   "logs": {
+    "forest": 10,
+    "mainland": 12,
+    "town": 1,
+    "beach": 3
+   }
+  },
+  "water": false,
+  "gy": 0.378
+ },
+ {
+  "motion": "seasnake",
+  "a": {
+   "p": {
+    "yaw": 0.2592879879101577,
+    "bob": 0.00027988653446808207,
+    "s": 1,
+    "ca": 0.9665727776189488,
+    "sa": 0.2563924054374275
+   },
+   "t": 15596.89999999851
+  },
+  "b": {
+   "p": {
+    "yaw": 0.007238968420262477,
+    "bob": -0.009008307445174744,
+    "s": 1,
+    "ca": 0.9999737987825233,
+    "sa": 0.007238905196890079
+   },
+   "t": 21117.79999999702
+  }
+ }
+]
