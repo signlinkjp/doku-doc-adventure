@@ -1,0 +1,402 @@
+{
+  "pass": [
+    "index.html under 64KB (was 29.9MB)",
+    "boot payload under 1.6MB",
+    "lazy payload keeps 3D data (wild > 10MB)",
+    "boot with no page error",
+    "split scripts are external (no inline 29MB script)",
+    "all 10 lazy payload files loaded",
+    "no lazy payload failed",
+    "wild models present (incl. onihitode)",
+    "nature + island payload loaded",
+    "100 topics / 412 questions",
+    "Japan edition keeps 100 entries and no foreign zones",
+    "free gate blocks overseas",
+    "field sizes 160/240/12",
+    "human scaled to 0.65, museum 1",
+    "movement clamped inside 240 field",
+    "swim clamped inside 160 field",
+    "minimap extent 36 (was 24)",
+    "every zone has districts and posts",
+    "land zones carry lab/clinic/supply posts",
+    "creatures spread past half the field",
+    "creature min spacing >= 2.0 (base-camp pair kept)",
+    "no creature inside a collider",
+    "spatial grid smaller than prop list",
+    "forest WebGL draw + texture",
+    "mainland WebGL draw + texture",
+    "town WebGL draw + texture",
+    "beach WebGL draw + texture",
+    "sea WebGL draw + texture",
+    "museum WebGL draw + texture",
+    "no page error after zone tour",
+    "onihitode GLB drawn in the sea",
+    "onihitode model is the converted GLB",
+    "all 100 sites reachable and collision free",
+    "all 412 questions answerable and saved",
+    "100 mastered / 3000 RP / 312 scenario clears",
+    "save key remains japan-scoped",
+    "quality guard logic 12/12",
+    "no page error during full regression"
+  ],
+  "fail": [],
+  "fields": [
+    {
+      "zone": "forest",
+      "g": {
+        "mode": "high",
+        "renderer": "WebGL",
+        "width": 390,
+        "height": 844,
+        "material": "GGX direct-light",
+        "realism015D": true,
+        "snakePoses": 24,
+        "geometry015D2": {
+          "tile": 960,
+          "ridge": 20,
+          "stone0": 42,
+          "stone1": 42,
+          "stone2": 42,
+          "roots": 294,
+          "fern": 448,
+          "fin0": 10,
+          "fin1": 10,
+          "head": 120,
+          "tail": 6
+        },
+        "rockReady": true,
+        "gpuError": null,
+        "draws": 164,
+        "triangles": 113304,
+        "textured": 7
+      },
+      "f": {
+        "materials": {
+          "ready": [
+            "forest",
+            "sand",
+            "dirt"
+          ],
+          "errors": [],
+          "current": "forest"
+        },
+        "autoScale": 1.5,
+        "quality": "high",
+        "zone": "forest",
+        "samples": 7,
+        "p95FrameMs": 116.60000000000036,
+        "renderer": "WebGL"
+      },
+      "err": 0
+    },
+    {
+      "zone": "mainland",
+      "g": {
+        "mode": "high",
+        "renderer": "WebGL",
+        "width": 390,
+        "height": 844,
+        "material": "GGX direct-light",
+        "realism015D": true,
+        "snakePoses": 24,
+        "geometry015D2": {
+          "tile": 960,
+          "ridge": 20,
+          "stone0": 42,
+          "stone1": 42,
+          "stone2": 42,
+          "roots": 294,
+          "fern": 448,
+          "fin0": 10,
+          "fin1": 10,
+          "head": 120,
+          "tail": 6
+        },
+        "rockReady": true,
+        "gpuError": null,
+        "draws": 125,
+        "triangles": 39566,
+        "textured": 4
+      },
+      "f": {
+        "materials": {
+          "ready": [
+            "forest",
+            "sand",
+            "dirt"
+          ],
+          "errors": [],
+          "current": "forest"
+        },
+        "autoScale": 1.5,
+        "quality": "high",
+        "zone": "mainland",
+        "samples": 2,
+        "p95FrameMs": 66.60000000000036,
+        "renderer": "WebGL"
+      },
+      "err": 0
+    },
+    {
+      "zone": "town",
+      "g": {
+        "mode": "high",
+        "renderer": "WebGL",
+        "width": 390,
+        "height": 844,
+        "material": "GGX direct-light",
+        "realism015D": true,
+        "snakePoses": 24,
+        "geometry015D2": {
+          "tile": 960,
+          "ridge": 20,
+          "stone0": 42,
+          "stone1": 42,
+          "stone2": 42,
+          "roots": 294,
+          "fern": 448,
+          "fin0": 10,
+          "fin1": 10,
+          "head": 120,
+          "tail": 6
+        },
+        "rockReady": true,
+        "gpuError": null,
+        "draws": 97,
+        "triangles": 8414,
+        "textured": 0
+      },
+      "f": {
+        "materials": {
+          "ready": [
+            "forest",
+            "sand",
+            "dirt"
+          ],
+          "errors": [],
+          "current": "dirt"
+        },
+        "autoScale": 1.5,
+        "quality": "high",
+        "zone": "town",
+        "samples": 3,
+        "p95FrameMs": 133.3000000000011,
+        "renderer": "WebGL"
+      },
+      "err": 0
+    },
+    {
+      "zone": "beach",
+      "g": {
+        "mode": "high",
+        "renderer": "WebGL",
+        "width": 390,
+        "height": 844,
+        "material": "GGX direct-light",
+        "realism015D": true,
+        "snakePoses": 24,
+        "geometry015D2": {
+          "tile": 960,
+          "ridge": 20,
+          "stone0": 42,
+          "stone1": 42,
+          "stone2": 42,
+          "roots": 294,
+          "fern": 448,
+          "fin0": 10,
+          "fin1": 10,
+          "head": 120,
+          "tail": 6
+        },
+        "rockReady": true,
+        "gpuError": null,
+        "draws": 107,
+        "triangles": 9882,
+        "textured": 14
+      },
+      "f": {
+        "materials": {
+          "ready": [
+            "forest",
+            "sand",
+            "dirt"
+          ],
+          "errors": [],
+          "current": "sand"
+        },
+        "autoScale": 1.5,
+        "quality": "high",
+        "zone": "beach",
+        "samples": 13,
+        "p95FrameMs": 83.29999999999927,
+        "renderer": "WebGL"
+      },
+      "err": 0
+    },
+    {
+      "zone": "sea",
+      "g": {
+        "mode": "high",
+        "renderer": "WebGL",
+        "width": 390,
+        "height": 844,
+        "material": "GGX direct-light",
+        "realism015D": true,
+        "snakePoses": 24,
+        "geometry015D2": {
+          "tile": 960,
+          "ridge": 20,
+          "stone0": 42,
+          "stone1": 42,
+          "stone2": 42,
+          "roots": 294,
+          "fern": 448,
+          "fin0": 10,
+          "fin1": 10,
+          "head": 120,
+          "tail": 6
+        },
+        "rockReady": true,
+        "gpuError": null,
+        "draws": 382,
+        "triangles": 60244,
+        "textured": 30
+      },
+      "f": {
+        "materials": {
+          "ready": [
+            "forest",
+            "sand",
+            "dirt"
+          ],
+          "errors": [],
+          "current": "sand"
+        },
+        "autoScale": 1.5,
+        "quality": "high",
+        "zone": "sea",
+        "samples": 2,
+        "p95FrameMs": 133.20000000000073,
+        "renderer": "WebGL"
+      },
+      "err": 0
+    },
+    {
+      "zone": "museum",
+      "g": {
+        "mode": "high",
+        "renderer": "WebGL",
+        "width": 390,
+        "height": 844,
+        "material": "GGX direct-light",
+        "realism015D": true,
+        "snakePoses": 24,
+        "geometry015D2": {
+          "tile": 960,
+          "ridge": 20,
+          "stone0": 42,
+          "stone1": 42,
+          "stone2": 42,
+          "roots": 294,
+          "fern": 448,
+          "fin0": 10,
+          "fin1": 10,
+          "head": 120,
+          "tail": 6
+        },
+        "rockReady": true,
+        "gpuError": null,
+        "draws": 48,
+        "triangles": 4584,
+        "textured": 0
+      },
+      "f": {
+        "materials": {
+          "ready": [
+            "forest",
+            "sand",
+            "dirt"
+          ],
+          "errors": [],
+          "current": "dirt"
+        },
+        "autoScale": 1.5,
+        "quality": "high",
+        "zone": "museum",
+        "samples": 27,
+        "p95FrameMs": 100,
+        "renderer": "WebGL"
+      },
+      "err": 0
+    }
+  ],
+  "spread": {
+    "forest": {
+      "n": 6,
+      "districts": 24,
+      "minD": 2.42,
+      "span": 139.7,
+      "extent": 160,
+      "hit": 0,
+      "kinds": [
+        "lab",
+        "clinic",
+        "supply",
+        "house"
+      ]
+    },
+    "sea": {
+      "n": 19,
+      "districts": 24,
+      "minD": 2.09,
+      "span": 147,
+      "extent": 160,
+      "hit": 0,
+      "kinds": [
+        "dive"
+      ]
+    },
+    "town": {
+      "n": 8,
+      "districts": 24,
+      "minD": 4.47,
+      "span": 140.5,
+      "extent": 160,
+      "hit": 0,
+      "kinds": [
+        "lab",
+        "clinic",
+        "supply",
+        "house"
+      ]
+    },
+    "beach": {
+      "n": 8,
+      "districts": 24,
+      "minD": 5,
+      "span": 156.4,
+      "extent": 160,
+      "hit": 0,
+      "kinds": [
+        "lab",
+        "clinic",
+        "supply",
+        "house"
+      ]
+    },
+    "mainland": {
+      "n": 59,
+      "districts": 63,
+      "minD": 2.24,
+      "span": 238.8,
+      "extent": 240,
+      "hit": 0,
+      "kinds": [
+        "lab",
+        "clinic",
+        "supply",
+        "house"
+      ]
+    }
+  }
+}
