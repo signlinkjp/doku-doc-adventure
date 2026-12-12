@@ -232,11 +232,15 @@ function drawBundle28F(bundle,items,t){
  try{
   if(translucent){gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false)}
   gl.uniform1f(loc.alpha7,alpha);
-  for(const p of parts){
+  const sortedParts=parts.slice().sort((a,b)=>Number(scanData015D4[K28F(a)].alphaMode==='BLEND')-Number(scanData015D4[K28F(b)].alphaMode==='BLEND'));
+  for(const p of sortedParts){
    const s=scans015D4[K28F(p)],d=scanData015D4[K28F(p)];
+   const leafBlend=d.alphaMode==='BLEND',leafMask=!leafBlend&&d.alphaCut>0;
+   gl.uniform1f(loc.leafAlphaH,leafBlend?2:leafMask?1:0);
+   if(leafBlend||translucent){gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false)}else{gl.depthMask(true);gl.disable(gl.BLEND)}
    if(!d28fBindTextures(p))continue;
    gl.uniform1f(loc.roughness,d.rough??1);gl.uniform1f(loc.metallic,d.metal??0);gl.uniform1f(loc.alphaCut,d.alphaCut||0);
-   for(const it of visible){
+   for(const it of (leafBlend?visible.slice().sort((a,b)=>b.dist-a.dist):visible)){
     gl.uniform1f(loc.wildMotion6,it.motion||0);gl.uniform3f(loc.pos,it.x,it.y,it.z);gl.uniform3f(loc.sz,it.h,it.h,it.h);gl.uniformMatrix3fv(loc.rotation,false,rotY(it.a));
     const [g0,g1]=d28fLodGroups(d,it.dist<=it.near?0:1);
     for(let gi=g0;gi<g1;gi++){
@@ -248,7 +252,7 @@ function drawBundle28F(bundle,items,t){
    }
   }
  }finally{
-  if(translucent){gl.depthMask(true);gl.disable(gl.BLEND)}
+  gl.depthMask(true);gl.disable(gl.BLEND);gl.uniform1f(loc.leafAlphaH,0);
   gl.uniform1f(loc.alphaCut,0);gl.uniform1f(loc.alpha7,1);gl.uniform1f(loc.scan4,0);gl.uniform1f(loc.wildMotion6,0);
   gl.disableVertexAttribArray(uv4Loc);gl.disableVertexAttribArray(tan4Loc);gl.vertexAttrib2f(uv4Loc,0,0);gl.vertexAttrib4f(tan4Loc,1,0,0,1);gl.activeTexture(gl.TEXTURE0);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,null);bound=null;
  }
