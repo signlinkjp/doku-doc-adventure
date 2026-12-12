@@ -99,7 +99,7 @@ const discoverySeenD28D=new Set();
 function discoveryD28D(){
  if(busy||document.hidden||!$('quickMenu').hidden||!D27Z.has(S.zone)||performance.now()<noticeUntil)return;
  const e=zoneEntriesD26(S.zone).filter(e=>e.habitatD27?.mode==='wild'&&!S.observed.includes(e.id)&&!discoverySeenD28D.has(S.zone+'|'+e.id)&&dist(e)<=6&&visible27(e)).sort((a,b)=>dist(a)-dist(b))[0];
- if(!e)return;discoverySeenD28D.add(S.zone+'|'+e.id);
+ if(!e)return;discoverySeenD28D.add(S.zone+'|'+e.id);window.dokuEffectH?.('discover');
  say(locale()==='ja'?'生物を発見！ 安全な距離から観察しよう。':'Wildlife spotted! Observe from a safe distance.');
 }
 function sightingMarkerD28D(e,t){
