@@ -640,7 +640,8 @@ function treesPlanJ(zone){
   const wants=[['islandTree',11,8,5.4],['jacaranda',18,13,6.5],['islandTree',25,7,5.8]];
   for(const [b,x,z,h] of wants)out.push({bundle:b,x,z,h});
  }else if(zone==='town'){out.push({bundle:'jacaranda',x:11,z:12,h:6.2})}
- else if(zone==='asia_southeast'){out.push({bundle:'islandTree',x:14,z:10,h:5.6})}
+ else if(zone==='asia_southeast'){for(const [x,z,h] of [[14,10,5.6],[22,17,6.4],[32,24,5.2],[45,36,6.1]])out.push({bundle:'islandTree',x,z,h})}
+ else if(zone==='asia_coast'){out.push({bundle:'islandTree',x:16,z:12,h:4.8})}
  for(const o of out){
   let best=null,bd=1e9;
   for(let r=0;r<=6&&!best;r+=1.5)for(let a=0;a<12;a++){
@@ -671,12 +672,13 @@ function treeItemsJ(zone){
 function drawTreesJ(zone,t){
  if(!gl||previewMode||S.quality==='low'||!d28jReady())return 0;
  let drawn=0;
- for(const it of treeItemsJ(zone)){
+ const nearest=treeItemsJ(zone).map(it=>({...it,distanceD29B:Math.hypot(it.x-S.x,it.z-S.z)})).filter(it=>it.distanceD29B<=(S.quality==='high'?34:25)).sort((a,b)=>a.distanceD29B-b.distanceD29B).slice(0,S.quality==='high'?4:2);
+ for(const it of nearest){
   const dist=Math.hypot(it.x-S.x,it.z-S.z);
   if(dist>34)continue;
   if(!ensureTreeJ(it.bundle,t))continue;
   const parts=D28J_PARTS[it.bundle];
-  const lod=dist<=16?0:1;
+  const lod=dist<=(S.quality==='high'?16:10)?0:1;
   // the payload is centred on its bounding box, so lift the tree by half its height
   const bs=(scanData015D4[parts[0]]&&scanData015D4[parts[0]].bspan)||[1,1,1];
   const y=groundY27C(zone,it.x,it.z)+bs[1]*it.h*.5+.01;
@@ -777,7 +779,9 @@ let shoreD23C=null,streetD23C=null,sceneD23C={shore:0,town:0,sea:0};
 function ribbonD23C(v,x0,x1,z0,z1,w0,w1,y){for(const p of [[x0,y,z0],[x0,y,z0+w0],[x1,y,z1+w1],[x0,y,z0],[x1,y,z1+w1],[x1,y,z1]])v.push(...p,0,1,0)}
 function coastD23C(t){if(!shoreD23C){let a=[[],[],[]];for(let i=0;i<96;i++){let x=i/8,x1=x+.125,f=k=>2.12+.065*Math.sin(k*1.8)+.04*Math.sin(k*4.7);ribbonD23C(a[0],x,x1,f(x),f(x1),.25,.25,.035);ribbonD23C(a[1],x,x1,f(x)+.25,f(x1)+.25,.20,.20,.033);ribbonD23C(a[2],x,x1,f(x)-.16,f(x1)-.16,.012+.025*rnd013(i+40),.012+.025*rnd013(i+41),.065)}shoreD23C=a.map(v=>buffer(v));}mesh(shoreD23C[0],0,0,0,1,1,1,'#b5ab8b');mesh(shoreD23C[1],0,0,0,1,1,1,'#d5c6a2');mesh(shoreD23C[2],0,0,.07*Math.sin(t*.0011),1,1,1,'#e5f5e8');sceneD23C.shore=3;}
 function townD23C(){if(!streetD23C){let a=[[],[]];for(let i=0;i<12;i++){if(i>=5&&i<=6)continue;for(let x of [5.02,6.88])ribbonD23C(a[0],x,x+.09,i,i,.98,.98,.038);for(let z of [5.02,6.88])ribbonD23C(a[0],i,i+.98,z,z,.09,.09,.038);for(let x of [5.12,6.78])ribbonD23C(a[1],x,x+.035,i,i,.98,.98,.041);for(let z of [5.12,6.78])ribbonD23C(a[1],i,i+.98,z,z,.035,.035,.041)}streetD23C=a.map(v=>buffer(v));}if(S.x<18&&S.z<18){mesh(streetD23C[0],0,0,0,1,1,1,'#b8b6a9');mesh(streetD23C[1],0,0,0,1,1,1,'#e1ddce');sceneD23C.town+=2;}const lots=Land.visible('town',S.x,S.z,9).filter(o=>['house','lab','clinic'].includes(o.kind)&&o.w>.6&&o.h>.75).sort((a,b)=>Math.hypot(a.x-S.x,a.z-S.z)-Math.hypot(b.x-S.x,b.z-S.z)).slice(0,4);for(const o of lots){const {x,z,w,h,d}=o;for(const side of [-1,1]){let xx=x+side*(w/2+.012);box(xx,h*.58,z,.025,Math.min(h*.34,.65),Math.min(d*.5,.65),'#536f78');box(xx,h*.58,z,.032,.035,Math.min(d*.5,.65),'#c5c5b3');box(xx,h*.58,z,.032,Math.min(h*.34,.65),.035,'#c5c5b3');sceneD23C.town+=3;}}}
-function extraD23C(zone,t){sceneD23C={shore:0,town:0,sea:0};if(!gl||S.quality==='low')return;if(['beach','asia_coast'].includes(zone)&&S.x<19&&S.z<16){openCoastD23C(t);coastD23C(t);}else if(zone==='town')townD23C();else if(isSea(zone))sceneD23C.sea=1;}
+// D29-B: bounded facade details on nearby existing buildings.
+function facadeD29B(zone){if(!gl||S.quality==='low'||zone!=='town')return;const lots=Land.visible(zone,S.x,S.z,12).filter(o=>['house','lab','clinic'].includes(o.kind)&&o.w>=1.2&&o.h>=1.2&&o.d>=1.1).sort((a,b)=>Math.hypot(a.x-S.x,a.z-S.z)-Math.hypot(b.x-S.x,b.z-S.z)).slice(0,S.quality==='high'?4:2);for(const o of lots){const {x,z,w,h,d}=o;const front=z+d*.5+.018;for(const dx of [-.25,.25]){const wx=x+w*dx;box(wx,h*.61,front,Math.min(.48,w*.22),Math.min(.46,h*.24),.035,'#526f79');box(wx,h*.61,front+.022,.025,Math.min(.46,h*.24),.018,'#b4b9b0')}box(x,h*.12,front,w*.92,.055,.05,'#92958a')}}
+function extraD23C(zone,t){sceneD23C={shore:0,town:0,sea:0};if(!gl||S.quality==='low')return;if(['beach','asia_coast'].includes(zone)&&S.x<19&&S.z<16){openCoastD23C(t);coastD23C(t);}else if(zone==='town'){townD23C();facadeD29B(zone)}else if(isSea(zone))sceneD23C.sea=1;}
 window.sceneStatusD23C=()=>({...sceneD23C});
 // D23-C2: open sea beyond the playable shoreline; no collision changes.
 let openSeaD23C=null;
@@ -847,17 +851,17 @@ const K28F = k => 'd28f-' + k;
 
 /* ---------- model catalogue: zone, size class, view range, per-frame cap ---------- */
 const D28F_SPEC = {
-  azalea:      {parts: ['azalea'],      zones: ['forest', 'town', 'mainland'], h: [.80, 1.25], floor: 'land',  near: 9,  far: 22, max: 3, weight: 3},
-  hydrangea:   {parts: ['hydrangea'],   zones: ['forest', 'town'],              h: [.85, 1.20], floor: 'land',  near: 9,  far: 20, max: 2, weight: 2, wet: 7},
-  sago:        {parts: ['sago'],        zones: ['town', 'beach'],                h: [1.10, 1.70], floor: 'land', near: 11, far: 26, max: 2, weight: 2},
-  fernBush:    {parts: ['fernBush'],    zones: ['forest', 'mainland'],          h: [.45, .85],  floor: 'land',  near: 8,  far: 17, max: 4, weight: 4},
-  nettle:      {parts: ['nettle'],      zones: ['forest', 'mainland'],          h: [.45, .80],  floor: 'land',  near: 7,  far: 15, max: 3, weight: 3},
-  pineRoots:   {parts: ['pineRoots-a', 'pineRoots-b'], zones: ['beach', 'forest'], h: [.70, 1.20], floor: 'land',
+  azalea:      {parts: ['azalea'],      zones: ['forest', 'town', 'mainland', 'asia_east'], h: [.80, 1.25], floor: 'land',  near: 9,  far: 22, max: 3, weight: 3},
+  hydrangea:   {parts: ['hydrangea'],   zones: ['forest', 'town', 'asia_east'],              h: [.85, 1.20], floor: 'land',  near: 9,  far: 20, max: 2, weight: 2, wet: 7},
+  sago:        {parts: ['sago'],        zones: ['town', 'beach', 'asia_southeast', 'asia_coast'],                h: [1.10, 1.70], floor: 'land', near: 11, far: 26, max: 2, weight: 2},
+  fernBush:    {parts: ['fernBush'],    zones: ['forest', 'mainland', 'asia_east', 'asia_southeast'],          h: [.45, .85],  floor: 'land',  near: 8,  far: 17, max: 4, weight: 4},
+  nettle:      {parts: ['nettle'],      zones: ['forest', 'mainland', 'asia_east'],          h: [.45, .80],  floor: 'land',  near: 7,  far: 15, max: 3, weight: 3},
+  pineRoots:   {parts: ['pineRoots-a', 'pineRoots-b'], zones: ['beach', 'forest', 'asia_coast'], h: [.70, 1.20], floor: 'land',
                 near: 9, far: 19, max: 2, weight: 2},
-  fungusLog:   {parts: ['fungusLog'],   zones: ['forest'],                      h: [.50, .80], floor: 'land', near: 8, far: 18, max: 2, weight: 2},
-  shiitake:    {parts: ['shiitake'],    zones: ['forest'],                      h: [.18, .30], floor: 'land', near: 5, far: 11, max: 3, weight: 3, deadwood: 3.2},
-  bolete:      {parts: ['bolete'],      zones: ['forest', 'mainland'],          h: [.16, .28], floor: 'land', near: 5, far: 11, max: 2, weight: 2},
-  toadstool:   {parts: ['toadstool'],   zones: ['forest'],                      h: [.18, .32], floor: 'land', near: 5, far: 11, max: 2, weight: 2},
+  fungusLog:   {parts: ['fungusLog'],   zones: ['forest', 'asia_east', 'asia_southeast'],                      h: [.50, .80], floor: 'land', near: 8, far: 18, max: 2, weight: 2},
+  shiitake:    {parts: ['shiitake'],    zones: ['forest', 'asia_east'],                      h: [.18, .30], floor: 'land', near: 5, far: 11, max: 3, weight: 3, deadwood: 3.2},
+  bolete:      {parts: ['bolete'],      zones: ['forest', 'mainland', 'asia_east'],          h: [.16, .28], floor: 'land', near: 5, far: 11, max: 2, weight: 2},
+  toadstool:   {parts: ['toadstool'],   zones: ['forest', 'asia_east'],                      h: [.18, .32], floor: 'land', near: 5, far: 11, max: 2, weight: 2},
   dieffenbachia: {parts: ['dieffenbachia'], zones: ['town'],                    h: [.55, .85], floor: 'land', near: 7, far: 16, max: 2, weight: 2},
   anthurium:   {parts: ['anthurium'],   zones: ['town'],                        h: [.50, .80], floor: 'land', near: 7, far: 16, max: 2, weight: 2},
   daffodil:    {parts: ['daffodil'],    zones: ['forest', 'town'],              h: [.30, .45], floor: 'land', near: 6, far: 12, max: 2, weight: 2},
@@ -872,7 +876,7 @@ const D28F_SPEC = {
   tableCoral:  {parts: ['tableCoral'],  zones: ['sea', 'reef'],                 h: [.50, .90], floor: 'reef', near: 10, far: 22, max: 2, weight: 2},
   anemone:     {parts: ['anemone'],     zones: ['sea', 'reef'],                 h: [.30, .55], floor: 'reef', near: 7, far: 15, max: 2, weight: 2, motion: 1}
 };
-const D28F_LAND = ['forest', 'mainland', 'town', 'beach'];
+const D28F_LAND = ['forest', 'mainland', 'town', 'beach','asia_east','asia_southeast','asia_coast'];
 const D28F_SEA = ['sea', 'reef'];
 
 function d28fReady() { return typeof scanData015D4 !== 'undefined' && !!scanData015D4[K28F('azalea')]; }
@@ -929,7 +933,7 @@ function d28fFree(zone, x, z) {
 }
 function planLand28F(zone) {
   const list = [], specs = Object.keys(D28F_SPEC).filter(k => D28F_SPEC[k].zones.includes(zone) && D28F_SPEC[k].floor === 'land' && k !== 'scorpion'), E = fieldSizeD26(zone);
-  const step = 6;
+  const step = zone==='asia_southeast'?5:zone==='asia_coast'?7:6;
   for (let ix = 0; ix < Math.ceil(E / step); ix++) for (let iz = 0; iz < Math.ceil(E / step); iz++) {
     const seed = ix * 7919 + iz * 104729 + zone.length * 37;
     const x = ix * step + step * (.12 + .76 * rnd013(seed)), z = iz * step + step * (.12 + .76 * rnd013(seed + 11));
@@ -1119,9 +1123,12 @@ function d28fPose28G(p,zone,t){
  if(x<1.2||z<1.2||x>lim||z>lim||Ocean.hit(x,z,d28fY(p,t)))return p;
  return {...p,x,z,a:p.floor==='swim'?Math.atan2(-Math.sin(a),Math.cos(a)):p.a};
 }
+// D29-B: cached 8m cells; keep exact distance/frustum checks below.
+const sceneryGridD29B=new WeakMap();
+function nearbySceneryD29B(plan,x,z,r){let g=sceneryGridD29B.get(plan);if(!g){g=new Map();for(const p of plan){const k=Math.floor(p.x/8)+','+Math.floor(p.z/8);if(!g.has(k))g.set(k,[]);g.get(k).push(p)}sceneryGridD29B.set(plan,g)}const out=[];for(let a=Math.floor((x-r)/8);a<=Math.floor((x+r)/8);a++)for(let b=Math.floor((z-r)/8);b<=Math.floor((z+r)/8);b++)for(const p of g.get(a+','+b)||[])if(Math.hypot(p.x-x,p.z-z)<=r)out.push(p);return out}
 function d28fBuckets28G(plan,zone,t){
  const buckets=new Map(),high=S.quality==='high';
- for(const original of plan){
+ for(const original of nearbySceneryD29B(plan,S.x,S.z,30)){
   const p=d28fPose28G(original,zone,t),dist=Math.hypot(p.x-S.x,p.z-S.z);
   if(dist>p.far*(high?1:.75)||outside8({radius8:1.4},p.x,d28fY(p,t),p.z,p.h,p.h,p.h))continue;
   if(!buckets.has(p.bundle))buckets.set(p.bundle,[]);
@@ -1138,7 +1145,7 @@ function modelsD28F(zone,t){
  for(const [bundle] of selected)d28fPrepare28G(bundle);
  for(const [bundle,items] of selected.filter(x=>(x[1][0].alpha||1)>=.99))drawBundle28F(bundle,items,t);
  for(const [bundle,items] of selected.filter(x=>(x[1][0].alpha||1)<.99).sort((a,b)=>b[1][0].dist-a[1][0].dist))drawBundle28F(bundle,items,t);
- drawTreesJ(zone,t);
+ // D29-B: trees are drawn once by the main render pass.
  showcase28F(t);
 }
 
