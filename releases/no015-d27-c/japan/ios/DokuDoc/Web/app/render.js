@@ -579,7 +579,7 @@ window.addEventListener('load',()=>{setTimeout(d26Next,140);setInterval(()=>{d26
    texture/state reuse per model and a fixed per-frame budget.
    The payload (data/models28f.js) is lazy: it loads after first paint and is registered
    through the same scan path the D27-C props use (17-byte vertices + 3 maps). */
-let D28F_LOADED = 0, D28F_TRIES = 0, D28F_TICK = 0;
+let D28F_LOADED = 0, D28F_TRIES = 0, D28F_TICK = 0, D28F_INITS = 0;
 const d28fUsed = {}, d28fDraws = {}, d28fTris = {}, d28fEvicted = {evictions: 0};
 const K28F = k => 'd28f-' + k;
 
@@ -620,7 +620,30 @@ function d28fLoad() {
   s.onerror = () => { if (++D28F_TRIES < 4) setTimeout(d28fLoad, 2600); };
   document.body.appendChild(s);
 }
-window.addEventListener('load', () => setTimeout(d28fLoad, 520));
+/* No.015-D28-F (Build 5): keep the payload out of the boot window.
+   The field's own deferred data (D26 queue) and its first frames own the main thread;
+   the CC0 models are scenery, so they wait for a quiet, visible, menu-closed moment.
+   What is drawn does not change — only when the payload is fetched and bound. */
+let D28F_WAIT = null;
+function d28fQuiet() {
+  if (D28F_LOADED) return false;
+  if (document.hidden || previewMode || !gl) return false;
+  if (typeof busy !== 'undefined' && busy) return false;
+  if (typeof $ === 'function' && $('quickMenu') && !$('quickMenu').hidden) return false;
+  if (typeof d26Pending !== 'undefined' && (d26Pending.length > 0 || d26Busy)) return false;
+  return true;
+}
+function d28fWaitForQuiet() {
+  clearTimeout(D28F_WAIT);
+  D28F_WAIT = setTimeout(() => {
+    if (D28F_LOADED) return;
+    if (!d28fQuiet()) return d28fWaitForQuiet();
+    const go = () => { if (D28F_LOADED) return; if (!d28fQuiet()) return d28fWaitForQuiet(); d28fLoad(); };
+    if (typeof requestIdleCallback === 'function') requestIdleCallback(go, {timeout: 3000});
+    else setTimeout(go, 400);
+  }, 1200);
+}
+window.addEventListener('load', () => d28fWaitForQuiet());
 
 /* ---------- placement plans: deterministic, one per zone, cached ---------- */
 const d28fPlan = {};
@@ -726,6 +749,12 @@ function ensureModel28F(key) {
   const k = K28F(key);
   d28fUsed[k] = ++D28F_TICK;
   if (scans015D4[k]) return !!scans015D4[k].ready;
+  /* One new model per frame, and never while the sheet or an overlay owns the screen:
+     decoding a model's geometry and its three maps is the expensive step. */
+  if (D28F_INITS >= 1) return false;
+  if (document.hidden) return false;
+  if (typeof busy !== 'undefined' && busy) return false;
+  if (typeof $ === 'function' && $('quickMenu') && !$('quickMenu').hidden) return false;
   const live = Object.keys(scans015D4).filter(n => n.startsWith('d28f-'));
   if (live.length >= d28fCap()) {
     const victim = live.filter(n => scans015D4[n].ready || scans015D4[n].error)
@@ -737,6 +766,7 @@ function ensureModel28F(key) {
       delete scans015D4[victim]; delete d28fUsed[victim]; d28fEvicted.evictions++; bound = null;
     }
   }
+  D28F_INITS++;
   initScans015D4([k]);
   return !!(scans015D4[k] && scans015D4[k].ready);
 }
@@ -821,6 +851,7 @@ function d28fY(it, t) {
 }
 function modelsD28F(zone, t) {
   if (!gl || previewMode || S.quality === 'low' || !d28fReady()) return;
+  D28F_INITS = 0;
   const plan = plan28F(zone);
   if (!plan.length) return;
   const buckets = {}, cap = S.quality === 'high' ? 1 : .6;
@@ -865,6 +896,7 @@ window.d28fShowcase = (bundle, size, dist) => {
 window.d28fShowcaseOff = () => { d28fShow = null; };
 function showcase28F(t) {
   if (!d28fShow || !gl || !d28fReady()) return;
+  D28F_INITS = 0;
   const a = typeof viewYaw27C === 'function' ? viewYaw27C() : 0;
   const it = {bundle: d28fShow.bundle, x: S.x - Math.sin(a) * d28fShow.dist, z: S.z - Math.cos(a) * d28fShow.dist,
     h: d28fShow.size, a: 0, near: 99, far: 999, max: 1, motion: 0, alpha: 1, floor: 'land', dist: 1};
