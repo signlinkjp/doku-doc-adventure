@@ -66,6 +66,8 @@ def main():
     shutil.copy2(payload, WEB / 'data' / 'models28f.js')
     patch(WEB / 'app/render.js', RENDER)
     inject()
+    # Keep the POT-only mipmap policy when rebuilding from pre-D28-F source.
+    patch(WEB / 'app/render.js', [('if(name.startsWith("island-i-")){gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);}else gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);', 'if(name.startsWith("island-i-")||d28fMipEligible28G(name,img.width,img.height)){gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);}else gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);')])
     for name in ['app/render.js', 'data/models28f.js']:
         (REL / 'development' / 'web' / name).parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(WEB / name, REL / 'development' / 'web' / name)

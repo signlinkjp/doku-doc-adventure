@@ -35,6 +35,9 @@ function run(source){
  'const fish=item("barracuda",20,20,{floor:"swim",swim:.55,phase:0});const f0=d28fPose28G(fish,"sea",0),f1=d28fPose28G(fish,"sea",1000);ck("swim moves but bounded by anchor",Math.hypot(f0.x-f1.x,f0.z-f1.z)>0&&Math.hypot(f1.x-fish.x,f1.z-fish.z)<=.551&&fish.x===20);',
  'blockOcean=true;ck("obstructed pose falls back to anchor",d28fPose28G(fish,"sea",1000)===fish);blockOcean=false;',
  'ck("stationary scenery unchanged",d28fPose28G(item("azalea"),"forest",500).x===7);',
+ 'ck("POT rectangular D28F textures eligible for mipmaps",d28fMipEligible28G("d28f-azalea",512,256));',
+ 'ck("NPOT textures remain on WebGL1 safe path",!d28fMipEligible28G("d28f-azalea",300,256)&&!d28fMipEligible28G("d28f-azalea",0,512));',
+ 'ck("existing non D28F textures unchanged",!d28fMipEligible28G("wild-star",512,512));',
  'return results;'].join('\n');
  return new Function(prefix+'\n'+source.slice(start,end)+'\n'+checks)();
 }

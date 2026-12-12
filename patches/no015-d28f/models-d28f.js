@@ -168,6 +168,10 @@ function plan28F(zone) {
 
 /* ---------- residency: keep the models a zone needs, evict the least recently used ---------- */
 /* D28-G: strict GPU residency, including pending uploads. */
+function d28fMipEligible28G(name,w,h){
+ const pot=n=>Number.isInteger(n)&&n>0&&n<=16384&&(n&(n-1))===0;
+ return name.startsWith('d28f-')&&pot(w)&&pot(h);
+}
 const d28fPinned28G=new Set();
 function d28fCap(){return S.quality==='low'?0:S.quality==='high'?9:5}
 function d28fLive28G(){return Object.keys(scans015D4).filter(k=>k.startsWith('d28f-'))}
