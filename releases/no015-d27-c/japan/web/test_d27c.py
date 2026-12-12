@@ -160,6 +160,11 @@ def main():
            ev('(()=>{const e=sightingsForD28C("forest").find(e=>roamStateD28D(e));if(!e)return false;const old={zone:S.zone,x:S.x,z:S.z,observed:S.observed,master:S.master,rp:S.rp},clock=lastRoamD28D,prev=noticeUntil;try{S.zone=e.zone;S.x=e.x;S.z=e.z;let x=e.x,z=e.z;advanceWildlifeD28D(performance.now());return e.x===x&&e.z===z&&S.rp===old.rp&&S.observed===old.observed}finally{Object.assign(S,old);lastRoamD28D=clock;noticeUntil=prev}})()'))
         ck('D28-D observation marker remains bounded',
            ev('D27Z.size===5&&[...D27Z].every(z=>sightingsForD28C(z).every(e=>{const m=sightingMarkerD28D(e,1000);return m.size>=.22&&m.size<=.311&&typeof m.color==="string"}))'))
+        # D28-E: gait must track movement and be quiet during pauses.
+        ck('D28-E gait quiet during rest, alternate legs while moving',
+           ev('(()=>{const e=sightingsForD28C("town").find(e=>roamStateD28D(e));if(!e)return false;const s=roamStateD28D(e),old={rest:s.rest,lastMove:s.lastMove};try{s.rest=1;s.lastMove=1000;const a=gaitD28E(e,1000);s.rest=0;const b=gaitD28E(e,1000);return a.activity===0&&Math.abs(a.step(0))<=.12&&b.activity===1&&Math.abs(b.step(0)+b.step(1))<1e-9&&gaitD28E(e,1181).activity===0}finally{Object.assign(s,old)}})()'))
+        ck('D28-E exhibits remain stationary and gait is finite',
+           ev('entries.filter(e=>e.habitatD27?.mode==="exhibit").every(e=>gaitD28E(e,1000).activity===0)&&[...D27Z].every(z=>sightingsForD28C(z).every(e=>{const g=gaitD28E(e,5000);return Number.isFinite(g.phase)&&Number.isFinite(g.step(3))&&Math.abs(g.step(3))<=1}))'))
         # ---------- rendering ----------
         rows = []
         for zone in (['forest', 'mainland', 'town', 'beach', 'sea', 'museum'] if MODE == 'japan' else ['forest', 'mainland', 'asia_east']):
