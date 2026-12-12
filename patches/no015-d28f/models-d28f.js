@@ -239,7 +239,7 @@ function drawBundle28F(bundle,items,t){
    gl.uniform1f(loc.leafAlphaH,leafBlend?2:leafMask?1:0);
    if(leafBlend||translucent){gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false)}else{gl.depthMask(true);gl.disable(gl.BLEND)}
    if(!d28fBindTextures(p))continue;
-   gl.uniform1f(loc.roughness,d.rough??1);gl.uniform1f(loc.metallic,d.metal??0);gl.uniform1f(loc.alphaCut,d.alphaCut||0);
+   gl.uniform1f(loc.roughness,d.rough??1);gl.uniform1f(loc.metallic,d.metal??0);gl.uniform1f(loc.alphaCut,leafBlend?0:d.alphaCut||0);
    for(const it of (leafBlend?visible.slice().sort((a,b)=>b.dist-a.dist):visible)){
     gl.uniform1f(loc.wildMotion6,it.motion||0);gl.uniform3f(loc.pos,it.x,it.y,it.z);gl.uniform3f(loc.sz,it.h,it.h,it.h);gl.uniformMatrix3fv(loc.rotation,false,rotY(it.a));
     const [g0,g1]=d28fLodGroups(d,it.dist<=it.near?0:1);
