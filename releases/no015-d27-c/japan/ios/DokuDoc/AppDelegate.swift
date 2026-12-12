@@ -86,7 +86,7 @@ final class GameViewController: UIViewController, WKNavigationDelegate, WKUIDele
         }
         web.loadFileURL(url, allowingReadAccessTo: url.deletingLastPathComponent())
     }
-    func suspendGame() { web?.evaluateJavaScript("window.dokuSuspend?.()", completionHandler: nil) }
+    func suspendGame() { web?.evaluateJavaScript("window.DokuQuizStorage?.flush();window.dokuSuspend?.()", completionHandler: nil) }
     func userContentController(_ userContentController: WKUserContentController, didReceive message: WKScriptMessage) {
         // Two independent local stores: the game save and the quiz-lab progress (QL-007).
         guard message.name == "dokuSave" || message.name == "dokuQuizSave", message.frameInfo.isMainFrame,
