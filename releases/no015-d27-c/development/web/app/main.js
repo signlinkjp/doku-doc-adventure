@@ -419,7 +419,8 @@ const AudioH=(()=>{
   // Camera forward is (-sin(yaw),-cos(yaw)); right is (cos(yaw),-sin(yaw)).
   return {right:dx*Math.cos(yaw)-dz*Math.sin(yaw),forward:dx*Math.sin(yaw)+dz*Math.cos(yaw),gain:Math.max(0,1-d/18)**2};
  }
- let recordedLoadState='idle';
+ let recordedLoadState='idle',recordedCache=null;
+ function currentWater(){const p=S.ambientF&&volume()>0?nearestWater(S.zone,S.x,S.z):null;return p&&waterPose(p,S.x,S.z,window.getCameraYaw?.()||0).gain>0?p:null}
  function ensureRecordedI(){
   if(window.DokuRecordedI||!window.DokuRecordedIEnabled||recordedLoadState!=='idle')return;
   recordedLoadState='loading';
@@ -438,8 +439,11 @@ const AudioH=(()=>{
   }
   if(waterPending===point.key||waterFault===point.key)return;
   stopWater();const token=++waterToken;waterPending=point.key;
-  Promise.resolve().then(()=>{const bytes=Uint8Array.from(atob(payload),c=>c.charCodeAt(0));return ctx.decodeAudioData(bytes.buffer)}).then(buffer=>{
-   if(token!==waterToken||paused||document.hidden||!S.ambientF||ctx.state!=='running')return;
+  Promise.resolve().then(()=>{if(recordedCache?.key===point.key&&recordedCache.payload===payload)return recordedCache.buffer;if(typeof payload!=='string'||payload.length>4000000)throw Error('recording size');const bytes=Uint8Array.from(atob(payload),c=>c.charCodeAt(0));return ctx.decodeAudioData(bytes.buffer)}).then(buffer=>{
+   if(token!==waterToken)return;
+   if(paused||document.hidden||!S.ambientF||ctx.state!=='running'||currentWater()?.key!==point.key){stopWater();return}
+   if(!Number.isFinite(buffer.duration)||buffer.duration<=0||buffer.duration>30||buffer.numberOfChannels!==1||buffer.length*4>8000000)throw Error('recording format or budget');
+   recordedCache={key:point.key,payload,buffer};
    const src=ctx.createBufferSource(),gain=ctx.createGain();src.buffer=buffer;src.loop=true;src.connect(gain);gain.gain.value=0;
    let pan=null;
    if(ctx.createPanner){const candidate=ctx.createPanner();if(candidate.positionX&&candidate.positionZ&&candidate.positionY){pan=candidate;pan.panningModel='HRTF';pan.rolloffFactor=0;pan.positionY.value=0;gain.connect(pan);pan.connect(ctx.destination)}else gain.connect(ctx.destination)}else gain.connect(ctx.destination);
@@ -513,7 +517,7 @@ const AudioH=(()=>{
  for(const e of ['pointerdown','keydown'])document.addEventListener(e,v=>{if(v.isTrusted&&enabled()&&(!ctx||ctx.state!=='running'))unlock()},{passive:true});
  setInterval(tick,350);
  const oldSuspend=window.dokuSuspend;window.dokuSuspend=()=>{suspend();oldSuspend?.()};
- return {unlock,tick,suspend,halt,volume,fxVolume,musicVolume,effect,movement,status:()=>({enabled:!!S.ambientF,volume:volume(),key,context:ctx?.state||'not-created',playing:!!ambient,loop:ambient?.loop||false,duration:ambient?.buffer?.duration||0,cached:[...cache.keys()],error,effects:!!S.effectsH,effectsVolume:fxVolume(),voices:fx.size,noiseBuffers:noiseCache.size,music:musicKey,recordedWater:waterKey,recordingAvailable:!!window.DokuRecordedI,recordedLoadState,spatialWater:!!water?.pan,channels:ambient?.buffer?.numberOfChannels||0})};
+ return {unlock,tick,suspend,halt,volume,fxVolume,musicVolume,effect,movement,status:()=>({enabled:!!S.ambientF,volume:volume(),key,context:ctx?.state||'not-created',playing:!!ambient,loop:ambient?.loop||false,duration:ambient?.buffer?.duration||0,cached:[...cache.keys()],error,effects:!!S.effectsH,effectsVolume:fxVolume(),voices:fx.size,noiseBuffers:noiseCache.size,music:musicKey,recordedWater:waterKey,recordingAvailable:!!window.DokuRecordedI,recordedLoadState,recordedCache:recordedCache?.key||null,spatialWater:!!water?.pan,channels:ambient?.buffer?.numberOfChannels||0})};
 })();
 const AmbientF=AudioH;
 window.ambientStatusF=AudioH.status;

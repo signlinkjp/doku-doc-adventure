@@ -155,6 +155,8 @@ jobs:
           set -euo pipefail
           node quiz/test-audio-d28i.cjs | tee "$RUNNER_TEMP/testlogs/d28i-audio.log"
           grep -q '14 PASS 0 FAIL' "$RUNNER_TEMP/testlogs/d28i-audio.log"
+          node quiz/test-audio-d28i-cache.cjs | tee "$RUNNER_TEMP/testlogs/d28i-cache.log"
+          grep -q '6 PASS 0 FAIL' "$RUNNER_TEMP/testlogs/d28i-cache.log"
 
       - name: Keep the test logs
         if: always()
