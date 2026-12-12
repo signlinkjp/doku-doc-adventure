@@ -1,0 +1,54 @@
+{
+  "status": "source research only; no binaries acquired",
+  "items": [
+    {
+      "id": "habu",
+      "type": "photo",
+      "url": "https://commons.wikimedia.org/wiki/File:Protobothrops_flavoviridis_285176627.jpg",
+      "license": "CC BY 4.0; Simon Colenutt; add license link and note resizing",
+      "status": "source verified, binary unavailable"
+    },
+    {
+      "id": "roots",
+      "type": "texture",
+      "url": "https://polyhaven.com/a/roots",
+      "license": "CC0",
+      "status": "candidate; check existing assets before importing"
+    },
+    {
+      "id": "forrest_ground_01",
+      "type": "texture",
+      "url": "https://polyhaven.com/a/forrest_ground_01",
+      "license": "CC0",
+      "status": "candidate; temperate reference, not Okinawa-specific"
+    },
+    {
+      "id": "mossy_rock",
+      "type": "texture",
+      "url": "https://polyhaven.com/a/mossy_rock",
+      "license": "CC0",
+      "status": "candidate; not species/geology verified"
+    },
+    {
+      "id": "coast_sand_01",
+      "type": "texture",
+      "url": "https://polyhaven.com/a/coast_sand_01",
+      "license": "CC0",
+      "status": "candidate; not specifically white Okinawan sand"
+    },
+    {
+      "id": "moss_01",
+      "type": "model",
+      "url": "https://polyhaven.com/a/moss_01",
+      "license": "CC0",
+      "status": "candidate; generic ground cover"
+    },
+    {
+      "id": "mossy_sandstone",
+      "type": "texture",
+      "url": "https://polyhaven.com/a/mossy_sandstone",
+      "license": "CC0",
+      "status": "candidate; not confirmed Ryukyu limestone"
+    }
+  ]
+}
