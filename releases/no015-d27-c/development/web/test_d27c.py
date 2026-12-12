@@ -84,6 +84,17 @@ def main():
         ck('habitat note text shows the label and the fictional caveat',
            ev('(()=>{const e=entries.find(e=>e.id==="habu");return habitatNote27C(e).includes("生息環境")&&habitatNote27C(e).includes("架空")})()'))
         ck('exhibits stay exhibits', ev('entries.filter(e=>e.habitatD27&&e.habitatD27.mode==="exhibit").length===24'))
+        ck('D28-C regional sites do not expand canonical curriculum',
+           ev('["forest","town","beach","sea","mainland"].every(z=>sightingsForD28C(z).length>0)&&entries.every(e=>!e.sightingD28)'))
+        ck('D28-C repeated sites respect collisions and habitat tags',
+           ev('["forest","town","beach","sea","mainland"].every(z=>sightingsForD28C(z).every(e=>clearAtD26(z,e.x,e.z)&&e.habitatD27.habitats.some(h=>habitatAt27C(z,e.x,e.z).has(h))))'))
+        ck('D28-C repeated sites share canonical questions',
+           ev('["forest","town","beach","sea","mainland"].every(z=>sightingsForD28C(z).every(e=>JSON.stringify(questionsD12(e))===JSON.stringify(questionsD12(e.curriculumEntryD28))))'))
+        ck('D28-C wildlife model budgets preserve marker coverage',
+           ev('(()=>{const l=Array.from({length:30},(_,i)=>({x:5+i*.3,z:5}));return ["low","auto","high"].every((q,i)=>{const p=wildlifeDrawPlanD28C(l,5,5,q);return p.full.length===[5,8,12][i]&&p.full.length+p.markers.length===30})})()'))
+        ck('D28-C museum and unreviewed overseas areas not populated',
+           ev('!sightingsForD28C("museum").length&&!sightingsForD28C("asia_east").length'))
+
         ck('D28-B town sightings exist without expanding the curriculum',
            ev('townSightingsD28.length>=30&&new Set(townSightingsD28.map(e=>e.id)).size>=5&&entries.every(e=>!e.sightingD28)'))
         ck('D28-B town sightings clear of colliders and match habitat',
