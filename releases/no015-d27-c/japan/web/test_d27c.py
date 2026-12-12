@@ -151,6 +151,15 @@ def main():
         print('SPREAD', spread, flush=True)
         ck('creature spread kept (mainland > 120, sea > 80)', spread['mainland']['span'] > 120 and spread['sea']['span'] > 80, spread['mainland'])
 
+        # D28-D: check waypoint plans, collision samples and discovery state.
+        ck('D28-D wildlife waypoint paths stay clear',
+           ev('(()=>{let n=0;for(const z of D27Z)for(const e of sightingsForD28C(z)){const s=roamStateD28D(e);if(!s)continue;n++;for(let i=0;i<=100;i++){const x=s.x+s.dx*i/100,p=s.z+s.dz*i/100;if(!clearAtD26(z,x,p))return false}}return n>=100})()'))
+        ck('D28-D canonical curriculum never receives roaming state',
+           ev('entries.every(e=>roamStateD28D(e)===null)'))
+        ck('D28-D motion freezes near player and does not award discovery credit',
+           ev('(()=>{const e=sightingsForD28C("forest").find(e=>roamStateD28D(e));if(!e)return false;const old={zone:S.zone,x:S.x,z:S.z,observed:S.observed,master:S.master,rp:S.rp},clock=lastRoamD28D,prev=noticeUntil;try{S.zone=e.zone;S.x=e.x;S.z=e.z;let x=e.x,z=e.z;advanceWildlifeD28D(performance.now());return e.x===x&&e.z===z&&S.rp===old.rp&&S.observed===old.observed}finally{Object.assign(S,old);lastRoamD28D=clock;noticeUntil=prev}})()'))
+        ck('D28-D observation marker remains bounded',
+           ev('D27Z.size===5&&[...D27Z].every(z=>sightingsForD28C(z).every(e=>{const m=sightingMarkerD28D(e,1000);return m.size>=.22&&m.size<=.311&&typeof m.color==="string"}))'))
         # ---------- rendering ----------
         rows = []
         for zone in (['forest', 'mainland', 'town', 'beach', 'sea', 'museum'] if MODE == 'japan' else ['forest', 'mainland', 'asia_east']):

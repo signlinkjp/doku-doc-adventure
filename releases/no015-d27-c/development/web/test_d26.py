@@ -112,7 +112,7 @@ def main():
 
         # --- districts + spread ---
         spread = p.evaluate('''()=>{const o={};for(const z of (window.__modes||["forest","sea","town","beach","mainland"])){
-          const l=zoneEntriesD26(z).map(e=>{const a=e.sightingD28?null:anchors.get(e.id);return {x:a?a[0]:e.x,z:a?a[1]:e.z}}), sp=districtList26(z), E=fieldSizeD26(z);
+          const l=zoneEntriesD26(z).map(e=>{const s=e.sightingD28?roamStatesD28D.get(e):null,a=e.sightingD28?(s?[s.x,s.z]:null):anchors.get(e.id);return {x:a?a[0]:e.x,z:a?a[1]:e.z}}), sp=districtList26(z), E=fieldSizeD26(z);
           let minD=1e9;for(let i=0;i<l.length;i++)for(let j=i+1;j<l.length;j++)minD=Math.min(minD,Math.hypot(l[i].x-l[j].x,l[i].z-l[j].z));
           o[z]={n:l.length,districts:sp.length,minD:Math.round(minD*100)/100,
             span:Math.round(Math.max(...l.map(e=>Math.max(e.x,e.z)))*10)/10,extent:E,
