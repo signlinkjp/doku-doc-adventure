@@ -2,7 +2,7 @@
    texture/state reuse per model and a fixed per-frame budget.
    The payload (data/models28f.js) is lazy: it loads after first paint and is registered
    through the same scan path the D27-C props use (17-byte vertices + 3 maps). */
-let D28F_LOADED = 0, D28F_TRIES = 0, D28F_TICK = 0;
+let D28F_LOADED = 0, D28F_TRIES = 0, D28F_TICK = 0, D28F_INITS = 0;
 const d28fUsed = {}, d28fDraws = {}, d28fTris = {}, d28fEvicted = {evictions: 0};
 const K28F = k => 'd28f-' + k;
 
@@ -43,7 +43,30 @@ function d28fLoad() {
   s.onerror = () => { if (++D28F_TRIES < 4) setTimeout(d28fLoad, 2600); };
   document.body.appendChild(s);
 }
-window.addEventListener('load', () => setTimeout(d28fLoad, 520));
+/* No.015-D28-F (Build 5): keep the payload out of the boot window.
+   The field's own deferred data (D26 queue) and its first frames own the main thread;
+   the CC0 models are scenery, so they wait for a quiet, visible, menu-closed moment.
+   What is drawn does not change — only when the payload is fetched and bound. */
+let D28F_WAIT = null;
+function d28fQuiet() {
+  if (D28F_LOADED) return false;
+  if (document.hidden || previewMode || !gl) return false;
+  if (typeof busy !== 'undefined' && busy) return false;
+  if (typeof $ === 'function' && $('quickMenu') && !$('quickMenu').hidden) return false;
+  if (typeof d26Pending !== 'undefined' && (d26Pending.length > 0 || d26Busy)) return false;
+  return true;
+}
+function d28fWaitForQuiet() {
+  clearTimeout(D28F_WAIT);
+  D28F_WAIT = setTimeout(() => {
+    if (D28F_LOADED) return;
+    if (!d28fQuiet()) return d28fWaitForQuiet();
+    const go = () => { if (D28F_LOADED) return; if (!d28fQuiet()) return d28fWaitForQuiet(); d28fLoad(); };
+    if (typeof requestIdleCallback === 'function') requestIdleCallback(go, {timeout: 3000});
+    else setTimeout(go, 400);
+  }, 1200);
+}
+window.addEventListener('load', () => d28fWaitForQuiet());
 
 /* ---------- placement plans: deterministic, one per zone, cached ---------- */
 const d28fPlan = {};
@@ -66,7 +89,7 @@ function d28fFree(zone, x, z) {
   return true;
 }
 function planLand28F(zone) {
-  const list = [], specs = Object.keys(D28F_SPEC).filter(k => D28F_SPEC[k].zones.includes(zone)), E = fieldSizeD26(zone);
+  const list = [], specs = Object.keys(D28F_SPEC).filter(k => D28F_SPEC[k].zones.includes(zone) && D28F_SPEC[k].floor === 'land' && k !== 'scorpion'), E = fieldSizeD26(zone);
   const step = 6;
   for (let ix = 0; ix < Math.ceil(E / step); ix++) for (let iz = 0; iz < Math.ceil(E / step); iz++) {
     const seed = ix * 7919 + iz * 104729 + zone.length * 37;
@@ -144,24 +167,41 @@ function plan28F(zone) {
 }
 
 /* ---------- residency: keep the models a zone needs, evict the least recently used ---------- */
-function d28fCap() { return S.quality === 'high' ? 9 : 5; }
-function ensureModel28F(key) {
-  const k = K28F(key);
-  d28fUsed[k] = ++D28F_TICK;
-  if (scans015D4[k]) return !!scans015D4[k].ready;
-  const live = Object.keys(scans015D4).filter(n => n.startsWith('d28f-'));
-  if (live.length >= d28fCap()) {
-    const victim = live.filter(n => scans015D4[n].ready || scans015D4[n].error)
-      .sort((a, b) => (d28fUsed[a] || 0) - (d28fUsed[b] || 0))[0];
-    if (victim) {
-      const v = scans015D4[victim];
-      for (const g of v.groups) { gl.deleteBuffer(g.vb); gl.deleteBuffer(g.eb); }
-      for (const tx of v.textures) if (tx) gl.deleteTexture(tx);
-      delete scans015D4[victim]; delete d28fUsed[victim]; d28fEvicted.evictions++; bound = null;
-    }
-  }
-  initScans015D4([k]);
-  return !!(scans015D4[k] && scans015D4[k].ready);
+/* D28-G: strict GPU residency, including pending uploads. */
+const d28fPinned28G=new Set();
+function d28fCap(){return S.quality==='low'?0:S.quality==='high'?9:5}
+function d28fLive28G(){return Object.keys(scans015D4).filter(k=>k.startsWith('d28f-'))}
+function d28fRelease28G(k){
+ const v=scans015D4[k];if(!v)return;
+ for(const g of v.groups){gl.deleteBuffer(g.vb);gl.deleteBuffer(g.eb)}
+ for(const tx of v.textures)if(tx)gl.deleteTexture(tx);
+ delete scans015D4[k];delete d28fUsed[k];d28fEvicted.evictions++;bound=null;
+}
+function d28fTrim28G(limit,protectedKeys=d28fPinned28G){
+ let live=d28fLive28G();
+ while(live.length>limit){
+  const victim=live.filter(k=>!protectedKeys.has(k)).sort((a,b)=>(d28fUsed[a]||0)-(d28fUsed[b]||0))[0];
+  if(!victim)return false;
+  d28fRelease28G(victim);live=d28fLive28G();
+ }
+ return true;
+}
+function ensureModel28F(key,protectedKeys=d28fPinned28G){
+ const k=K28F(key);d28fUsed[k]=++D28F_TICK;
+ if(scans015D4[k])return !!scans015D4[k].ready;
+ if(!scanData015D4[k]||D28F_INITS>=1||document.hidden||d28fCap()===0)return false;
+ if(typeof busy!=='undefined'&&busy)return false;
+ if(typeof $==='function'&&$('quickMenu')&&!$('quickMenu').hidden)return false;
+ if(!d28fTrim28G(d28fCap()-1,protectedKeys))return false;
+ D28F_INITS++;initScans015D4([k]);return !!scans015D4[k]?.ready;
+}
+function d28fPrepare28G(bundle){
+ const parts=D28F_SPEC[bundle].parts,protect=new Set([...d28fPinned28G,...parts.map(K28F)]);
+ let ready=true;
+ for(const p of parts)if(!ensureModel28F(p,protect))ready=false;
+ for(const p of parts)if(scans015D4[K28F(p)])d28fPinned28G.add(K28F(p));
+ // Never render incomplete multi-material geometry.
+ return ready&&parts.every(p=>scans015D4[K28F(p)]?.ready)?parts:[];
 }
 function d28fBindTextures(key) {
   const s = scans015D4[K28F(key)];
@@ -177,57 +217,39 @@ function d28fLodGroups(d, lod) {
 }
 
 /* ---------- one model, many instances: texture bind once, geometry reused ---------- */
-function drawBundle28F(bundle, items, t) {
-  const parts = D28F_SPEC[bundle].parts.filter(p => ensureModel28F(p));
-  if (!parts.length) return 0;
-  const s0 = scans015D4[K28F(parts[0])], d0 = scanData015D4[K28F(parts[0])];
-  if (!s0 || !s0.ready) return 0;
-  gl.uniform1f(loc.scan4, 2); gl.uniform1f(loc.wildMotion6, items[0].motion || 0);
-  gl.uniform1f(loc.roughness, d0.rough ?? 1); gl.uniform1f(loc.metallic, d0.metal ?? 1);
-  gl.uniform1f(loc.rockMix, 0); gl.uniform1f(loc.windD, 0); gl.uniform1f(loc.surfaceD, 0);
-  gl.uniform3f(loc.color, 1, 1, 1);
-  let drawn = 0;
-  try {
-    for (const it of items) {
-      const lod = it.dist <= it.near ? 0 : 1;
-      const alpha = it.alpha || 1;
-      if (alpha < .99) { gl.enable(gl.BLEND); gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA); gl.depthMask(false); }
-      gl.uniform1f(loc.alpha7, alpha);
-      gl.uniform1f(loc.wildMotion6, it.motion || 0);
-      const y = d28fY(it, t);
-      if (outside8({radius8: 1.4}, it.x, y, it.z, it.h, it.h, it.h)) { if (alpha < .99) { gl.depthMask(true); gl.disable(gl.BLEND); } continue; }
-      for (const p of parts) {
-        const s = scans015D4[K28F(p)], d = scanData015D4[K28F(p)];
-        if (!s || !s.ready) continue;
-        d28fBindTextures(p);
-        gl.uniform1f(loc.alphaCut, d.alphaCut || 0);
-        const [g0, g1] = d28fLodGroups(d, lod);
-        gl.uniform3f(loc.pos, it.x, y, it.z);
-        const sz = it.h;
-        gl.uniform3f(loc.sz, sz, sz, sz);
-        gl.uniformMatrix3fv(loc.rotation, false, rotY(it.a));
-        for (let gi = g0; gi < g1; gi++) {
-          const g = s.groups[gi];
-          if (!g) continue;
-          gl.bindBuffer(gl.ARRAY_BUFFER, g.vb); gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, g.eb);
-          for (const [a, n, o] of [[pp, 3, 0], [nn, 3, 12], [uv4Loc, 2, 24], [tan4Loc, 4, 32]]) {
-            gl.enableVertexAttribArray(a); gl.vertexAttribPointer(a, n, gl.FLOAT, false, 48, o);
-          }
-          gl.drawElements(gl.TRIANGLES, g.count, gl.UNSIGNED_SHORT, 0);
-          stats015B.draws++; stats015B.triangles += g.count / 3; stats015B.textured++;
-          d28fTris[bundle] = (d28fTris[bundle] || 0) + g.count / 3;
-        }
-      }
-      if (alpha < .99) { gl.depthMask(true); gl.disable(gl.BLEND); }
-      drawn++; d28fDraws[bundle] = (d28fDraws[bundle] || 0) + 1;
+function drawBundle28F(bundle,items,t){
+ const visible=items.map(it=>({...it,y:d28fY(it,t)})).filter(it=>!outside8({radius8:1.4},it.x,it.y,it.z,it.h,it.h,it.h));
+ if(!visible.length)return 0;
+ const parts=d28fPrepare28G(bundle);if(!parts.length)return 0;
+ const alpha=visible[0].alpha||1,translucent=alpha<.99;
+ if(translucent)visible.sort((a,b)=>b.dist-a.dist);
+ gl.uniform1f(loc.scan4,2);gl.uniform1f(loc.rockMix,0);gl.uniform1f(loc.windD,0);gl.uniform1f(loc.surfaceD,0);gl.uniform3f(loc.color,1,1,1);
+ const drawn=new Set();
+ try{
+  if(translucent){gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false)}
+  gl.uniform1f(loc.alpha7,alpha);
+  for(const p of parts){
+   const s=scans015D4[K28F(p)],d=scanData015D4[K28F(p)];
+   if(!d28fBindTextures(p))continue;
+   gl.uniform1f(loc.roughness,d.rough??1);gl.uniform1f(loc.metallic,d.metal??0);gl.uniform1f(loc.alphaCut,d.alphaCut||0);
+   for(const it of visible){
+    gl.uniform1f(loc.wildMotion6,it.motion||0);gl.uniform3f(loc.pos,it.x,it.y,it.z);gl.uniform3f(loc.sz,it.h,it.h,it.h);gl.uniformMatrix3fv(loc.rotation,false,rotY(it.a));
+    const [g0,g1]=d28fLodGroups(d,it.dist<=it.near?0:1);
+    for(let gi=g0;gi<g1;gi++){
+     const g=s.groups[gi];if(!g)continue;
+     gl.bindBuffer(gl.ARRAY_BUFFER,g.vb);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,g.eb);
+     for(const [a,n,o] of [[pp,3,0],[nn,3,12],[uv4Loc,2,24],[tan4Loc,4,32]]){gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,n,gl.FLOAT,false,48,o)}
+     gl.drawElements(gl.TRIANGLES,g.count,gl.UNSIGNED_SHORT,0);stats015B.draws++;stats015B.triangles+=g.count/3;stats015B.textured++;d28fTris[bundle]=(d28fTris[bundle]||0)+g.count/3;drawn.add(it);
     }
-  } finally {
-    gl.uniform1f(loc.alphaCut, 0); gl.uniform1f(loc.alpha7, 1); gl.uniform1f(loc.scan4, 0); gl.uniform1f(loc.wildMotion6, 0);
-    gl.disableVertexAttribArray(uv4Loc); gl.disableVertexAttribArray(tan4Loc);
-    gl.vertexAttrib2f(uv4Loc, 0, 0); gl.vertexAttrib4f(tan4Loc, 1, 0, 0, 1);
-    gl.activeTexture(gl.TEXTURE0); gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, null); bound = null;
+   }
   }
-  return drawn;
+ }finally{
+  if(translucent){gl.depthMask(true);gl.disable(gl.BLEND)}
+  gl.uniform1f(loc.alphaCut,0);gl.uniform1f(loc.alpha7,1);gl.uniform1f(loc.scan4,0);gl.uniform1f(loc.wildMotion6,0);
+  gl.disableVertexAttribArray(uv4Loc);gl.disableVertexAttribArray(tan4Loc);gl.vertexAttrib2f(uv4Loc,0,0);gl.vertexAttrib4f(tan4Loc,1,0,0,1);gl.activeTexture(gl.TEXTURE0);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,null);bound=null;
+ }
+ if(drawn.size)d28fDraws[bundle]=(d28fDraws[bundle]||0)+drawn.size;
+ return drawn.size;
 }
 /* height above the local ground/sea floor; floating and swimming items keep a fixed depth */
 function d28fY(it, t) {
@@ -242,25 +264,36 @@ function d28fY(it, t) {
   if (it.floor === 'swim') return floor * .6 + .45;
   return floor * .4;
 }
-function modelsD28F(zone, t) {
-  if (!gl || previewMode || S.quality === 'low' || !d28fReady()) return;
-  const plan = plan28F(zone);
-  if (!plan.length) return;
-  const buckets = {}, cap = S.quality === 'high' ? 1 : .6;
-  for (const p of plan) {
-    const d = Math.hypot(p.x - S.x, p.z - S.z);
-    if (d > p.far * (S.quality === 'high' ? 1 : .75)) continue;
-    (buckets[p.bundle] = buckets[p.bundle] || []).push(Object.assign({dist: d}, p));
-  }
-  let models = 0;
-  for (const bundle in buckets) {
-    const items = buckets[bundle].sort((a, b) => a.dist - b.dist).slice(0, D28F_SPEC[bundle].max);
-    const n = drawBundle28F(bundle, items, t);
-    if (n) models++;
-    if (models >= (S.quality === 'high' ? 6 : 4)) break;
-  }
-  showcase28F(t);
+/* D28-G: bounded background swimming/drifting, no curriculum changes. */
+function d28fPose28G(p,zone,t){
+ if(p.floor!=='swim'&&p.floor!=='float')return p;
+ const a=t*.001*(p.floor==='swim'?.45:.22)+(p.phase||0),r=p.floor==='swim'?Math.min(.55,p.swim||.55):.22;
+ const x=p.x+Math.cos(a)*r,z=p.z+Math.sin(a)*r,lim=fieldSizeD26(zone)-1.2;
+ if(x<1.2||z<1.2||x>lim||z>lim||Ocean.hit(x,z,d28fY(p,t)))return p;
+ return {...p,x,z,a:p.floor==='swim'?Math.atan2(-Math.sin(a),Math.cos(a)):p.a};
 }
+function d28fBuckets28G(plan,zone,t){
+ const buckets=new Map(),high=S.quality==='high';
+ for(const original of plan){
+  const p=d28fPose28G(original,zone,t),dist=Math.hypot(p.x-S.x,p.z-S.z);
+  if(dist>p.far*(high?1:.75)||outside8({radius8:1.4},p.x,d28fY(p,t),p.z,p.h,p.h,p.h))continue;
+  if(!buckets.has(p.bundle))buckets.set(p.bundle,[]);
+  buckets.get(p.bundle).push({...p,dist});
+ }
+ return [...buckets.entries()].map(([bundle,items])=>[bundle,items.sort((a,b)=>a.dist-b.dist).slice(0,D28F_SPEC[bundle].max)]).sort((a,b)=>a[1][0].dist-b[1][0].dist||a[0].localeCompare(b[0]));
+}
+function modelsD28F(zone,t){
+ if(!gl||previewMode||!d28fReady())return;
+ D28F_INITS=0;d28fPinned28G.clear();d28fTrim28G(d28fCap());
+ if(S.quality==='low')return;
+ const selected=d28fBuckets28G(plan28F(zone),zone,t).slice(0,S.quality==='high'?6:4);
+ // Reserve nearby bundles in distance order before the opaque/translucent passes.
+ for(const [bundle] of selected)d28fPrepare28G(bundle);
+ for(const [bundle,items] of selected.filter(x=>(x[1][0].alpha||1)>=.99))drawBundle28F(bundle,items,t);
+ for(const [bundle,items] of selected.filter(x=>(x[1][0].alpha||1)<.99).sort((a,b)=>b[1][0].dist-a[1][0].dist))drawBundle28F(bundle,items,t);
+ showcase28F(t);
+}
+
 window.d28fStatus = () => ({
   loaded: !!D28F_LOADED, tries: D28F_TRIES, ready: d28fReady(),
   resident: Object.keys(scans015D4).filter(k => k.startsWith('d28f-')),
