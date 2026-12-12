@@ -37,11 +37,11 @@ function motionAngle27C(id,t){
  return p.yaw*.6*Math.sin(t*.001*p.fy*6.283+1.3);
 }
 function motionV27C(e,t){
- const cls=MCLASS27C[e.id]||'plant',p=MOT27C[cls],tt=t*.001,ph=e.x*.7+e.z*.3;
+ const cls=e.habitatD27?.mode==='exhibit'?'still':MCLASS27C[e.id]||'plant',p=MOT27C[cls],tt=t*.001,ph=e.x*.7+e.z*.3;
  const near=Math.hypot(e.x-S.x,e.z-S.z)<2.4;
- const k=near?1.85:1;
- const yaw=p.yaw*Math.sin(tt*p.fy*6.283+ph)*k;
- const bob=p.bob*Math.sin(tt*p.fb*6.283+ph*1.7)*k;
+ const d=Math.hypot(e.x-S.x,e.z-S.z),k=e.sightingD28?1+.25*Math.max(0,1-d/2.4):near?1.85:1;
+ const gait=gaitD28E(e,t), yaw=p.yaw*Math.sin(tt*p.fy*6.283+ph)*k*(.55+.45*gait.activity);
+ const bob=p.bob*Math.sin(tt*p.fb*6.283+ph*1.7)*k*(.35+.65*gait.activity);
  let s=1+p.s*Math.sin(tt*p.fb*3.1+ph);
  if(e.id==='puffer')s=near?1.12:1+.02*Math.sin(tt*.9);
  return {yaw,bob,s,ca:Math.cos(yaw),sa:Math.sin(yaw)};
@@ -55,3 +55,63 @@ window.motionStatus27C=()=>{
   bounded:ids.every(id=>{const a=motionV27C({id,x:20,z:20},1500),b=motionV27C({id,x:20,z:20},7900);
    return Math.abs(a.yaw)<=.6&&Math.abs(a.bob)<=.12&&a.s>.85&&a.s<1.2&&Math.abs(b.yaw)<=.6})};
 };
+
+
+/* D28-D: bounded, local waypoint motion for repeated wildlife sightings only.
+   No pursuit, no new encounters/rewards, no changes to canonical specimen anchors. */
+const roamStatesD28D=new WeakMap();
+const ROAM_D28D={slither:[.65, .22],crawl:[.38,.09],swim:[.85,.34],drift:[.60,.16],insect:[.42,.24],shell:[.15,.05]};
+function roamStateD28D(e){
+ if(roamStatesD28D.has(e))return roamStatesD28D.get(e);
+ const spec=ROAM_D28D[MCLASS27C[e.id]||'plant'];
+ if(!e.sightingD28||e.habitatD27?.mode!=='wild'||!spec||['physalia','velella'].includes(e.id)){roamStatesD28D.set(e,null);return null;}
+ const x=e.x,z=e.z,seed=d26Hash(e.sightingIdD28),E=fieldSizeD26(e.zone),sea=isSea(e.zone);let target=null;
+ for(let k=0;k<12&&!target;k++){
+  const a=(seed%628)/100+k*Math.PI/6,dx=Math.cos(a)*spec[0],dz=Math.sin(a)*spec[0];
+  let legal=true;
+  for(let i=0;i<=100;i++){const px=x+dx*i/100,pz=z+dz*i/100;
+   if(px<1.2||pz<1.2||px>E-1.2||pz>E-1.2||!clearAtD26(e.zone,px,pz)||(!sea&&e.zone!=='beach'&&water27C(e.zone,px,pz))||(i%10===0&&!e.habitatD27.habitats.some(h=>habitatAt27C(e.zone,px,pz).has(h)))){legal=false;break;}}
+  if(legal)target={dx,dz};
+ }
+ const s=target?{x,z,...target,speed:spec[1],progress:0,dir:1,rest:(seed%17)/10,heading:Math.atan2(target.dx,target.dz)}:null;roamStatesD28D.set(e,s);return s;
+}
+let lastRoamD28D=null;
+function advanceWildlifeD28D(t){
+ const dt=lastRoamD28D===null?0:Math.max(0,Math.min(.05,(t-lastRoamD28D)/1000));lastRoamD28D=t;
+ if(!dt||busy||document.hidden||!$('quickMenu').hidden||!D27Z.has(S.zone))return;
+ let routeBuilds=0;
+ for(const e of sightingsForD28C(S.zone)){
+  const d=Math.hypot(e.x-S.x,e.z-S.z);if(d<3.2||d>24)continue;
+  if(!roamStatesD28D.has(e)&&routeBuilds++>=1)continue;
+  const s=roamStateD28D(e);if(!s)continue;
+  if(s.rest>0){s.rest=Math.max(0,s.rest-dt);continue;}
+  const length=Math.hypot(s.dx,s.dz), edge=s.dir>0?1-s.progress:s.progress;
+  const ease=Math.max(.28,Math.min(1,edge*5+.28,(1-edge)*5+.28));
+  const next=Math.max(0,Math.min(1,s.progress+s.dir*s.speed*dt*ease/length));
+  const x=s.x+s.dx*next,z=s.z+s.dz*next;
+  if(Math.hypot(x-S.x,z-S.z)<3.2)continue;
+  if(!clearAtD26(e.zone,x,z)){s.dir*=-1;s.rest=1.2;continue;}
+  s.progress=next;e.x=x;e.z=z;s.lastMove=t;
+  if(next===0||next===1){s.dir*=-1;s.rest=1.2;}
+ }
+}
+const discoverySeenD28D=new Set();
+function discoveryD28D(){
+ if(busy||document.hidden||!$('quickMenu').hidden||!D27Z.has(S.zone)||performance.now()<noticeUntil)return;
+ const e=zoneEntriesD26(S.zone).filter(e=>e.habitatD27?.mode==='wild'&&!S.observed.includes(e.id)&&!discoverySeenD28D.has(S.zone+'|'+e.id)&&dist(e)<=6&&visible27(e)).sort((a,b)=>dist(a)-dist(b))[0];
+ if(!e)return;discoverySeenD28D.add(S.zone+'|'+e.id);
+ say(locale()==='ja'?'生物を発見！ 安全な距離から観察しよう。':'Wildlife spotted! Observe from a safe distance.');
+}
+function sightingMarkerD28D(e,t){
+ const mastered=S.master.includes(e.id),seen=S.observed.includes(e.id),d=Math.hypot(e.x-S.x,e.z-S.z);
+ const pulse=!mastered&&!seen&&e.habitatD27?.mode==='wild'&&d<=6;
+ return {size:pulse?.22+.045*(1+Math.sin(t*.004)): .22,color:mastered?'#a9e66d':e.habitatD27?.mode==='exhibit'?'#8fd0e8':seen?'#b2cbc3':'#ffe49a'};
+}
+
+/* D28-E: visual gait linked to motion, not new physics or rewards. */
+function gaitD28E(e,t){
+ const s=roamStatesD28D.get(e), stationary=e.habitatD27?.mode==='exhibit';
+ const active=!stationary&&(!e.sightingD28||(s&&s.rest<=0&&Number.isFinite(s.lastMove)&&t>=s.lastMove&&t-s.lastMove<180));
+ const phase=t*.001*6.2831853*2.1+(d26Hash(e.sightingIdD28||e.id)%100)/16;
+ return {activity:active?1:0,phase,step:i=>Math.sin(phase+i*Math.PI)* (active?1:.12)};
+}

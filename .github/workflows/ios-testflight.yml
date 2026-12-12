@@ -126,6 +126,11 @@ jobs:
           test "$(grep -c '^PASS' "$RUNNER_TEMP/testlogs/ql007.log")" = "887"
           echo "QL-007: 887 checks PASS"
 
+      - name: D28-A quiz storage isolation
+        run: |
+          set -euo pipefail
+          node --test quiz/test-storage-d28a.cjs | tee "$RUNNER_TEMP/testlogs/d28a-storage.log"
+
       - name: Keep the test logs
         if: always()
         uses: actions/upload-artifact@v4
@@ -203,6 +208,12 @@ jobs:
       - name: Resolve the version and build number
         run: |
           set -euo pipefail
+          if [ "$UPLOAD_INPUT" = "yes" ]; then
+            test "$SIGNING" != "none" || { echo "Upload requires signing"; exit 1; }
+            test -n "$MARKETING_VERSION_INPUT" && test -n "$BUILD_NUMBER_INPUT" || {
+              echo "Specify the version and an unused build number after checking App Store Connect." >&2; exit 1;
+            }
+          fi
           MV="${MARKETING_VERSION_INPUT:-$DEFAULT_MARKETING_VERSION}"
           BUILD="${BUILD_NUMBER_INPUT:-$DEFAULT_BUILD_NUMBER}"
           echo "$MV" | grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+$' || {

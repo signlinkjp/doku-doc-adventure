@@ -221,3 +221,82 @@ window.habitatStatus27C=()=>{
   logs:Object.fromEntries(['forest','mainland','town','beach'].map(z=>[z,logList27C(z).length])),
   water:{forest:!!GEO27C.streams.forest,mainland:!!GEO27C.streams.mainland,ponds:Object.keys(GEO27C.ponds).length}};
 };
+
+/* D28-B: town sightings share canonical curriculum IDs; they are not extra lessons.
+ * All coordinates are fictional. No actual distribution map, no new medical claims.
+ * The fixed additional sites do not move with the player or overwrite canonical anchors. */
+let townSightingsD28=[];
+function buildTownSightingsD28(){
+ const zone='town',E=fieldSizeD26(zone),out=[];
+ const ids=['d17_brownwidow','jp_oleander','d17_redback','d17_brugmansia','d17_zephyranthes','d17_centipede'];
+ const originals=ids.map(id=>entries.find(e=>e.id===id&&e.habitatD27?.mode==='wild')).filter(Boolean);
+ if(!originals.length){townSightingsD28=[];return out}
+ const occupied=entries.filter(e=>e.zone===zone).map(e=>[e.x,e.z]);
+ const posts=districtList26(zone);
+ function add(tx,tz,preferred){
+  const candidates=[];
+  for(let r=0;r<=7;r+=1.25){const steps=r===0?1:16;for(let k=0;k<steps;k++){
+   const a=k*2*Math.PI/steps,x=tx+r*Math.cos(a),z=tz+r*Math.sin(a);
+   if(x<1.5||z<1.5||x>E-1.5||z>E-1.5||Math.hypot(x-5,z-5)<3.2||!clearAtD26(zone,x,z))continue;
+   if(posts.some(p=>Math.hypot(x-p.x,z-p.z)<3.8)||occupied.some(([u,v])=>Math.hypot(x-u,z-v)<3.2))continue;
+   const tags=habitatAt27C(zone,x,z);
+   // Do not place a centipede in a location lacking rock/deadwood habitat.
+   const e=[...originals.slice(preferred),...originals.slice(0,preferred)].find(e=>e.habitatD27.habitats.some(h=>tags.has(h)));
+   if(!e)continue;
+   candidates.push({x,z,e,r,preferred:e===originals[preferred]});
+  }}
+  candidates.sort((a,b)=>Number(b.preferred)-Number(a.preferred)||a.r-b.r);
+  const p=candidates[0];if(!p)return;
+  const e=p.e;out.push({...e,zone,x:p.x,z:p.z,sightingD28:true,curriculumEntryD28:e,sightingIdD28:'town-'+out.length});occupied.push([p.x,p.z]);
+ }
+ // Three early encounters, then a regular grid throughout the large town.
+ [[10,5],[5,12],[15,14]].forEach(([x,z],i)=>add(x,z,i%originals.length));
+ for(let i=0;i<6;i++)for(let j=0;j<6;j++)add(10+i*(E-20)/5,10+j*(E-20)/5,(i*3+j)%originals.length);
+ // Ensure at least one suitable deadwood encounter, if the map supplies a safe site.
+ const cent=originals.findIndex(e=>e.id==='d17_centipede');if(cent>=0)for(const l of logList27C(zone))add(l.x+2,l.z,cent);
+ townSightingsD28=out;return out;
+}
+window.townSightingsStatusD28=()=>townSightingsD28.map(e=>({id:e.id,site:e.sightingIdD28,x:e.x,z:e.z}));
+/* D28-C: repeated observation sites, never extra curriculum entries. */
+const regionalSightingsD28C=new Map();
+function buildRegionalSightingsD28C(){
+ regionalSightingsD28C.clear();
+ for(const zone of ['forest','beach','sea','mainland']){
+  const E=fieldSizeD26(zone),pool=entries.filter(e=>e.zone===zone&&e.habitatD27?.mode==='wild'),out=[];
+  const occupied=entries.filter(e=>e.zone===zone).map(e=>[e.x,e.z]),wild=pool.map(e=>[e.x,e.z]);
+  const counts=new Map(pool.map(e=>[e.id,0])),posts=districtList26(zone);
+  const targets=[];
+  if(zone==='beach'){for(let x=8;x<E-2;x+=12)targets.push([x,6],[x,13]);}
+  else{const n=Math.ceil(E/22);for(let j=0;j<n;j++)for(let i=0;i<n;i++)targets.push([(i+.5)*E/n,(j+.5)*E/n]);}
+  const primaryCount=targets.length;
+  if(zone!=='beach')for(let x=2;x<E;x+=4)for(let z=2;z<E;z+=4)targets.push([x,z]);
+  for(let ti=0;ti<targets.length;ti++){
+   const [tx,tz]=targets[ti];
+   const minD=ti<primaryCount?9:17.5;
+   if(wild.some(([x,z])=>(x-tx)**2+(z-tz)**2<minD*minD))continue;
+   let best=null;
+   for(const r of [0,2,4,6]){const n=r?8:1;for(let k=0;k<n;k++){
+    const a=k*Math.PI*2/n,x=tx+r*Math.cos(a),z=tz+r*Math.sin(a);
+    if(x<1.5||z<1.5||x>E-1.5||z>E-1.5||Math.hypot(x-5,z-5)<3.2)continue;
+    if(occupied.some(([u,v])=>Math.hypot(x-u,z-v)<4)||posts.some(p=>Math.hypot(x-p.x,z-p.z)<3.8)||!clearAtD26(zone,x,z))continue;
+    if(!isSea(zone)&&zone!=='beach'&&water27C(zone,x,z))continue;
+    const tags=habitatAt27C(zone,x,z);
+    const matches=pool.filter(e=>e.habitatD27.habitats.some(h=>tags.has(h))).sort((a,b)=>counts.get(a.id)-counts.get(b.id)||a.id.localeCompare(b.id));
+    if(matches.length){best={x,z,e:matches[0]};break;}
+   }if(best)break;}
+   if(!best)continue;
+   const {x,z,e}=best;counts.set(e.id,counts.get(e.id)+1);occupied.push([x,z]);wild.push([x,z]);
+   out.push({...e,x,z,sightingD28:true,curriculumEntryD28:e,sightingIdD28:zone+'-'+out.length});
+  }
+  regionalSightingsD28C.set(zone,out);
+ }
+}
+function sightingsForD28C(zone){return zone==='town'?townSightingsD28:regionalSightingsD28C.get(zone)||[];}
+/* Fixed work budget: closest sites get full models, remaining sites get a light locator.
+   No changes to the existing one textured wildlife draw / three cached models. */
+function wildlifeDrawPlanD28C(list,x,z,quality){
+ const cap=quality==='low'?5:quality==='high'?12:8;
+ const visible=list.map(e=>({e,d:Math.hypot(e.x-x,e.z-z)})).filter(o=>o.d<18).sort((a,b)=>a.d-b.d);
+ return {full:visible.slice(0,cap).map(o=>o.e),markers:visible.slice(cap).map(o=>o.e),cap};
+}
+window.regionalSightingsStatusD28C=()=>Object.fromEntries(['forest','town','beach','sea','mainland'].map(z=>[z,sightingsForD28C(z).map(e=>({id:e.id,site:e.sightingIdD28,x:e.x,z:e.z}))]));
