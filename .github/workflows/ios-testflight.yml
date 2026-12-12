@@ -150,6 +150,12 @@ jobs:
           node quiz/test-audio-d28h.cjs | tee "$RUNNER_TEMP/testlogs/d28h-audio.log"
           grep -q '21 PASS 0 FAIL' "$RUNNER_TEMP/testlogs/d28h-audio.log"
 
+      - name: D28-I regional music and water positioning contracts
+        run: |
+          set -euo pipefail
+          node quiz/test-audio-d28i.cjs | tee "$RUNNER_TEMP/testlogs/d28i-audio.log"
+          grep -q '14 PASS 0 FAIL' "$RUNNER_TEMP/testlogs/d28i-audio.log"
+
       - name: Keep the test logs
         if: always()
         uses: actions/upload-artifact@v4
