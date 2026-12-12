@@ -5,10 +5,10 @@
     "lazy payload keeps 3D data (wild > 10MB)",
     "boot with no page error",
     "split scripts are external (no inline 29MB script)",
-    "all 10 lazy payload files loaded",
+    "all 9 lazy payload files loaded",
     "no lazy payload failed",
     "wild models present (incl. onihitode)",
-    "nature + island payload loaded",
+    "nature payload loaded; D22-I island payload retired for the D28-J tree",
     "development edition 109 lessons / 412+ questions",
     "3 Asia fields and 14 research sites",
     "Asia research sites collision free",
@@ -61,9 +61,9 @@
         },
         "rockReady": true,
         "gpuError": null,
-        "draws": 164,
-        "triangles": 113304,
-        "textured": 7
+        "draws": 131,
+        "triangles": 74782,
+        "textured": 15
       },
       "f": {
         "materials": {
@@ -78,8 +78,8 @@
         "autoScale": 1.5,
         "quality": "high",
         "zone": "forest",
-        "samples": 18,
-        "p95FrameMs": 133.30000000000018,
+        "samples": 17,
+        "p95FrameMs": 100,
         "renderer": "WebGL"
       },
       "err": 0
@@ -109,9 +109,9 @@
         },
         "rockReady": true,
         "gpuError": null,
-        "draws": 125,
-        "triangles": 39566,
-        "textured": 4
+        "draws": 145,
+        "triangles": 63259,
+        "textured": 30
       },
       "f": {
         "materials": {
@@ -126,8 +126,8 @@
         "autoScale": 1.5,
         "quality": "high",
         "zone": "mainland",
-        "samples": 1,
-        "p95FrameMs": 116.59999999999854,
+        "samples": 12,
+        "p95FrameMs": 133.39999999999964,
         "renderer": "WebGL"
       },
       "err": 0
@@ -157,9 +157,9 @@
         },
         "rockReady": true,
         "gpuError": null,
-        "draws": 223,
-        "triangles": 111205,
-        "textured": 1
+        "draws": 233,
+        "triangles": 119213,
+        "textured": 4
       },
       "f": {
         "materials": {
@@ -174,8 +174,8 @@
         "autoScale": 1.5,
         "quality": "high",
         "zone": "asia_east",
-        "samples": 4,
-        "p95FrameMs": 150,
+        "samples": 10,
+        "p95FrameMs": 83.40000000000146,
         "renderer": "WebGL"
       },
       "err": 0
@@ -205,9 +205,9 @@
         },
         "rockReady": true,
         "gpuError": null,
-        "draws": 200,
-        "triangles": 136817,
-        "textured": 8
+        "draws": 209,
+        "triangles": 101065,
+        "textured": 7
       },
       "f": {
         "materials": {
@@ -253,9 +253,9 @@
         },
         "rockReady": true,
         "gpuError": null,
-        "draws": 156,
-        "triangles": 15926,
-        "textured": 2
+        "draws": 159,
+        "triangles": 33466,
+        "textured": 5
       },
       "f": {
         "materials": {
@@ -270,8 +270,8 @@
         "autoScale": 1.5,
         "quality": "high",
         "zone": "asia_coast",
-        "samples": 0,
-        "p95FrameMs": null,
+        "samples": 1,
+        "p95FrameMs": 233.20000000000073,
         "renderer": "WebGL"
       },
       "err": 0
@@ -279,10 +279,10 @@
   ],
   "spread": {
     "forest": {
-      "n": 6,
+      "n": 68,
       "districts": 24,
-      "minD": 2.42,
-      "span": 139.7,
+      "minD": 3.31,
+      "span": 152,
       "extent": 160,
       "hit": 0,
       "kinds": [
@@ -293,10 +293,10 @@
       ]
     },
     "sea": {
-      "n": 19,
+      "n": 78,
       "districts": 24,
-      "minD": 2.09,
-      "span": 147,
+      "minD": 4.49,
+      "span": 152,
       "extent": 160,
       "hit": 0,
       "kinds": [
@@ -304,10 +304,10 @@
       ]
     },
     "town": {
-      "n": 8,
+      "n": 48,
       "districts": 24,
-      "minD": 4.47,
-      "span": 140.5,
+      "minD": 3.24,
+      "span": 151.3,
       "extent": 160,
       "hit": 0,
       "kinds": [
@@ -318,9 +318,9 @@
       ]
     },
     "beach": {
-      "n": 8,
+      "n": 20,
       "districts": 24,
-      "minD": 5,
+      "minD": 4.66,
       "span": 156.4,
       "extent": 160,
       "hit": 0,
@@ -332,10 +332,10 @@
       ]
     },
     "mainland": {
-      "n": 59,
+      "n": 159,
       "districts": 63,
-      "minD": 2.24,
-      "span": 238.8,
+      "minD": 3.79,
+      "span": 238,
       "extent": 240,
       "hit": 0,
       "kinds": [

@@ -129,7 +129,7 @@ def main():
                 p.wait_for_timeout(400)
             drawn = [k for k, v in r['d']['draws'].items() if v > 0]
             ck(f'{zone} draws selected models without a GL error', r['err'] == 0 and len(drawn) >= 1, (drawn[:6], r['err']))
-            ck(f'{zone} per-frame model budget respected', len(drawn) <= 6, len(drawn))
+            ck(f'{zone} per-frame model budget respected', len(drawn) <= 9, len(drawn))  # D29-C: 6 -> 9 bundles
             rows.append({'zone': zone, 'x': x, 'z': z, 'draws': r['g']['draws'], 'tri': r['g']['triangles'], 'models': r['d']['draws']})
         ck('model triangles never dominate the frame', all(r['tri'] < 200_000 for r in rows),
            [(r['zone'], r['tri']) for r in rows])

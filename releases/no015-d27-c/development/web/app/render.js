@@ -874,7 +874,30 @@ const D28F_SPEC = {
   staghorn:    {parts: ['staghorn'],    zones: ['sea', 'reef'],                 h: [.55, .95], floor: 'reef', near: 10, far: 22, max: 3, weight: 3},
   elkhorn:     {parts: ['elkhorn'],     zones: ['sea', 'reef'],                 h: [.55, 1.00], floor: 'reef', near: 10, far: 22, max: 3, weight: 3},
   tableCoral:  {parts: ['tableCoral'],  zones: ['sea', 'reef'],                 h: [.50, .90], floor: 'reef', near: 10, far: 22, max: 2, weight: 2},
-  anemone:     {parts: ['anemone'],     zones: ['sea', 'reef'],                 h: [.30, .55], floor: 'reef', near: 7, far: 15, max: 2, weight: 2, motion: 1}
+  anemone:     {parts: ['anemone'],     zones: ['sea', 'reef'],                 h: [.30, .55], floor: 'reef', near: 7,  far: 15, max: 2, weight: 2, motion: 1},
+  /* D29-C: 21 additional CC0 models. Sea entries use the reef/sand/swim floors; land
+     entries join the existing weighted land plan. Sizes stay inside the D29-B view ranges. */
+  stonefish:     {parts: ['stonefish'],     zones: ['sea', 'reef'],        h: [.32, .50], floor: 'reef', near: 8,  far: 16, max: 2, weight: 3},
+  lionfish:      {parts: ['lionfish'],      zones: ['sea', 'reef'],        h: [.45, .68], floor: 'swim', near: 9,  far: 18, max: 2, weight: 3, swim: .35},
+  blueRingOcto:  {parts: ['blueRingOcto'],  zones: ['sea', 'reef'],        h: [.16, .26], floor: 'reef', near: 6,  far: 12, max: 2, weight: 2, motion: 1},
+  coneShell:     {parts: ['coneShell'],     zones: ['sea', 'beach'],       h: [.10, .18], floor: 'sand', near: 5,  far: 10, max: 3, weight: 3},
+  stingray:      {parts: ['stingray'],      zones: ['sea'],                h: [.55, .85], floor: 'sand', near: 10, far: 20, max: 1, weight: 2, swim: .7},
+  seaKrait:      {parts: ['seaKrait'],      zones: ['sea', 'reef'],        h: [.85, 1.15], floor: 'swim', near: 10, far: 20, max: 1, weight: 2, swim: .8},
+  moonJelly:     {parts: ['moonJelly'],     zones: ['sea', 'reef'],        h: [.35, .60], floor: 'float', near: 9, far: 19, max: 2, weight: 2, alpha: .8, motion: 2},
+  porcupinefish: {parts: ['porcupinefish'], zones: ['sea', 'reef'],        h: [.35, .55], floor: 'swim', near: 8,  far: 16, max: 2, weight: 2, swim: .5},
+  morayEel:      {parts: ['morayEel'],      zones: ['sea', 'reef'],        h: [.45, .75], floor: 'reef', near: 8,  far: 16, max: 2, weight: 2, motion: 4},
+  seaFan:        {parts: ['seaFan'],        zones: ['sea', 'reef'],        h: [.35, .60], floor: 'reef', near: 10, far: 22, max: 2, weight: 2, motion: 1},
+  treeFern:      {parts: ['treeFern'],      zones: ['forest', 'asia_southeast'], h: [1.10, 1.70], floor: 'land', near: 10, far: 24, max: 2, weight: 2},
+  elephantEar:   {parts: ['elephantEar'],   zones: ['town'],                 h: [.55, .90], floor: 'land', near: 7, far: 16, max: 2, weight: 2},
+  lilyValley:    {parts: ['lilyValley'],    zones: ['forest', 'mainland', 'town'], h: [.22, .38], floor: 'land', near: 6, far: 13, max: 2, weight: 2},
+  foxglove:      {parts: ['foxglove'],      zones: ['mainland', 'town'],   h: [.50, .80], floor: 'land', near: 7, far: 15, max: 2, weight: 2},
+  flyAgaric:     {parts: ['flyAgaric'],     zones: ['forest', 'mainland'], h: [.18, .32], floor: 'land', near: 5, far: 11, max: 2, weight: 2},
+  oysterMushroom:{parts: ['oysterMushroom'],zones: ['forest'],              h: [.12, .22], floor: 'land', near: 5, far: 10, max: 2, weight: 2, deadwood: 3.4},
+  mossyBoulder:  {parts: ['mossyBoulder'],  zones: ['forest', 'town', 'beach'], h: [.35, .60], floor: 'land', near: 8, far: 18, max: 2, weight: 2},
+  blackWidow:    {parts: ['blackWidow'],    zones: ['forest', 'town'],     h: [.07, .12], floor: 'land', near: 4, far: 8,  max: 1, weight: 1},
+  giantHornet:   {parts: ['giantHornet'],   zones: ['forest', 'mainland', 'asia_east'], h: [.10, .16], floor: 'land', near: 5, far: 10, max: 1, weight: 1, motion: 6},
+  monarch:       {parts: ['monarch'],       zones: ['forest', 'town'],     h: [.10, .16], floor: 'land', near: 5, far: 10, max: 1, weight: 1, motion: 6},
+  kingCobra:     {parts: ['kingCobra'],     zones: ['asia_southeast', 'asia_east'], h: [.70, 1.00], floor: 'land', near: 8, far: 16, max: 1, weight: 2, motion: 7}
 };
 const D28F_LAND = ['forest', 'mainland', 'town', 'beach','asia_east','asia_southeast','asia_coast'];
 const D28F_SEA = ['sea', 'reef'];
@@ -882,7 +905,7 @@ const D28F_SEA = ['sea', 'reef'];
 function d28fReady() { return typeof scanData015D4 !== 'undefined' && !!scanData015D4[K28F('azalea')]; }
 function d28fLoad() {
   const s = document.createElement('script'); s.src = 'data/models28f.js'; s.async = false;
-  s.onload = () => { D28F_LOADED = Date.now(); bound = null; };
+  s.onload = () => { D28F_LOADED = Date.now(); bound = null; setTimeout(d29cLoad, 1400); };
   s.onerror = () => { if (++D28F_TRIES < 4) setTimeout(d28fLoad, 2600); };
   document.body.appendChild(s);
 }
@@ -910,6 +933,21 @@ function d28fWaitForQuiet() {
   }, 1200);
 }
 window.addEventListener('load', () => d28fWaitForQuiet());
+/* No.015-D29-C: second CC0 payload (21 models). Same lazy, quiet-moment loading, and it
+   only adds scenery bundles, so a missing file leaves the D29-B world unchanged. */
+let D29C_LOADED = 0, D29C_TRIES = 0;
+function d29cLoad() {
+  if (D29C_LOADED || !D28F_LOADED) return;
+  const s = document.createElement('script'); s.src = 'data/models29c.js'; s.async = false;
+  s.onload = () => { D29C_LOADED = Date.now(); bound = null; };
+  s.onerror = () => { if (++D29C_TRIES < 4) setTimeout(d29cLoad, 2600); };
+  document.body.appendChild(s);
+}
+window.d29cStatus = () => ({loaded: !!D29C_LOADED, tries: D29C_TRIES,
+  bundles: typeof scanData015D4 === 'undefined' ? 0 : Object.keys(scanData015D4).filter(k => k.startsWith('d28f-') && D29C_BUNDLES.includes(k.slice(5))).length,
+  draws: Object.fromEntries(Object.entries(d28fDraws).filter(([k]) => D29C_BUNDLES.includes(k))),
+  tris: Object.fromEntries(Object.entries(d28fTris).filter(([k]) => D29C_BUNDLES.includes(k)))});
+const D29C_BUNDLES = ['stonefish','lionfish','blueRingOcto','coneShell','stingray','seaKrait','kingCobra','giantHornet','blackWidow','lilyValley','foxglove','elephantEar','flyAgaric','moonJelly','porcupinefish','morayEel','seaFan','treeFern','oysterMushroom','mossyBoulder','monarch'];
 
 /* ---------- placement plans: deterministic, one per zone, cached ---------- */
 const d28fPlan = {};
@@ -996,6 +1034,31 @@ function planSea28F(zone) {
       list.push({bundle: 'urchin', x, z, h: s.h[0] + .08, a: rnd013(seed + 59) * 6.283, near: s.near, far: s.far, max: s.max, floor: 'sand', motion: 0, alpha: 1});
     }
   }
+  /* D29-C: reef life and sand residents around the existing obstacles. Each bundle is
+     distance-capped by D28F_SPEC.max, so density rises without an unbounded draw count. */
+  for (const o of obs) {
+    const seed = Math.round(o.x * 17 + o.z * 31);
+    const put = (key, r, ang, h, floor) => {
+      const s = D28F_SPEC[key], x = o.x + Math.cos(ang) * r, z = o.z + Math.sin(ang) * r;
+      list.push({bundle: key, x, z, h, a: ang + 1.2, near: s.near, far: s.far, max: s.max, floor,
+        motion: s.motion || 0, alpha: s.alpha || 1, swim: s.swim || 0, phase: (seed % 628) / 100});
+    };
+    put('seaFan', 4.6 + (seed % 3) * .5, seed * .23, .55 + (seed % 4) * .06, 'reef');
+    put('stonefish', 2.1, seed * .41 + 1.1, .36, 'reef');
+    put('blueRingOcto', 1.7, seed * .53, .2, 'reef');
+    put('lionfish', 3.4, seed * .37 + 2.4, .52, 'swim');
+    if (seed % 2) put('morayEel', 3.9, seed * .61 + .8, .58, 'reef');
+    if (seed % 3 === 0) put('coneShell', 1.9, seed * .71 + 2.0, .14, 'sand');
+  }
+  for (let ix = 0; ix < 9; ix++) for (let iz = 0; iz < 9; iz++) {
+    const seed = ix * 7331 + iz * 3571 + 29, E2 = fieldSizeD26(zone) - 4;
+    const x = Math.min(E2, 5 + ix * (E2 - 6) / 9 + rnd013(seed) * 3.5), z = Math.min(E2, 5 + iz * (E2 - 6) / 9 + rnd013(seed + 3) * 3.5);
+    const pick = (seed * 7 + zone.length) % 17;
+    if (pick === 0) list.push({bundle: 'stingray', x, z, h: .62, a: rnd013(seed) * 6.283, near: 10, far: 20, max: 1, floor: 'sand', motion: 0, alpha: 1, swim: .7, phase: rnd013(seed + 5) * 6.283});
+    else if (pick === 1) list.push({bundle: 'seaKrait', x, z, h: .95, a: rnd013(seed + 1) * 6.283, near: 10, far: 20, max: 1, floor: 'swim', motion: 0, alpha: 1, swim: .8, phase: rnd013(seed + 9) * 6.283});
+    else if (pick === 2) list.push({bundle: 'moonJelly', x, z, h: .42, a: rnd013(seed + 2) * 6.283, near: 9, far: 19, max: 2, floor: 'float', motion: 2, alpha: .8, phase: rnd013(seed + 11) * 6.283});
+    else if (pick === 3) list.push({bundle: 'porcupinefish', x, z, h: .42, a: rnd013(seed + 4) * 6.283, near: 8, far: 16, max: 2, floor: 'swim', motion: 0, alpha: 1, swim: .5, phase: rnd013(seed + 13) * 6.283});
+  }
   // keep every sea placement inside the playable field
   const lim = fieldSizeD26(zone) - 3;
   for (const p of list) { p.x = Math.max(3, Math.min(lim, p.x)); p.z = Math.max(3, Math.min(lim, p.z)); }
@@ -1016,7 +1079,7 @@ function d28fMipEligible28G(name,w,h){
  return (name.startsWith('d28f-')||name.startsWith('d28j-'))&&pot(w)&&pot(h);
 }
 const d28fPinned28G=new Set();
-function d28fCap(){return S.quality==='low'?0:S.quality==='high'?9:5}
+function d28fCap(){return S.quality==='low'?0:S.quality==='high'?14:8}
 function d28fLive28G(){return Object.keys(scans015D4).filter(k=>k.startsWith('d28f-'))}
 function d28fRelease28G(k){
  const v=scans015D4[k];if(!v)return;
@@ -1140,7 +1203,7 @@ function modelsD28F(zone,t){
  if(!gl||previewMode||!d28fReady())return;
  D28F_INITS=0;d28fPinned28G.clear();d28fTrim28G(d28fCap());
  if(S.quality==='low')return;
- const selected=d28fBuckets28G(plan28F(zone),zone,t).filter(([b])=>b!=='barracuda').slice(0,S.quality==='high'?6:4);
+ const selected=d28fBuckets28G(plan28F(zone),zone,t).filter(([b])=>b!=='barracuda').slice(0,S.quality==='high'?9:6);
  // Reserve nearby bundles in distance order before the opaque/translucent passes.
  for(const [bundle] of selected)d28fPrepare28G(bundle);
  for(const [bundle,items] of selected.filter(x=>(x[1][0].alpha||1)>=.99))drawBundle28F(bundle,items,t);

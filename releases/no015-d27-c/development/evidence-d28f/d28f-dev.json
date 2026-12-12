@@ -4,43 +4,46 @@
    "zone": "forest",
    "x": 8,
    "z": 6,
-   "draws": 311,
-   "tri": 166518,
+   "draws": 307,
+   "tri": 121576,
    "models": {
-    "azalea": 2,
-    "pineRoots": 1
+    "fernBush": 1,
+    "azalea": 1
    }
   },
   {
    "zone": "forest",
    "x": 30,
    "z": 10,
-   "draws": 143,
-   "tri": 74465,
+   "draws": 149,
+   "tri": 96383,
    "models": {
-    "pineRoots": 1,
-    "daffodil": 2
+    "mossyBoulder": 2,
+    "bolete": 1,
+    "fungusLog": 1
    }
   },
   {
    "zone": "town",
    "x": 7,
    "z": 5,
-   "draws": 253,
-   "tri": 23175,
+   "draws": 271,
+   "tri": 46654,
    "models": {
-    "azalea": 1,
-    "dieffenbachia": 1
+    "daffodil": 1,
+    "sago": 1,
+    "azalea": 1
    }
   },
   {
    "zone": "beach",
    "x": 3,
    "z": 3,
-   "draws": 191,
-   "tri": 23195,
+   "draws": 192,
+   "tri": 23795,
    "models": {
     "sago": 2,
+    "mossyBoulder": 1,
     "pineRoots": 1
    }
   },
@@ -48,12 +51,10 @@
    "zone": "sea",
    "x": 13.39787137637478,
    "z": 6.468698059628387,
-   "draws": 149,
-   "tri": 37782,
+   "draws": 145,
+   "tri": 30790,
    "models": {
-    "elkhorn": 2,
-    "tableCoral": 2,
-    "anemone": 2
+    "tableCoral": 2
    }
   }
  ],
@@ -62,24 +63,19 @@
   "tries": 0,
   "ready": true,
   "resident": [
-   "d28f-toadstool",
-   "d28f-fernBush",
-   "d28f-azalea",
-   "d28f-daffodil",
-   "d28f-pineRoots-a",
-   "d28f-pineRoots-b"
+   "d28f-fernBush"
   ],
   "plan": {
    "forest": 620
   },
   "draws": {
-   "azalea": 1
+   "fernBush": 1
   },
   "tris": {
-   "azalea": 3197
+   "fernBush": 2596
   },
   "evictions": 0,
-  "models": 25,
+  "models": 24,
   "lods": {
    "azalea": {
     "lods": [
@@ -246,25 +242,6 @@
      0.99865
     ],
     "bundle": "shiitake",
-    "lodTri": [
-     899,
-     0
-    ],
-    "groups": 1
-   },
-   "oyster": {
-    "lods": [
-     1,
-     0
-    ],
-    "alphaCut": 0,
-    "tri": 899,
-    "bspan": [
-     1,
-     0.84945,
-     0.96235
-    ],
-    "bundle": "oyster",
     "lodTri": [
      899,
      0
@@ -578,7 +555,7 @@
    "inside": true
   },
   "sea": {
-   "n": 218,
+   "n": 484,
    "free": true,
    "pools": 0,
    "inside": true
