@@ -21,7 +21,7 @@
 | `.github/workflows/ios-testflight.yml` | 手動実行の iOS ビルド / 署名 / TestFlight 内部送信 |
 | `NO011-STATUS.md` | No.011 の実装メモ |
 | `releases/no015-d27-c/` | 現行の本編（D27-C）。`japan/web`・`japan/ios`・`development/web` |
-| `quiz/` | QL-007 クイズラボ（863問・辞典50・模型28）。本編はまだ読み込まない（`quiz/INTEGRATION-NOTES.md`） |
+| `quiz/` | QL-007 クイズラボ（863問・辞典50・模型28）。本編へ組み込み済み（`patches/d27c-lab/`・`quiz/INTEGRATION-NOTES.md`） |
 | `research/world-w001/` | W-001 世界版研究データ（54教材候補・既存100ID対応表・公開判定試作） |
 | `assets/models/new-cc0/` | 新規受領CC0素材の軽量GLBと検品記録（本編未接続） |
 | `docs/NO015-D27C-INTEGRATION.md` | 2026-12-12 の統合内容・テスト結果・TestFlight 発火準備の状態 |

@@ -10,7 +10,11 @@
 
 ## 状態
 
-- **本編 `releases/no015-d27-c` はまだこのラボを読み込んでいない。** 統合（旧412問との重複排除・保存キー移行・段階取り込み・遅延読込）は別工程。
+- **本編 `releases/no015-d27-c` に組み込み済み（2026-12-12）。** 本編は `quiz-lab/` を開いた時にだけ遅延読込し、
+  ここ（`quiz/`）の成果物は書き換えていない。生成物は `patches/d27c-lab/build_lab_bank.py` が作る。
+  公開ビルドでは `release_blocked` の模型8点を除外し、それを使っていた5問は3D参照のみ外している
+  （`releases/no015-d27-c/japan/web/quiz-lab/models-manifest.json` に根拠を記録）。旧412問・HP/RP・既存セーブは無変更で、
+  学習履歴は独立キー `doku.quiz.lab.QL006` のまま。iOS は `QuizStore.swift`（`dokuQuizSave` ブリッジ）で永続化する。
 - 863問すべて `review: editorial_candidate`。専門家監修前で、生物同定・毒性・治療の判断には使えない。
 - 模型のうち高精細8点は `release_blocked: true`、素材5点は権利未確認。フラグはメタデータで、公開ビルドからの自動除外を保証しない。公開前に種同定と商用ライセンスの確認が要る。
 - 効果音ラボの32音は再配布禁止のため同梱していない。

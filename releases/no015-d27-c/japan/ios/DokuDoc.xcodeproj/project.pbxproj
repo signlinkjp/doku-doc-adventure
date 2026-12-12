@@ -7,7 +7,7 @@
   000000000000000000000001 = {isa = PBXProject; attributes = {LastSwiftUpdateCheck = 1600; LastUpgradeCheck = 1600; TargetAttributes = {000000000000000000000002 = {CreatedOnToolsVersion = 16.0;};};}; buildConfigurationList = 000000000000000000000020; compatibilityVersion = "Xcode 14.0"; developmentRegion = ja; hasScannedForEncodings = 0; knownRegions = (ja,en,Base); mainGroup = 000000000000000000000003; productRefGroup = 000000000000000000000005; projectDirPath = ""; projectRoot = ""; targets = (000000000000000000000002);};
   000000000000000000000002 = {isa = PBXNativeTarget; buildConfigurationList = 000000000000000000000021; buildPhases = (000000000000000000000010,000000000000000000000011,000000000000000000000012); buildRules = (); dependencies = (); name = DokuDoc; productName = DokuDoc; productReference = 000000000000000000000006; productType = "com.apple.product-type.application";};
   000000000000000000000003 = {isa = PBXGroup; children = (000000000000000000000004,000000000000000000000005); sourceTree = "<group>";};
-  000000000000000000000004 = {isa = PBXGroup; path = DokuDoc; sourceTree = "<group>"; children = (000000000000000000000007,000000000000000000000008,000000000000000000000009,00000000000000000000000A,00000000000000000000000B,00000000000000000000000C);};
+  000000000000000000000004 = {isa = PBXGroup; path = DokuDoc; sourceTree = "<group>"; children = (000000000000000000000007,000000000000000000000008,000000000000000000000009,00000000000000000000000A,00000000000000000000000B,00000000000000000000000C,000000000000000000000015);};
   000000000000000000000005 = {isa = PBXGroup; name = Products; sourceTree = "<group>"; children = (000000000000000000000006);};
   000000000000000000000006 = {isa = PBXFileReference; explicitFileType = wrapper.application; path = DokuDoc.app; sourceTree = BUILT_PRODUCTS_DIR;};
   000000000000000000000007 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>";};
@@ -16,10 +16,12 @@
   00000000000000000000000A = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>";};
   00000000000000000000000B = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>";};
   00000000000000000000000C = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>";};
+  000000000000000000000015 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizStore.swift; sourceTree = "<group>";};
   00000000000000000000000D = {isa = PBXBuildFile; fileRef = 000000000000000000000007;};
   00000000000000000000000E = {isa = PBXBuildFile; fileRef = 000000000000000000000008;};
+  000000000000000000000016 = {isa = PBXBuildFile; fileRef = 000000000000000000000015;};
   00000000000000000000000F = {isa = PBXBuildFile; fileRef = 000000000000000000000009;};
-  000000000000000000000010 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (00000000000000000000000D,00000000000000000000000E); runOnlyForDeploymentPostprocessing = 0;};
+  000000000000000000000010 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (00000000000000000000000D,00000000000000000000000E,000000000000000000000016); runOnlyForDeploymentPostprocessing = 0;};
   000000000000000000000011 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
   000000000000000000000012 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (00000000000000000000000F,000000000000000000000013,000000000000000000000014); runOnlyForDeploymentPostprocessing = 0;};
   000000000000000000000013 = {isa = PBXBuildFile; fileRef = 00000000000000000000000A;};

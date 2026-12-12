@@ -18,3 +18,15 @@ No.005-A の41候補を維持。直接URL8件のHEAD再試行は全件DNSエラ�
 
 ## 次工程
 ネット接続環境で公式配布元を優先して取得。24件のキューは補助経路。ASSET-PROVENANCE.json, ASSET-QA.json の形式で個別確認。海中素材と実物生物を優先。No.006のゲーム本体へは審査済み素材だけを取り込む。
+
+## QL-007 クイズラボの3D観察モデル（2026-12-12 追加）
+
+`Web/quiz-lab/models.js` に埋め込んだ20点は、`quiz/doku-doc-cc0-assets/` の Kenney Nature Kit と
+Quaternius（Creatures / Fish）由来の CC0 メッシュを頂点・面に変換したもの。`quiz-lab/models-manifest.json` に
+1点ずつ `source_path`・sha256・ライセンスを記録し、ビルド時に全件の一致を確認しています（実行時に GLB は読みません）。
+CC0 の原文は `quiz/licenses/`（`CC0-1.0-legalcode.txt`・`kenney-nature-kit-License.txt`・`quaternius-license.txt`）。
+
+`release_blocked: true` だった8点（`wild_octo` / `wild_lion` / `wild_seasnake` / `wild_cone` / `wild_jelly` /
+`wild_jp_lilyvalley` / `wild_jp_digitalis` / `wild_puffer`）は D27-C `data/wild.js` 由来で商用条件が未確認のため、
+**公開ビルドには含めていません**。それらを使っていた5問（`QL6-0044`〜`QL6-0048`）は3D観察の参照のみ外しています。
+模型は模式表示で、種同定・食用判定・治療判断には使用できません。

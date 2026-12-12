@@ -24,4 +24,19 @@ for (name,invalid) in [("foreign edition",data("""
 }
 try data("invalid").write(to:url);check("corrupt snapshot ignored",store.read()==nil)
 try store.write(first);check("recover corrupt snapshot",store.read()==first)
-try FileManager.default.removeItem(at:url.deletingLastPathComponent());print("\(count) checks passed")
+
+// ---- quiz-lab store (QL-007): a separate file, its own key namespace ----
+let qurl = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString).appendingPathComponent("quiz-v1.json")
+let qstore = QuizStore(url: qurl)
+let q1 = data("{\"version\":1,\"items\":{\"doku.quiz.lab.QL006\":\"{\\\"QL-1-001\\\":{\\\"attempts\\\":1,\\\"correct\\\":1,\\\"unassisted\\\":1}}\"}}")
+check("quiz store starts empty", qstore.read() == nil)
+try qstore.write(q1); check("quiz store writes and reads", qstore.read() == q1)
+check("quiz store restores in a new instance", QuizStore(url: qurl).read() == q1)
+check("quiz store leaves the game save untouched", store.read() == first)
+for (name, invalid) in [("game-save shaped payload", data("{\"version\":1,\"edition\":\"japan\",\"zone\":\"forest\",\"observed\":[],\"master\":[],\"stock\":{},\"avatar\":{}}")), ("foreign key", data("{\"version\":1,\"items\":{\"poison-world-001\":\"{}\"}}")), ("non-object history", data("{\"version\":1,\"items\":{\"doku.quiz.lab.QL006\":\"[1,2]\"}}")), ("unsupported version", data("{\"version\":2,\"items\":{}}")), ("oversized", Data(repeating: 32,count:QuizStore.maxBytes+1))] {
+ var rejected = false; do { try qstore.write(invalid) } catch { rejected = true }
+ check("reject quiz \(name)", rejected); check("quiz keeps last good after \(name)", qstore.read() == q1)
+}
+try FileManager.default.removeItem(at:url.deletingLastPathComponent())
+try? FileManager.default.removeItem(at:qurl.deletingLastPathComponent())
+print("\(count) checks passed")

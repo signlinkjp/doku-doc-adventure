@@ -1,0 +1,258 @@
+{
+ "source": "quiz/quiz-bank.json (QL-007)",
+ "rule": "meshes with release_blocked=true are excluded from public builds",
+ "shipped": [
+  {
+   "id": "spider",
+   "source_path": "doku-doc-cc0-assets/models/quaternius-creatures/spider.glb",
+   "sha256": "d759e35f6cf5adc7eb7e3f70135cd2a808787fc36337a523015592ba840ccd6d",
+   "license": "CC0 (provided asset pack)",
+   "triangles": 2712,
+   "detail_mesh": false,
+   "note": "generic untextured mesh; no species identification"
+  },
+  {
+   "id": "frog",
+   "source_path": "doku-doc-cc0-assets/models/quaternius-creatures/frog.glb",
+   "sha256": "92dc96c90e7228676f8c43dc7711ba5ed5505029ebb2f6d4ad198d9e35bdbfe0",
+   "license": "CC0 (provided asset pack)",
+   "triangles": 4920,
+   "detail_mesh": false,
+   "note": "generic untextured mesh; no species identification"
+  },
+  {
+   "id": "snake",
+   "source_path": "doku-doc-cc0-assets/models/quaternius-creatures/snake.glb",
+   "sha256": "70b4af1088dec939e167b07c0a5e69992a4851beac8bd24a9da1189b65ae101c",
+   "license": "CC0 (provided asset pack)",
+   "triangles": 1618,
+   "detail_mesh": false,
+   "note": "generic untextured mesh; no species identification"
+  },
+  {
+   "id": "fish",
+   "source_path": "doku-doc-cc0-assets/models/quaternius-fish/fish1.glb",
+   "sha256": "6c01a04418373f35f5b170c75f65ad947fb8bd6e4ca63791e65ccbf687425fd6",
+   "license": "CC0 (provided asset pack)",
+   "triangles": 544,
+   "detail_mesh": false,
+   "note": "generic untextured mesh; no species identification"
+  },
+  {
+   "id": "mushroom",
+   "source_path": "doku-doc-cc0-assets/models/kenney-nature-kit/mushroom_redTall.glb",
+   "sha256": "d982f6c5dce9ca870132448034eced9e84573aeed87e9158e18a3a033124f810",
+   "license": "CC0 (provided asset pack)",
+   "triangles": 48,
+   "detail_mesh": false,
+   "note": "generic untextured mesh; no species identification"
+  },
+  {
+   "id": "stump",
+   "source_path": "doku-doc-cc0-assets/models/kenney-nature-kit/stump_old.glb",
+   "sha256": "4c2d2da34804c1662c6a776a9d60fe4449e6f6fdd50914bfec7d5cca3e9ceddb",
+   "license": "CC0 (provided asset pack)",
+   "triangles": 120,
+   "detail_mesh": false,
+   "note": "generic untextured mesh; no species identification"
+  },
+  {
+   "id": "ray",
+   "source_path": "doku-doc-cc0-assets/models/quaternius-fish/manta-ray.glb",
+   "sha256": "995d47ac21695a82cb9d29418dfba958e7bb97f15f92ae52e4bb2f7525c5ca4a",
+   "license": "CC0 (provided asset pack)",
+   "triangles": 696,
+   "detail_mesh": false,
+   "note": "一般模式模型、種の同定不可"
+  },
+  {
+   "id": "shark",
+   "source_path": "doku-doc-cc0-assets/models/quaternius-fish/shark.glb",
+   "sha256": "2a140790acb61f0f29c10850442d83ed16ca4150c929353914b5f5ba43a93dd6",
+   "license": "CC0 (provided asset pack)",
+   "triangles": 644,
+   "detail_mesh": false,
+   "note": "一般模式模型、種の同定不可"
+  },
+  {
+   "id": "fish2",
+   "source_path": "doku-doc-cc0-assets/models/quaternius-fish/fish2.glb",
+   "sha256": "5dd67bb7a85ce77607cbe2af0c8416111bb954794bb33388fd798fda0f7351b6",
+   "license": "CC0 (provided asset pack)",
+   "triangles": 502,
+   "detail_mesh": false,
+   "note": "一般模式模型、種の同定不可"
+  },
+  {
+   "id": "fish3",
+   "source_path": "doku-doc-cc0-assets/models/quaternius-fish/fish3.glb",
+   "sha256": "baf1a8f344376ce82cbe0ca51805824252945f23d1dc5c2790babf8e802071d6",
+   "license": "CC0 (provided asset pack)",
+   "triangles": 686,
+   "detail_mesh": false,
+   "note": "一般模式模型、種の同定不可"
+  },
+  {
+   "id": "log",
+   "source_path": "doku-doc-cc0-assets/models/kenney-nature-kit/log_large.glb",
+   "sha256": "e7a92369062d491e5a31a163d390e07db04ee573605bbfa84c00660d18896b4c",
+   "license": "CC0 (provided asset pack)",
+   "triangles": 96,
+   "detail_mesh": false,
+   "note": "一般模式模型、種の同定不可"
+  },
+  {
+   "id": "pine",
+   "source_path": "doku-doc-cc0-assets/models/kenney-nature-kit/tree_pineTallA.glb",
+   "sha256": "e0a56eb196d8a64ba86c7304d607136e17e6f9ad748dffcf86bd53b18b91b196",
+   "license": "CC0 (provided asset pack)",
+   "triangles": 78,
+   "detail_mesh": false,
+   "note": "一般模式模型、種の同定不可"
+  },
+  {
+   "id": "oak",
+   "source_path": "doku-doc-cc0-assets/models/kenney-nature-kit/tree_oak.glb",
+   "sha256": "d7fd8773674928c50c11b66d12c636d49bdcc15a8b1c7fbb98e6f63a3439a3f3",
+   "license": "CC0 (provided asset pack)",
+   "triangles": 196,
+   "detail_mesh": false,
+   "note": "一般模式模型、種の同定不可"
+  },
+  {
+   "id": "river",
+   "source_path": "doku-doc-cc0-assets/models/kenney-nature-kit/ground_riverBend.glb",
+   "sha256": "26bc9c6cc1a9f6c0e9e6a430a92b655e53150dd6dea0085e76a3828d0fd92f86",
+   "license": "CC0 (provided asset pack)",
+   "triangles": 54,
+   "detail_mesh": false,
+   "note": "一般模式模型、種の同定不可"
+  },
+  {
+   "id": "lily",
+   "source_path": "doku-doc-cc0-assets/models/kenney-nature-kit/lily_large.glb",
+   "sha256": "c8f7080df0ae3166e9d33f523b66360c2ac7556dff36cc9c8ee78b6a676c7db2",
+   "license": "CC0 (provided asset pack)",
+   "triangles": 86,
+   "detail_mesh": false,
+   "note": "一般模式模型、種の同定不可"
+  },
+  {
+   "id": "moss",
+   "source_path": "doku-doc-cc0-assets/models/kenney-nature-kit/hanging_moss.glb",
+   "sha256": "2124c2d038054f1ea89d470a6095d35c2fbdb2674916db93400ea6ed5f499cb0",
+   "license": "CC0 (provided asset pack)",
+   "triangles": 52,
+   "detail_mesh": false,
+   "note": "一般模式模型、種の同定不可"
+  },
+  {
+   "id": "mushgroup",
+   "source_path": "doku-doc-cc0-assets/models/kenney-nature-kit/mushroom_tanGroup.glb",
+   "sha256": "2dc979485f164d7dce34329096271f44e0c9ea329c104251d94bcfbc8f8fe05e",
+   "license": "CC0 (provided asset pack)",
+   "triangles": 144,
+   "detail_mesh": false,
+   "note": "一般模式模型、種の同定不可"
+  },
+  {
+   "id": "rock",
+   "source_path": "doku-doc-cc0-assets/models/kenney-nature-kit/rock_largeA.glb",
+   "sha256": "6dd15390fd96501dcd1454765a17ba61dbbd8d47705dfe5149c8dd92b353ce25",
+   "license": "CC0 (provided asset pack)",
+   "triangles": 80,
+   "detail_mesh": false,
+   "note": "一般模式模型、種の同定不可"
+  },
+  {
+   "id": "coral_scan",
+   "source_path": "assets-ql004/brain-coral-specimen.glb",
+   "sha256": "7acbff48fdfb41c72b647741e9de46620f00d2f8fb977a3506f5cb49a0dd47ea",
+   "license": "CC0 on source page; supplied file provenance not independently hash-matched to download",
+   "triangles": 5986,
+   "detail_mesh": true,
+   "note": "実物スキャン由来の観察形状。簡略化・単色描画。種・安全性の断定不可。"
+  },
+  {
+   "id": "log_scan",
+   "source_path": "assets-ql004/dead_tree_trunk_1k.gltf.zip",
+   "sha256": "e3d282856f1edfde321ff7d6d956e27f627c85450e2fc61f36569b01f2af0330",
+   "license": "CC0 on source page; supplied file provenance not independently hash-matched to download",
+   "triangles": 6000,
+   "detail_mesh": true,
+   "note": "実物スキャン由来の観察形状。簡略化・単色描画。種・安全性の断定不可。"
+  }
+ ],
+ "excluded": [
+  {
+   "id": "wild_cone",
+   "reason": "release_blocked",
+   "source_path": "D27-C/data/wild.js#cone",
+   "license": "not embedded; user supplied, prior listing CC0, verify before release"
+  },
+  {
+   "id": "wild_jelly",
+   "reason": "release_blocked",
+   "source_path": "D27-C/data/wild.js#jelly",
+   "license": "not embedded; user supplied, prior listing CC0, verify before release"
+  },
+  {
+   "id": "wild_jp_digitalis",
+   "reason": "release_blocked",
+   "source_path": "D27-C/data/wild.js#jp_digitalis",
+   "license": "not embedded; user supplied, prior listing CC0, verify before release"
+  },
+  {
+   "id": "wild_jp_lilyvalley",
+   "reason": "release_blocked",
+   "source_path": "D27-C/data/wild.js#jp_lilyvalley",
+   "license": "not embedded; user supplied, prior listing CC0, verify before release"
+  },
+  {
+   "id": "wild_lion",
+   "reason": "release_blocked",
+   "source_path": "D27-C/data/wild.js#lion",
+   "license": "not embedded; user supplied, prior listing CC0, verify before release"
+  },
+  {
+   "id": "wild_octo",
+   "reason": "release_blocked",
+   "source_path": "D27-C/data/wild.js#octo",
+   "license": "not embedded; user supplied, prior listing CC0, verify before release"
+  },
+  {
+   "id": "wild_puffer",
+   "reason": "release_blocked",
+   "source_path": "D27-C/data/wild.js#puffer",
+   "license": "not embedded; user supplied, prior listing CC0, verify before release"
+  },
+  {
+   "id": "wild_seasnake",
+   "reason": "release_blocked",
+   "source_path": "D27-C/data/wild.js#seasnake",
+   "license": "not embedded; user supplied, prior listing CC0, verify before release"
+  }
+ ],
+ "questions_without_model": [
+  {
+   "id": "QL6-0044",
+   "dropped_model": "wild_lion"
+  },
+  {
+   "id": "QL6-0045",
+   "dropped_model": "wild_seasnake"
+  },
+  {
+   "id": "QL6-0046",
+   "dropped_model": "wild_cone"
+  },
+  {
+   "id": "QL6-0047",
+   "dropped_model": "wild_jp_lilyvalley"
+  },
+  {
+   "id": "QL6-0048",
+   "dropped_model": "wild_jp_digitalis"
+  }
+ ]
+}

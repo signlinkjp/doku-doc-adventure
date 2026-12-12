@@ -23,6 +23,7 @@ final class GameViewController: UIViewController, WKNavigationDelegate, WKUIDele
     private var web: WKWebView!
     private var gameURL: URL?
     private var saveStore: SaveStore?
+    private var quizStore: QuizStore?
     private var warned = false
     override var supportedInterfaceOrientations: UIInterfaceOrientationMask { UIDevice.current.userInterfaceIdiom == .pad ? .all : [.landscapeLeft, .landscapeRight, .portrait] }
     override var preferredInterfaceOrientationForPresentation: UIInterfaceOrientation { .landscapeRight }
@@ -35,6 +36,7 @@ final class GameViewController: UIViewController, WKNavigationDelegate, WKUIDele
         view.backgroundColor = UIColor(red: 22/255, green: 40/255, blue: 45/255, alpha: 1)
         if let dir = try? FileManager.default.url(for: .applicationSupportDirectory, in: .userDomainMask, appropriateFor: nil, create: true) {
             saveStore = SaveStore(url: dir.appendingPathComponent("DokuDocJapan/save-v1.json"))
+            quizStore = QuizStore(url: dir.appendingPathComponent("DokuDocJapan/quiz-v1.json"))
         }
         guard let url = Bundle.main.url(forResource: "index", withExtension: "html", subdirectory: "Web") else {
             showFailure(); return
@@ -44,6 +46,7 @@ final class GameViewController: UIViewController, WKNavigationDelegate, WKUIDele
         config.websiteDataStore = .default()
         config.allowsInlineMediaPlayback = true
         config.userContentController.add(self, name: "dokuSave")
+        config.userContentController.add(self, name: "dokuQuizSave")
         web = WKWebView(frame: .zero, configuration: config)
         web.navigationDelegate = self
         web.uiDelegate = self
@@ -76,14 +79,27 @@ final class GameViewController: UIViewController, WKNavigationDelegate, WKUIDele
             let script = "window.__dokuNativeSnapshot=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob('\(encoded)'),c=>c.charCodeAt(0))));"
             uc.addUserScript(WKUserScript(source: script, injectionTime: .atDocumentStart, forMainFrameOnly: true))
         }
+        if let quiz = quizStore?.read() {
+            let encoded = quiz.base64EncodedString()
+            let script = "window.__dokuQuizNative=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob('\(encoded)'),c=>c.charCodeAt(0))));"
+            uc.addUserScript(WKUserScript(source: script, injectionTime: .atDocumentStart, forMainFrameOnly: true))
+        }
         web.loadFileURL(url, allowingReadAccessTo: url.deletingLastPathComponent())
     }
     func suspendGame() { web?.evaluateJavaScript("window.dokuSuspend?.()", completionHandler: nil) }
     func userContentController(_ userContentController: WKUserContentController, didReceive message: WKScriptMessage) {
-        guard message.name == "dokuSave", message.frameInfo.isMainFrame,
+        // Two independent local stores: the game save and the quiz-lab progress (QL-007).
+        guard message.name == "dokuSave" || message.name == "dokuQuizSave", message.frameInfo.isMainFrame,
               message.frameInfo.request.url?.standardizedFileURL == gameURL,
               let value = message.body as? String else { return }
         var ok = false
+        if message.name == "dokuQuizSave" {
+            if let store = quizStore {
+                do { try store.write(Data(value.utf8)); ok = true } catch { ok = false }
+            }
+            web.evaluateJavaScript("window.dokuQuizSaveResult?.(\(ok ? "true" : "false"))", completionHandler: nil)
+            return
+        }
         if let store = saveStore {
             do { try store.write(Data(value.utf8)); ok = true } catch { ok = false }
         }
