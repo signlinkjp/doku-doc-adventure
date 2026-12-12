@@ -89,3 +89,14 @@ D27-C を TestFlight に載せるには、次のいずれかが要る。
 - W-001 の54候補は学名・分布・医療情報・素材権利の確認前。`release-gate.mjs` は本編・CIに未接続（全候補を fail-closed で止める試作）。
 - 軽量GLBは iPhone 実機の FPS・メモリ・発熱未測定、本編の3体キャッシュへの搭載も未着手。
 - TestFlight: 既存ワークフローは D27-C を対象にしていないため、発火しても D27-C は載らない（上の §4「TestFlight 発火準備の状態」を参照）。
+
+## 6. TestFlight ワークフロー更新案（2026-12-12・準備完了／未適用）
+
+- `.github/workflows/ios-testflight.yml` は今も No.011 世代（リポジトリ直下 `ios/`・`web/` の1枚 `index.html`）専用で、D27-C は載らない。これを置き換える完成版を **`docs/ios-testflight.yml`** に用意した（D24-B の動く設定 = manual 署名 + `testFlightInternalTestingOnly` + `manageAppVersionAndBuildNumber=False` をベース）。
+  - 対象: `releases/no015-d27-c/japan/ios/DokuDoc.xcodeproj`（共有 scheme `DokuDoc`、`DokuDoc/Web` はフォルダ参照）
+  - テスト（Secrets 不要・ubuntu）: `preflight_d9.py`（`japan/web` と `japan/ios/DokuDoc/Web` の全ファイル一致）、`test_d26.py` / `test_d27b.py` / `test_d27c.py`、`test_quizlab_d27c.py`、`quiz/test-ql007.cjs`（887）
+  - 版数: 既定 **0.16.0 / Build 4**。プロジェクト値（0.15.0 / 3）は書き換えず `xcodebuild` の引数で上書きし、`build_number` がプロジェクト値 3 より大きいことを検証する（入力で明示も可）
+  - 署名: `signing=none`（既定・Secrets 不要）/ `manual` / `automatic`、`upload=yes` で TestFlight **内部テストのみ**（App Store 提出なし）
+- ASC 実測（2026-12-12 14:15 JST・read-only API）: App `6844602332` のビルドは **1 / 2 / 3** の3件、最新 **Build 3 = 0.15.0 `VALID`**。App Store バージョンは `1.0 PREPARE_FOR_SUBMISSION`（未提出）。
+- 適用方法: GitHub で `.github/workflows/ios-testflight.yml` を開き、`docs/ios-testflight.yml` の全文で置き換える（この環境の資格情報でワークフローを直接書き換えるのは指示により行っていない）。
+- 予定する順序: `signing=none` で D27-C の archive が macOS 上で通ることを1回確認 → `signing=manual, upload=no` でIPA検証 → `signing=manual, upload=yes`（Build 4）。
