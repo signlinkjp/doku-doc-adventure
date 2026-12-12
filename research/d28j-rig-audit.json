@@ -1,0 +1,29 @@
+{
+  "file": "E-073_barracuda-rigged-research.glb",
+  "source": "DOKU-DOC-D28E-free3d/models-512/E-073_great-barracuda-512.glb",
+  "source_sha256": "df8e23515154de90cb09a3b81fe9f6341d3c3d87cfbbbc4b6f464ec02933ea9d",
+  "output_sha256": "e46b3abebdae0a759e4ff3961696f36acc60e11bbf0551e243845599ccf597ce",
+  "vertices": 14114,
+  "triangles": 18762,
+  "bones": 5,
+  "animated_bones": 4,
+  "keyframes_per_track": 49,
+  "duration_seconds": 2,
+  "max_displacement_source_units": 0.17929145930216664,
+  "max_head_displacement": 0.0,
+  "checks": {
+    "source positions byte-identical": true,
+    "source indices unchanged": true,
+    "all weights finite normalized and nonnegative": true,
+    "joint indices within skeleton": true,
+    "head remains rigid": true,
+    "all original texture image bufferViews unchanged": true,
+    "inverse bind matrices cancel rest translations": true,
+    "animation quaternions normalized and loop closed": true,
+    "49 keyframes each": true,
+    "five joints and four animated joints": true,
+    "sampled skinning produces bounded movement": true,
+    "head fixed across 49 sampled frames": true
+  },
+  "status": "internal numerical research, no rendered or native validation, no species or rights certification"
+}

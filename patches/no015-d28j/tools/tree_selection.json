@@ -1,0 +1,24 @@
+[
+ {
+  "key": "islandTree",
+  "jp": "島の高精細樹木（海岸広葉樹）",
+  "file": "E-037_island_tree_01-512.glb",
+  "lod0": 16000,
+  "lod1": 5200,
+  "leaf": 512,
+  "tex": 256,
+  "aux": 192,
+  "leaf_scale": 1.35
+ },
+ {
+  "key": "jacaranda",
+  "jp": "ジャカランダ",
+  "file": "E-039_jacaranda_tree-512.glb",
+  "lod0": 22000,
+  "lod1": 7000,
+  "leaf": 512,
+  "tex": 256,
+  "aux": 192,
+  "leaf_scale": 4.2
+ }
+]
