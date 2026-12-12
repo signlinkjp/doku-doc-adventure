@@ -84,6 +84,17 @@ def main():
         ck('habitat note text shows the label and the fictional caveat',
            ev('(()=>{const e=entries.find(e=>e.id==="habu");return habitatNote27C(e).includes("生息環境")&&habitatNote27C(e).includes("架空")})()'))
         ck('exhibits stay exhibits', ev('entries.filter(e=>e.habitatD27&&e.habitatD27.mode==="exhibit").length===24'))
+        ck('D28-B town sightings exist without expanding the curriculum',
+           ev('townSightingsD28.length>=30&&new Set(townSightingsD28.map(e=>e.id)).size>=5&&entries.every(e=>!e.sightingD28)'))
+        ck('D28-B town sightings clear of colliders and match habitat',
+           ev('townSightingsD28.every(e=>clearAtD26(e.zone,e.x,e.z)&&e.habitatD27.habitats.some(h=>habitatAt27C(e.zone,e.x,e.z).has(h)))'))
+        ck('D28-B original quiz questions are used for repeated sightings',
+           ev('townSightingsD28.every(e=>JSON.stringify(questionsD12(e))===JSON.stringify(questionsD12(e.curriculumEntryD28)))'))
+        ck('D28-B town entry has a nearby wildlife sighting',
+           ev('townSightingsD28.some(e=>Math.hypot(e.x-5,e.z-5)<8)'))
+        ck('D28-B town observation guides remain available after collection',
+           ev('(()=>{const old={zone:S.zone,x:S.x,z:S.z,observed:S.observed};try{S.zone="town";S.x=75;S.z=75;S.observed=zoneEntriesD26("town").map(e=>e.id);return exploreHint27().includes(locale()==="ja"?"再観察":"Revisit")}finally{Object.assign(S,old)}})()'))
+
         if MODE != 'japan':
             ck('all 100 Japan lessons carry their habitat record in the dev build too',
                ev('Object.keys(HAB27).every(id=>{const e=entries.find(x=>x.id===id);return !!e&&!!e.habitatD27})'))
