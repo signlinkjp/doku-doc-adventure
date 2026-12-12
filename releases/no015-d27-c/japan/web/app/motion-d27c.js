@@ -40,8 +40,8 @@ function motionV27C(e,t){
  const cls=e.habitatD27?.mode==='exhibit'?'still':MCLASS27C[e.id]||'plant',p=MOT27C[cls],tt=t*.001,ph=e.x*.7+e.z*.3;
  const near=Math.hypot(e.x-S.x,e.z-S.z)<2.4;
  const d=Math.hypot(e.x-S.x,e.z-S.z),k=e.sightingD28?1+.25*Math.max(0,1-d/2.4):near?1.85:1;
- const yaw=p.yaw*Math.sin(tt*p.fy*6.283+ph)*k;
- const bob=p.bob*Math.sin(tt*p.fb*6.283+ph*1.7)*k;
+ const gait=gaitD28E(e,t), yaw=p.yaw*Math.sin(tt*p.fy*6.283+ph)*k*(.55+.45*gait.activity);
+ const bob=p.bob*Math.sin(tt*p.fb*6.283+ph*1.7)*k*(.35+.65*gait.activity);
  let s=1+p.s*Math.sin(tt*p.fb*3.1+ph);
  if(e.id==='puffer')s=near?1.12:1+.02*Math.sin(tt*.9);
  return {yaw,bob,s,ca:Math.cos(yaw),sa:Math.sin(yaw)};
@@ -85,11 +85,13 @@ function advanceWildlifeD28D(t){
   if(!roamStatesD28D.has(e)&&routeBuilds++>=1)continue;
   const s=roamStateD28D(e);if(!s)continue;
   if(s.rest>0){s.rest=Math.max(0,s.rest-dt);continue;}
-  const next=Math.max(0,Math.min(1,s.progress+s.dir*s.speed*dt/Math.hypot(s.dx,s.dz)));
+  const length=Math.hypot(s.dx,s.dz), edge=s.dir>0?1-s.progress:s.progress;
+  const ease=Math.max(.28,Math.min(1,edge*5+.28,(1-edge)*5+.28));
+  const next=Math.max(0,Math.min(1,s.progress+s.dir*s.speed*dt*ease/length));
   const x=s.x+s.dx*next,z=s.z+s.dz*next;
   if(Math.hypot(x-S.x,z-S.z)<3.2)continue;
   if(!clearAtD26(e.zone,x,z)){s.dir*=-1;s.rest=1.2;continue;}
-  s.progress=next;e.x=x;e.z=z;
+  s.progress=next;e.x=x;e.z=z;s.lastMove=t;
   if(next===0||next===1){s.dir*=-1;s.rest=1.2;}
  }
 }
@@ -104,4 +106,12 @@ function sightingMarkerD28D(e,t){
  const mastered=S.master.includes(e.id),seen=S.observed.includes(e.id),d=Math.hypot(e.x-S.x,e.z-S.z);
  const pulse=!mastered&&!seen&&e.habitatD27?.mode==='wild'&&d<=6;
  return {size:pulse?.22+.045*(1+Math.sin(t*.004)): .22,color:mastered?'#a9e66d':e.habitatD27?.mode==='exhibit'?'#8fd0e8':seen?'#b2cbc3':'#ffe49a'};
+}
+
+/* D28-E: visual gait linked to motion, not new physics or rewards. */
+function gaitD28E(e,t){
+ const s=roamStatesD28D.get(e), stationary=e.habitatD27?.mode==='exhibit';
+ const active=!stationary&&(!e.sightingD28||(s&&s.rest<=0&&Number.isFinite(s.lastMove)&&t>=s.lastMove&&t-s.lastMove<180));
+ const phase=t*.001*6.2831853*2.1+(d26Hash(e.sightingIdD28||e.id)%100)/16;
+ return {activity:active?1:0,phase,step:i=>Math.sin(phase+i*Math.PI)* (active?1:.12)};
 }
