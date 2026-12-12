@@ -6,7 +6,7 @@ const canvas=$('world3d');let gl=null,enabled=true,yaw=Math.PI/4,depth=0,drag=nu
 let soft=null;try{if(!gl)soft=canvas.getContext('2d')}catch{};window.renderDiagnosticsH=()=>({renderer:gl?'WebGL':soft?'Canvas':'none',lost:!!(gl&&gl.isContextLost()),maxTextureSize:gl?gl.getParameter(gl.MAX_TEXTURE_SIZE):null,textureUnits:gl?gl.getParameter(gl.MAX_TEXTURE_IMAGE_UNITS):null,forest:typeof forestMaterialStatus22==='function'?forestMaterialStatus22():null});window.resetDepth=()=>{depth=0;Ocean.reset()};window.getDepth=()=>Ocean.status().target;window.getOceanState=()=>Ocean.status();window.getCameraYaw=()=>yaw;window.hasWebGL=()=>!!gl;window.has3D=()=>!!(gl||soft);window.is3DActive=()=>enabled&&!!(gl||soft);
 $('dive').onclick=()=>{if(isSea(S.zone)){Ocean.command(.55);say('潜水中（ゲーム内）')}};$('surface').onclick=()=>{if(isSea(S.zone)){Ocean.command(-.55);say(Ocean.status().target?'浮上中':'浅瀬に浮上（ゲーム内）')}};
 $('turnL').onclick=()=>yaw-=Math.PI/6;$('turnR').onclick=()=>yaw+=Math.PI/6;
-$('view').onclick=()=>{if(!gl&&!soft){say('3D描画が利用できません。2D探索を継続します。');return}enabled=!enabled;canvas.style.display=enabled?'block':'none';say(enabled?'3D探索':'2D探索')};
+$('view').hidden=true;$('view').disabled=true; // Retain automatic fallback for GPU failure, no manual switch.
 window.cancelCameraDrag=()=>{const p=dragPointer;dragPointer=null;drag=null;if(p!==null&&canvas.hasPointerCapture(p))canvas.releasePointerCapture(p)};
 canvas.onpointerdown=e=>{if(busy||!$('quickMenu').hidden||dragPointer!==null)return;dragPointer=e.pointerId;drag=e.clientX;canvas.setPointerCapture(e.pointerId)};canvas.onpointermove=e=>{if(drag!==null&&e.pointerId===dragPointer){yaw+=(e.clientX-drag)*.009;drag=e.clientX}};canvas.onpointerup=canvas.onpointercancel=canvas.onlostpointercapture=e=>{if(e.pointerId===dragPointer)window.cancelCameraDrag()};
 if(!gl&&!soft){window.render3D=()=>{$('dive').hidden=$('surface').hidden=!isSea(S.zone)};return}
@@ -191,15 +191,27 @@ function detailed015D(e,t,x=e.x,z=e.z,y=0){const type=modelTypes[e.id],mv=motion
  if(type==='medicine'){Q(0,.22,0,.44,.40,.32,'#d9dedb');Q(0,.44,0,.46,.12,.33,'#629086');Q(0,.23,.17,.32,.18,.025,'#eee6cd');return}
  if(type==='battery'){M(T,0,.10,0,.57,.13,.57,'#b0babd');E(0,.174,0,.47,.055,.47,'#d7dfe1');Q(0,.204,0,.19,.012,.035,'#5c6c72');Q(0,.205,0,.035,.012,.19,'#5c6c72');return}
 }
-function human(t,{x,y,z,heading=0,doctor=false,walking=false,swimming=false,skin='#dbad86',shirt='#e8ae5d',hat='#686b49',boots=false,suit=false,fieldScale=1}){const priorD26=humanTransformD26;humanTransformD26=fieldScale===1?null:[x,y,z,fieldScale];try{let step=walking?Math.sin(t*.012):0,bob=walking?Math.abs(step)*.025:Math.sin(t*.002)*.012;let P=(a,b,c)=>{let q=spin(swimming?[a,.35-c,b-.60]:[a,b,c],heading);return [x+q[0],y+q[1]+bob,z+q[2]]},R=rotY(heading),shapeR=swimming?[...R.slice(0,3),...R.slice(6,9),...R.slice(3,6).map(v=>-v)]:R,E=(a,b,c,w,h,d,col)=>mesh(B,...P(a,b,c),w,h,d,col,shapeR),Q=(a,b,c,w,h,d,col)=>mesh(C,...P(a,b,c),w,h,d,col,shapeR),L=(a,b,r,c)=>limb(P(...a),P(...b),r,c),pants=doctor?'#354950':suit?'#385a73':'#465b66',top=doctor?'#e8eee7':suit?'#46768a':shirt;
- const detail=S.quality!=='low'||previewMode,part=(m,c)=>mesh(m,...P(0,0,0),1,1,1,c,shapeR),joint=(a,b,r,c)=>{if(!detail){L(a,b,r,c);return}let A=P(...a),B=P(...b),len=Math.hypot(...B.map((v,i)=>v-A[i]));if(len>.001)mesh(anatomy11.limb,...A,r,len,r,c,orient(A,B))};if(detail){part(anatomy11.torso,top);part(anatomy11.head,skin);realismDraws11.human++}else{E(0,.77,0,.46,.54,.30,top);E(0,1.19,0,.34,.39,.32,skin)}E(0,.53,0,.36,.23,.29,pants);L([0,.99,0],[0,1.12,0],.14,skin);E(0,1.17,.145,.068,.085,.065,skin);if(detail){E(0,1.105,.126,.083,.017,.022,'#89634f');for(let k of [-1,1])E(k*.063,1.247,.133,.068,.013,.019,'#55473b');} for(let k of [-1,1]){E(k*.171,1.20,0,.063,.09,.065,skin);E(k*.07,1.22,.145,.045,.035,.03,'#293a3e');let swing=step*k*.18,lift=walking?Math.max(0,step*k)*.075:0;let hip=[k*.105,.51,0],knee=[k*.12,.28+lift*.5,swing*.80],foot=[k*.13,.08+lift,swing*.95+(swimming?.15:0)];joint(hip,knee,.19,pants);joint(knee,foot,.15,pants);E(foot[0],foot[1]-.02,foot[2]+.06,.17,boots?.15:.12,.26,boots?'#88704f':'#34454b');if(detail)E(foot[0],foot[1]-.055,foot[2]+.065,.174,.035,.264,'#3f423c');let shoulder=[k*.21,.92,0],elbow=[k*.28,.70,-swing],hand=[k*.29,.53,-swing*1.6+(doctor&&k===1?.11:0)];joint(shoulder,elbow,.16,top);joint(elbow,hand,.12,doctor||suit?top:skin);E(...hand,.10,.125,.09,skin)}
+/* D29-A: fixed segment lengths, smooth symmetric underwater pull and flutter kick. */
+function swimPoseD29A(t,k,active){
+ const cycle=((t%1600)+1600)%1600/1600;
+ const key=[[0,.03,.08,.12,.03],[.25,.85,.15,.95,.10],[.55,1.85,.45,2.35,.50],[.78,1.05,.48,.40,.65],[1,.03,.08,.12,.03]];
+ let i=0;while(i<key.length-2&&cycle>key[i+1][0])i++;const a=key[i],b=key[i+1];let u=(cycle-a[0])/(b[0]-a[0]);u=u*u*(3-2*u);
+ const v=a.slice(1).map((x,j)=>x+(b[j+1]-x)*u);
+ if(!active){v[0]=1.6;v[1]=.10;v[2]=1.8;v[3]=.15}
+ const point=(p,l,angle,tilt)=>[p[0]+k*l*Math.sin(angle)*Math.cos(tilt),p[1]+l*Math.cos(angle)*Math.cos(tilt),p[2]+l*Math.sin(tilt)];
+ const shoulder=[k*.21,.92,0],elbow=point(shoulder,.235,v[0],v[1]),hand=point(elbow,.225,v[2],v[3]);
+ const hip=[k*.105,.51,0],kick=Math.sin(t*2*Math.PI/(active?700:1900))*k*(active?.35:.045),knee=[hip[0],hip[1]-.23*Math.cos(kick),hip[2]+.23*Math.sin(kick)],bend=kick*.7+.15,foot=[knee[0],knee[1]-.22*Math.cos(bend),knee[2]+.22*Math.sin(bend)];
+ return {elbow,hand,knee,foot};
+}
+function human(t,{x,y,z,heading=0,doctor=false,walking=false,swimming=false,skin='#dbad86',shirt='#e8ae5d',hat='#686b49',boots=false,suit=false,fieldScale=1}){const priorD26=humanTransformD26;humanTransformD26=fieldScale===1?null:[x,y,z,fieldScale];try{let step=walking&&!swimming?Math.sin(t*.012):0,bob=swimming?Math.sin(t*.004)*.018:walking?Math.abs(step)*.025:Math.sin(t*.002)*.012;let P=(a,b,c)=>{let q=spin(swimming?[a,.35-c,b-.60]:[a,b,c],heading);return [x+q[0],y+q[1]+bob,z+q[2]]},R=rotY(heading),shapeR=swimming?[...R.slice(0,3),...R.slice(6,9),...R.slice(3,6).map(v=>-v)]:R,E=(a,b,c,w,h,d,col)=>mesh(B,...P(a,b,c),w,h,d,col,shapeR),Q=(a,b,c,w,h,d,col)=>mesh(C,...P(a,b,c),w,h,d,col,shapeR),L=(a,b,r,c)=>limb(P(...a),P(...b),r,c),pants=doctor?'#354950':suit?'#385a73':'#465b66',top=doctor?'#e8eee7':suit?'#46768a':shirt;
+ const detail=S.quality!=='low'||previewMode,part=(m,c)=>mesh(m,...P(0,0,0),1,1,1,c,shapeR),joint=(a,b,r,c)=>{if(!detail){L(a,b,r,c);return}let A=P(...a),B=P(...b),len=Math.hypot(...B.map((v,i)=>v-A[i]));if(len>.001)mesh(anatomy11.limb,...A,r,len,r,c,orient(A,B))};if(detail){part(anatomy11.torso,top);part(anatomy11.head,skin);realismDraws11.human++}else{E(0,.77,0,.46,.54,.30,top);E(0,1.19,0,.34,.39,.32,skin)}E(0,.53,0,.36,.23,.29,pants);L([0,.99,0],[0,1.12,0],.14,skin);E(0,1.17,.145,.068,.085,.065,skin);if(detail){E(0,1.105,.126,.083,.017,.022,'#89634f');for(let k of [-1,1])E(k*.063,1.247,.133,.068,.013,.019,'#55473b');} for(let k of [-1,1]){E(k*.171,1.20,0,.063,.09,.065,skin);E(k*.07,1.22,.145,.045,.035,.03,'#293a3e');let swing=step*k*.18,lift=walking?Math.max(0,step*k)*.075:0;let hip=[k*.105,.51,0],knee=[k*.12,.28+lift*.5,swing*.80],foot=[k*.13,.08+lift,swing*.95];const strokeD29A=swimming?swimPoseD29A(t,k,walking):null;if(strokeD29A){knee=strokeD29A.knee;foot=strokeD29A.foot;}joint(hip,knee,.19,pants);joint(knee,foot,.15,pants);E(foot[0],foot[1]-.02,foot[2]+.06,.17,boots?.15:.12,.26,boots?'#88704f':'#34454b');if(detail)E(foot[0],foot[1]-.055,foot[2]+.065,.174,.035,.264,'#3f423c');let shoulder=[k*.21,.92,0],elbow=[k*.28,.70,-swing],hand=[k*.29,.53,-swing*1.6+(doctor&&k===1?.11:0)];if(strokeD29A){elbow=strokeD29A.elbow;hand=strokeD29A.hand;}joint(shoulder,elbow,.16,top);joint(elbow,hand,.12,doctor||suit?top:skin);E(...hand,.10,.125,.09,skin)}
  if(doctor){E(0,1.32,-.025,.37,.20,.33,'#e6e5dc');for(let k of [-1,1]){E(k*.14,1.25,-.075,.11,.22,.25,'#d9dedb');Q(k*.073,1.22,.165,.10,.068,.02,'#34484b');Q(k*.073,1.22,.18,.073,.048,.012,'#9db9b6')}Q(0,1.22,.18,.045,.018,.016,'#34484b');Q(0,.85,.156,.075,.21,.018,'#379978');Q(.14,.76,.15,.085,.07,.015,'#4c9e83');Q(0,.60,.16,.022,.26,.012,'#b6c6bb');}else{E(0,1.32,0,.37,.18,.34,hat);E(0,1.29,.02,.57,.058,.50,hat);if(detail)part(anatomy11.pack,'#52654c');else E(0,.79,-.21,.32,.40,.18,'#52654c');Q(0,.79,-.315,.20,.21,.035,'#88966e');Q(0,.74,-.338,.19,.035,.02,'#b4b78c');Q(0,.83,-.337,.07,.055,.025,'#d6c79b');for(let k of [-1,1])Q(k*.14,.80,.16,.045,.30,.03,'#52654c')}
 }finally{humanTransformD26=priorD26}}
 function doctorModel(t,x,z,y=0,heading=0,fieldScale=1){human(t,{x,y,z,heading,doctor:true,skin:'#e0ad83',fieldScale})}
 
 function creature(e,t){if(e.research&&(!e.model||S.quality!=='high'||!gl||Math.hypot(e.x-S.x,e.z-S.z)>=6||!ensureWildD14('wild-'+e.model)||!scans015D4['wild-'+e.model]?.ready||wildDraws015D6>=1)){box(e.x,.34,e.z,.54,.68,.54,'#365e6a');box(e.x,.72,e.z,.66,.12,.66,'#d3d9ac');box(e.x,1.55,e.z,.12,.12,.12,'#8ee6ee');return}let y=S.zone==='museum'?.77:e.habitatD27?.mode==='exhibit'?.44:isSea(S.zone)?Ocean.creatureY(e):groundY27C(S.zone,e.x,e.z);detailed(e.research?{...e,id:e.model}:e,t,e.x,e.z,y);{const m=sightingMarkerD28D(e,t);box(e.x,1.55+y,e.z,m.size,m.size,m.size,m.color)}}
 let heading=yaw+Math.PI,oldX=S.x,oldZ=S.z,oldZone=S.zone;
-function avatar(t){let sea=isSea(S.zone),y=sea?Ocean.height():groundY27C(S.zone,S.x,S.z);if(oldZone!==S.zone)heading=yaw+Math.PI;if(oldZone===S.zone&&move.size&&Math.hypot(S.x-oldX,S.z-oldZ)>.0001)heading=Math.atan2(S.x-oldX,S.z-oldZ);oldX=S.x;oldZ=S.z;oldZone=S.zone;human(t,{x:S.x,y,z:S.z,heading,walking:move.size>0,swimming:sea,skin:S.avatar.skin,shirt:S.avatar.color,hat:S.avatar.hat,boots:S.equipped.boots,suit:S.equipped.suit,fieldScale:humanScaleD26(S.zone)})}
+function avatar(t){let sea=isSea(S.zone),moving=oldZone===S.zone&&Math.hypot(S.x-oldX,S.z-oldZ)>.0001,y=sea?Ocean.height():groundY27C(S.zone,S.x,S.z);if(oldZone!==S.zone)heading=yaw+Math.PI;if(oldZone===S.zone&&move.size&&Math.hypot(S.x-oldX,S.z-oldZ)>.0001)heading=Math.atan2(S.x-oldX,S.z-oldZ);oldX=S.x;oldZ=S.z;oldZone=S.zone;human(t,{x:S.x,y,z:S.z,heading,walking:sea?moving:move.size>0,swimming:sea,skin:S.avatar.skin,shirt:S.avatar.color,hat:S.avatar.hat,boots:S.equipped.boots,suit:S.equipped.suit,fieldScale:humanScaleD26(S.zone)})}
 let lastPreview=-1000,previewNode=null,previewAngle=.65,dragX=null;
 // D7 independent inspection renderer, one model resident. No gameplay state writes.
 let inspect7=null,inspectZoom7=1,inspectPitch7=.28,inspectDrag7=null;
@@ -628,7 +640,8 @@ function treesPlanJ(zone){
   const wants=[['islandTree',11,8,5.4],['jacaranda',18,13,6.5],['islandTree',25,7,5.8]];
   for(const [b,x,z,h] of wants)out.push({bundle:b,x,z,h});
  }else if(zone==='town'){out.push({bundle:'jacaranda',x:11,z:12,h:6.2})}
- else if(zone==='asia_southeast'){out.push({bundle:'islandTree',x:14,z:10,h:5.6})}
+ else if(zone==='asia_southeast'){for(const [x,z,h] of [[14,10,5.6],[22,17,6.4],[32,24,5.2],[45,36,6.1]])out.push({bundle:'islandTree',x,z,h})}
+ else if(zone==='asia_coast'){out.push({bundle:'islandTree',x:16,z:12,h:4.8})}
  for(const o of out){
   let best=null,bd=1e9;
   for(let r=0;r<=6&&!best;r+=1.5)for(let a=0;a<12;a++){
@@ -659,12 +672,13 @@ function treeItemsJ(zone){
 function drawTreesJ(zone,t){
  if(!gl||previewMode||S.quality==='low'||!d28jReady())return 0;
  let drawn=0;
- for(const it of treeItemsJ(zone)){
+ const nearest=treeItemsJ(zone).map(it=>({...it,distanceD29B:Math.hypot(it.x-S.x,it.z-S.z)})).filter(it=>it.distanceD29B<=(S.quality==='high'?34:25)).sort((a,b)=>a.distanceD29B-b.distanceD29B).slice(0,S.quality==='high'?4:2);
+ for(const it of nearest){
   const dist=Math.hypot(it.x-S.x,it.z-S.z);
   if(dist>34)continue;
   if(!ensureTreeJ(it.bundle,t))continue;
   const parts=D28J_PARTS[it.bundle];
-  const lod=dist<=16?0:1;
+  const lod=dist<=(S.quality==='high'?16:10)?0:1;
   // the payload is centred on its bounding box, so lift the tree by half its height
   const bs=(scanData015D4[parts[0]]&&scanData015D4[parts[0]].bspan)||[1,1,1];
   const y=groundY27C(zone,it.x,it.z)+bs[1]*it.h*.5+.01;
@@ -737,7 +751,7 @@ const forestTex22={},forestStatus22={ready:[],errors:[],active:false};let FOREST
 function initForestTex22(){if(!gl||forestTex22LoadedD26||!FOREST_TEX22.length)return;forestTex22LoadedD26=true;for(const d of FOREST_TEX22){const tx=gl.createTexture();forestTex22[d.key]=tx;gl.activeTexture(gl.TEXTURE0+d.unit);gl.bindTexture(gl.TEXTURE_2D,tx);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,1,1,0,gl.RGB,gl.UNSIGNED_BYTE,new Uint8Array([128,128,128]));gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);const im=new Image();im.onload=()=>{try{gl.activeTexture(gl.TEXTURE0+d.unit);gl.bindTexture(gl.TEXTURE_2D,tx);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,im);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,d.key==='leafNR'?gl.REPEAT:gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,d.key==='leafNR'?gl.REPEAT:gl.CLAMP_TO_EDGE);if((im.width&(im.width-1))===0&&(im.height&(im.height-1))===0){gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);}if(gl.getError()!==gl.NO_ERROR)throw Error('upload');forestStatus22.ready.push(d.key)}catch(e){forestStatus22.errors.push(d.key+':'+e.message)}finally{gl.activeTexture(gl.TEXTURE0)}};im.onerror=()=>forestStatus22.errors.push(d.key+':decode');im.src='data:image/'+d.mime+';base64,'+d.src;}gl.activeTexture(gl.TEXTURE0);}
 window.fieldLightingD22D=()=>({method:"HDR-derived diffuse ambient, six axes",active:!!gl&&["forest","mainland","asia_east","asia_southeast"].includes(S.zone)&&S.quality!=="low",source:"forest_slope_2k.exr",irradiance:[[0.3419141170914767,0.4041671767873037,0.5608266080096921],[0.15787983045175807,0.13692258913066316,0.10112692033789518],[0.5729265031855464,0.724274132500251,1.110733599149217],[0.13228548348707356,0.09160349419604905,0.05371416725762146],[0.25500156003641394,0.2576400414851072,0.30621562515991113],[0.18455954062416247,0.19889585884323588,0.22691760091331725]]});
 window.fieldMaterialsD22=()=>({...forestStatus22,ready:[...forestStatus22.ready],errors:[...forestStatus22.errors]});
-function terrainBindD21(zone,q){const key=isSea(zone)||['beach','asia_coast'].includes(zone)?'sand':zone==='town'||zone==='museum'?'dirt':'forest';terrainStatusD21.current=key;forestStatus22.active=key==='forest'&&q!=='low'&&forestStatus22.ready.length===3&&terrainStatusD21.ready.includes('forest');gl.uniform1f(loc.forestReady22,forestStatus22.active?1:0);for(const [k,u] of [['mossColor',5],['leafNR',6],['mossNR',7]]){gl.activeTexture(gl.TEXTURE0+u);gl.bindTexture(gl.TEXTURE_2D,forestTex22[k]);}gl.activeTexture(gl.TEXTURE4);gl.bindTexture(gl.TEXTURE_2D,terrainD21[key]);gl.uniform1f(loc.terrainReady21,q!=='low'&&terrainStatusD21.ready.includes(key)?1:0);gl.activeTexture(gl.TEXTURE0)}
+function terrainBindD21(zone,q){const fallback=isSea(zone)||['beach','asia_coast'].includes(zone)?'sand':zone==='town'||zone==='museum'?'dirt':'forest',preferred=isSea(zone)?'d29a_coral':zone==='town'?'d29a_town':zone==='forest'||zone==='asia_southeast'?'d29a_tropical':zone==='mainland'||zone==='asia_east'?'d29a_temperate':fallback,key=terrainStatusD21.ready.includes(preferred)?preferred:fallback;terrainStatusD21.current=key;forestStatus22.active=fallback==='forest'&&q!=='low'&&forestStatus22.ready.length===3&&terrainStatusD21.ready.includes('forest');gl.uniform1f(loc.forestReady22,forestStatus22.active?1:0);for(const [k,u] of [['mossColor',5],['leafNR',6],['mossNR',7]]){gl.activeTexture(gl.TEXTURE0+u);gl.bindTexture(gl.TEXTURE_2D,forestTex22[k]);}gl.activeTexture(gl.TEXTURE4);gl.bindTexture(gl.TEXTURE_2D,terrainD21[key]);gl.uniform1f(loc.terrainReady21,q!=='low'&&terrainStatusD21.ready.includes(key)?1:0);gl.activeTexture(gl.TEXTURE0)}
 // Read-only on-device quality telemetry; no network or identifier collection.
 let scaleD21=1.5,slowD21=0,fastD21=0,lastZoneD21='',samplesD21=[];function autoD21(q,zone,gap,submit){if(q!=='auto'||zone!==lastZoneD21){slowD21=fastD21=0;lastZoneD21=zone;scaleD21=1.5;return}if(gap>0&&gap<250){if(gap>42||submit>22){slowD21++;fastD21=0}else if(gap<29&&submit<13){fastD21++;slowD21=0}else{slowD21=fastD21=0}if(slowD21>=24){scaleD21=Math.max(1,scaleD21-.25);slowD21=0}if(fastD21>=120){scaleD21=Math.min(1.5,scaleD21+.25);fastD21=0}}}
 window.fieldQualityD21=()=>({materials:{...terrainStatusD21,ready:[...terrainStatusD21.ready],errors:[...terrainStatusD21.errors]},autoScale:scaleD21,quality:S.quality,zone:S.zone,samples:samplesD21.length,p95FrameMs:samplesD21.length?[...samplesD21].sort((a,b)=>a-b)[Math.floor((samplesD21.length-1)*.95)]:null,renderer:gl?'WebGL':'Canvas'});
@@ -749,10 +763,10 @@ const scenicProfilesD23={
  beach:['#469fcf','#e5f4ec','#c1e2e3',11,42],
  town:['#83b3cf','#edf0de','#ced9c9',10,36],
  museum:['#aabdc3','#e5e0ce','#e1ded0',20,55],
- asia_east:['#83acc5','#e5e9d5','#c7d5c3',8,33],
- asia_southeast:['#729dad','#dce4c9','#adc5b1',6,28],
+ asia_east:['#769bb9','#dfe7d2','#bccbb6',8,34],
+ asia_southeast:['#6697a5','#d2e2c3','#8eae9d',5,27],
  asia_coast:['#469fcf','#e5f4ec','#c1e2e3',11,42]};
-function scenicProfileD23(zone,depth){if(isSea(zone))return depth>1.6?['#437f99','#20566a','#39788c',4,17]:depth>.25?['#8ad3d6','#377f9c','#74b4c3',5,22]:['#75bdd9','#cae9df','#a5d5df',7,29];return scenicProfilesD23[zone]||null;}
+function scenicProfileD23(zone,depth){if(isSea(zone)){const a=['#75bdd9','#cae9df','#a5d5df',7,29],b=['#8ad3d6','#377f9c','#74b4c3',5,22],c=['#437f99','#20566a','#39788c',4,17],p=depth<=.8?a:b,q=depth<=.8?b:c,u=Math.max(0,Math.min(1,depth<=.8?depth/.8:(depth-.8)/1.4));return p.map((x,i)=>i>2?x+(q[i]-x)*u:'#'+[1,3,5].map(k=>Math.round(parseInt(x.slice(k,k+2),16)+(parseInt(q[i].slice(k,k+2),16)-parseInt(x.slice(k,k+2),16))*u).toString(16).padStart(2,'0')).join(''));}return scenicProfilesD23[zone]||null;}
 let coastMeshD23=null,coastDrawD23=0,museumDrawD23=0;
 function coastalDetailD23(zone,t){coastDrawD23=0;if(!gl||S.quality==='low'||!['beach','asia_coast'].includes(zone)||S.z>16||S.x>19)return;
  if(!coastMeshD23){let v=[];for(let i=0;i<48;i++){let x=i*.25,x1=x+.25,z=2.07+.065*Math.sin(x*1.8)+.04*Math.sin(x*4.7),z1=2.07+.065*Math.sin(x1*1.8)+.04*Math.sin(x1*4.7),w=.025+.035*rnd013(i+23);for(const p of [[x,.05,z],[x,.05,z+w],[x1,.05,z1+w],[x,.05,z],[x1,.05,z1+w],[x1,.05,z1]])v.push(...p,0,1,0)}coastMeshD23=buffer(v);coastMeshD23.layer=2;}
@@ -765,7 +779,9 @@ let shoreD23C=null,streetD23C=null,sceneD23C={shore:0,town:0,sea:0};
 function ribbonD23C(v,x0,x1,z0,z1,w0,w1,y){for(const p of [[x0,y,z0],[x0,y,z0+w0],[x1,y,z1+w1],[x0,y,z0],[x1,y,z1+w1],[x1,y,z1]])v.push(...p,0,1,0)}
 function coastD23C(t){if(!shoreD23C){let a=[[],[],[]];for(let i=0;i<96;i++){let x=i/8,x1=x+.125,f=k=>2.12+.065*Math.sin(k*1.8)+.04*Math.sin(k*4.7);ribbonD23C(a[0],x,x1,f(x),f(x1),.25,.25,.035);ribbonD23C(a[1],x,x1,f(x)+.25,f(x1)+.25,.20,.20,.033);ribbonD23C(a[2],x,x1,f(x)-.16,f(x1)-.16,.012+.025*rnd013(i+40),.012+.025*rnd013(i+41),.065)}shoreD23C=a.map(v=>buffer(v));}mesh(shoreD23C[0],0,0,0,1,1,1,'#b5ab8b');mesh(shoreD23C[1],0,0,0,1,1,1,'#d5c6a2');mesh(shoreD23C[2],0,0,.07*Math.sin(t*.0011),1,1,1,'#e5f5e8');sceneD23C.shore=3;}
 function townD23C(){if(!streetD23C){let a=[[],[]];for(let i=0;i<12;i++){if(i>=5&&i<=6)continue;for(let x of [5.02,6.88])ribbonD23C(a[0],x,x+.09,i,i,.98,.98,.038);for(let z of [5.02,6.88])ribbonD23C(a[0],i,i+.98,z,z,.09,.09,.038);for(let x of [5.12,6.78])ribbonD23C(a[1],x,x+.035,i,i,.98,.98,.041);for(let z of [5.12,6.78])ribbonD23C(a[1],i,i+.98,z,z,.035,.035,.041)}streetD23C=a.map(v=>buffer(v));}if(S.x<18&&S.z<18){mesh(streetD23C[0],0,0,0,1,1,1,'#b8b6a9');mesh(streetD23C[1],0,0,0,1,1,1,'#e1ddce');sceneD23C.town+=2;}const lots=Land.visible('town',S.x,S.z,9).filter(o=>['house','lab','clinic'].includes(o.kind)&&o.w>.6&&o.h>.75).sort((a,b)=>Math.hypot(a.x-S.x,a.z-S.z)-Math.hypot(b.x-S.x,b.z-S.z)).slice(0,4);for(const o of lots){const {x,z,w,h,d}=o;for(const side of [-1,1]){let xx=x+side*(w/2+.012);box(xx,h*.58,z,.025,Math.min(h*.34,.65),Math.min(d*.5,.65),'#536f78');box(xx,h*.58,z,.032,.035,Math.min(d*.5,.65),'#c5c5b3');box(xx,h*.58,z,.032,Math.min(h*.34,.65),.035,'#c5c5b3');sceneD23C.town+=3;}}}
-function extraD23C(zone,t){sceneD23C={shore:0,town:0,sea:0};if(!gl||S.quality==='low')return;if(['beach','asia_coast'].includes(zone)&&S.x<19&&S.z<16){openCoastD23C(t);coastD23C(t);}else if(zone==='town')townD23C();else if(isSea(zone))sceneD23C.sea=1;}
+// D29-B: bounded facade details on nearby existing buildings.
+function facadeD29B(zone){if(!gl||S.quality==='low'||zone!=='town')return;const lots=Land.visible(zone,S.x,S.z,12).filter(o=>['house','lab','clinic'].includes(o.kind)&&o.w>=1.2&&o.h>=1.2&&o.d>=1.1).sort((a,b)=>Math.hypot(a.x-S.x,a.z-S.z)-Math.hypot(b.x-S.x,b.z-S.z)).slice(0,S.quality==='high'?4:2);for(const o of lots){const {x,z,w,h,d}=o;const front=z+d*.5+.018;for(const dx of [-.25,.25]){const wx=x+w*dx;box(wx,h*.61,front,Math.min(.48,w*.22),Math.min(.46,h*.24),.035,'#526f79');box(wx,h*.61,front+.022,.025,Math.min(.46,h*.24),.018,'#b4b9b0')}box(x,h*.12,front,w*.92,.055,.05,'#92958a')}}
+function extraD23C(zone,t){sceneD23C={shore:0,town:0,sea:0};if(!gl||S.quality==='low')return;if(['beach','asia_coast'].includes(zone)&&S.x<19&&S.z<16){openCoastD23C(t);coastD23C(t);}else if(zone==='town'){townD23C();facadeD29B(zone)}else if(isSea(zone))sceneD23C.sea=1;}
 window.sceneStatusD23C=()=>({...sceneD23C});
 // D23-C2: open sea beyond the playable shoreline; no collision changes.
 let openSeaD23C=null;
@@ -785,7 +801,7 @@ if(isLand(zone)){landscape(zone,t)}else if(zone==='museum'){box(6,1.5,0,12,3,.25
 scenery9(zone,t);coastalDetailD23(zone,t);museumDetailD23(zone);extraD23C(zone,t);fieldDetailD20(zone,t);grassDraws10=0;groundCover10(zone);decor015C2(zone);logsD27C(zone,t);understory27C(zone,t);waterD27C(zone,t);propsDetail27C(zone,t);modelsD28F(zone,t);
  if(!previewMode&&gl&&S.quality!=='low'){drawBarracudaJ(zone,t);drawTreesJ(zone,t)}const planD28C=wildlifeDrawPlanD28C(fieldEntriesD18(zone),S.x,S.z,q);window.wildlifeRenderStatusD28C={full:planD28C.full.length,markers:planD28C.markers.length,cap:planD28C.cap};for(const e of planD28C.markers){const y=e.habitatD27?.mode==='exhibit'?.44:isSea(zone)?Ocean.creatureY(e):groundY27C(zone,e.x,e.z);{const m=sightingMarkerD28D(e,t);box(e.x,1.55+y,e.z,m.size,m.size,m.size,m.color)};}for(let e of planD28C.full){if(e.habitatD27?.mode==='exhibit'){box(e.x,.18,e.z,1.1,.36,1.1,'#557c80');box(e.x,.37,e.z,1.16,.07,1.16,'#9dc9c2');box(e.x+.48,.65,e.z,.12,.6,.12,'#d2e2cb');}creature(e,t);}let [sx,sz]=Z.supply;if(zone!=='museum'&&!asiaZonesD18.has(zone)&&!S.usedBoxes.includes(zone)){box(sx,.25,sz,.65,.5,.65,'#d7ab60');box(sx,.52,sz,.68,.08,.68,'#f5d994')}
 for(const p of districtList26(zone))if(p.kind==='supply'&&Math.hypot(p.x-S.x,p.z-S.z)<26){box(p.x,.25,p.z,.65,.5,.65,'#d7ab60');box(p.x,.52,p.z,.68,.08,.68,'#f5d994')}if(isLand(zone)){shadowAt013(5.85,6.55,.6*humanScaleD26(zone),.42*humanScaleD26(zone),zone);doctorModel(t,5.85,6.55,0,.4,humanScaleD26(zone));shadowAt013(S.x,S.z,.65*humanScaleD26(zone),.45*humanScaleD26(zone),zone,groundY27C(zone,S.x,S.z)+.019)}avatar(t);if(soft)paint(soft);perf8.zone=zone;perf8.frames++;perf8.lastMs=performance.now()-start8;if(perf8.frameGap>0&&perf8.frameGap<250){samplesD21.push(perf8.frameGap);if(samplesD21.length>180)samplesD21.shift()}scaleD21=adaptD23D(q,zone,perf8.frameGap,perf8.lastMs);record9(t)}
-for(const id of ['view','turnL','turnR'])$(id).addEventListener('click',()=>setQuickMenu(false));window.render3D=t=>{render(t);preview(t)};window.graphicsStatus=()=>({mode:S.quality,renderer:gl?'WebGL':'Canvas',width:canvas.width,height:canvas.height,material:gl?'GGX direct-light':'flat Canvas',realism015D:gl&&S.quality!=='low',snakePoses:snakePoseCount015D,geometry015D2:Object.fromEntries(Object.entries(detail015D2).map(([k,v])=>[k,v.count/3])),rockReady,gpuError,draws:stats015B.draws,triangles:stats015B.triangles,textured:stats015B.textured});canvas.style.display='block';canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();enabled=false;canvas.style.display='none';say('3D描画が中断したため2D表示に切り替えました。')});
+for(const id of ['view','turnL','turnR'])$(id).addEventListener('click',()=>setQuickMenu(false));window.render3D=t=>{if(document.hidden)return;if(!busy||$('overlay').hidden)render(t);else if(perfRun9){perfRun9=null;perfResult9={running:false,aborted:true,reason:'overlay opened'}}preview(t)};window.graphicsStatus=()=>({mode:S.quality,renderer:gl?'WebGL':'Canvas',width:canvas.width,height:canvas.height,material:gl?'GGX direct-light':'flat Canvas',realism015D:gl&&S.quality!=='low',snakePoses:snakePoseCount015D,geometry015D2:Object.fromEntries(Object.entries(detail015D2).map(([k,v])=>[k,v.count/3])),rockReady,gpuError,draws:stats015B.draws,triangles:stats015B.triangles,textured:stats015B.textured});canvas.style.display='block';canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();enabled=false;canvas.style.display='none';say('3D描画が中断したため2D表示に切り替えました。')});
 /* D26 data bridge: the heavy 3D payload lives in data/*.js and is loaded after first paint.
    Each bridge adopts its payload, then re-runs only the derived setup that needs it. */
 const D26_LOADED={},D26_FAILED={};
@@ -835,17 +851,17 @@ const K28F = k => 'd28f-' + k;
 
 /* ---------- model catalogue: zone, size class, view range, per-frame cap ---------- */
 const D28F_SPEC = {
-  azalea:      {parts: ['azalea'],      zones: ['forest', 'town', 'mainland'], h: [.80, 1.25], floor: 'land',  near: 9,  far: 22, max: 3, weight: 3},
-  hydrangea:   {parts: ['hydrangea'],   zones: ['forest', 'town'],              h: [.85, 1.20], floor: 'land',  near: 9,  far: 20, max: 2, weight: 2, wet: 7},
-  sago:        {parts: ['sago'],        zones: ['town', 'beach'],                h: [1.10, 1.70], floor: 'land', near: 11, far: 26, max: 2, weight: 2},
-  fernBush:    {parts: ['fernBush'],    zones: ['forest', 'mainland'],          h: [.45, .85],  floor: 'land',  near: 8,  far: 17, max: 4, weight: 4},
-  nettle:      {parts: ['nettle'],      zones: ['forest', 'mainland'],          h: [.45, .80],  floor: 'land',  near: 7,  far: 15, max: 3, weight: 3},
-  pineRoots:   {parts: ['pineRoots-a', 'pineRoots-b'], zones: ['beach', 'forest'], h: [.70, 1.20], floor: 'land',
+  azalea:      {parts: ['azalea'],      zones: ['forest', 'town', 'mainland', 'asia_east'], h: [.80, 1.25], floor: 'land',  near: 9,  far: 22, max: 3, weight: 3},
+  hydrangea:   {parts: ['hydrangea'],   zones: ['forest', 'town', 'asia_east'],              h: [.85, 1.20], floor: 'land',  near: 9,  far: 20, max: 2, weight: 2, wet: 7},
+  sago:        {parts: ['sago'],        zones: ['town', 'beach', 'asia_southeast', 'asia_coast'],                h: [1.10, 1.70], floor: 'land', near: 11, far: 26, max: 2, weight: 2},
+  fernBush:    {parts: ['fernBush'],    zones: ['forest', 'mainland', 'asia_east', 'asia_southeast'],          h: [.45, .85],  floor: 'land',  near: 8,  far: 17, max: 4, weight: 4},
+  nettle:      {parts: ['nettle'],      zones: ['forest', 'mainland', 'asia_east'],          h: [.45, .80],  floor: 'land',  near: 7,  far: 15, max: 3, weight: 3},
+  pineRoots:   {parts: ['pineRoots-a', 'pineRoots-b'], zones: ['beach', 'forest', 'asia_coast'], h: [.70, 1.20], floor: 'land',
                 near: 9, far: 19, max: 2, weight: 2},
-  fungusLog:   {parts: ['fungusLog'],   zones: ['forest'],                      h: [.50, .80], floor: 'land', near: 8, far: 18, max: 2, weight: 2},
-  shiitake:    {parts: ['shiitake'],    zones: ['forest'],                      h: [.18, .30], floor: 'land', near: 5, far: 11, max: 3, weight: 3, deadwood: 3.2},
-  bolete:      {parts: ['bolete'],      zones: ['forest', 'mainland'],          h: [.16, .28], floor: 'land', near: 5, far: 11, max: 2, weight: 2},
-  toadstool:   {parts: ['toadstool'],   zones: ['forest'],                      h: [.18, .32], floor: 'land', near: 5, far: 11, max: 2, weight: 2},
+  fungusLog:   {parts: ['fungusLog'],   zones: ['forest', 'asia_east', 'asia_southeast'],                      h: [.50, .80], floor: 'land', near: 8, far: 18, max: 2, weight: 2},
+  shiitake:    {parts: ['shiitake'],    zones: ['forest', 'asia_east'],                      h: [.18, .30], floor: 'land', near: 5, far: 11, max: 3, weight: 3, deadwood: 3.2},
+  bolete:      {parts: ['bolete'],      zones: ['forest', 'mainland', 'asia_east'],          h: [.16, .28], floor: 'land', near: 5, far: 11, max: 2, weight: 2},
+  toadstool:   {parts: ['toadstool'],   zones: ['forest', 'asia_east'],                      h: [.18, .32], floor: 'land', near: 5, far: 11, max: 2, weight: 2},
   dieffenbachia: {parts: ['dieffenbachia'], zones: ['town'],                    h: [.55, .85], floor: 'land', near: 7, far: 16, max: 2, weight: 2},
   anthurium:   {parts: ['anthurium'],   zones: ['town'],                        h: [.50, .80], floor: 'land', near: 7, far: 16, max: 2, weight: 2},
   daffodil:    {parts: ['daffodil'],    zones: ['forest', 'town'],              h: [.30, .45], floor: 'land', near: 6, far: 12, max: 2, weight: 2},
@@ -858,15 +874,38 @@ const D28F_SPEC = {
   staghorn:    {parts: ['staghorn'],    zones: ['sea', 'reef'],                 h: [.55, .95], floor: 'reef', near: 10, far: 22, max: 3, weight: 3},
   elkhorn:     {parts: ['elkhorn'],     zones: ['sea', 'reef'],                 h: [.55, 1.00], floor: 'reef', near: 10, far: 22, max: 3, weight: 3},
   tableCoral:  {parts: ['tableCoral'],  zones: ['sea', 'reef'],                 h: [.50, .90], floor: 'reef', near: 10, far: 22, max: 2, weight: 2},
-  anemone:     {parts: ['anemone'],     zones: ['sea', 'reef'],                 h: [.30, .55], floor: 'reef', near: 7, far: 15, max: 2, weight: 2, motion: 1}
+  anemone:     {parts: ['anemone'],     zones: ['sea', 'reef'],                 h: [.30, .55], floor: 'reef', near: 7,  far: 15, max: 2, weight: 2, motion: 1},
+  /* D29-C: 21 additional CC0 models. Sea entries use the reef/sand/swim floors; land
+     entries join the existing weighted land plan. Sizes stay inside the D29-B view ranges. */
+  stonefish:     {parts: ['stonefish'],     zones: ['sea', 'reef'],        h: [.32, .50], floor: 'reef', near: 8,  far: 16, max: 2, weight: 3},
+  lionfish:      {parts: ['lionfish'],      zones: ['sea', 'reef'],        h: [.45, .68], floor: 'swim', near: 9,  far: 18, max: 2, weight: 3, swim: .35},
+  blueRingOcto:  {parts: ['blueRingOcto'],  zones: ['sea', 'reef'],        h: [.16, .26], floor: 'reef', near: 6,  far: 12, max: 2, weight: 2, motion: 1},
+  coneShell:     {parts: ['coneShell'],     zones: ['sea', 'beach'],       h: [.10, .18], floor: 'sand', near: 5,  far: 10, max: 3, weight: 3},
+  stingray:      {parts: ['stingray'],      zones: ['sea'],                h: [.55, .85], floor: 'sand', near: 10, far: 20, max: 1, weight: 2, swim: .7},
+  seaKrait:      {parts: ['seaKrait'],      zones: ['sea', 'reef'],        h: [.85, 1.15], floor: 'swim', near: 10, far: 20, max: 1, weight: 2, swim: .8},
+  moonJelly:     {parts: ['moonJelly'],     zones: ['sea', 'reef'],        h: [.35, .60], floor: 'float', near: 9, far: 19, max: 2, weight: 2, alpha: .8, motion: 2},
+  porcupinefish: {parts: ['porcupinefish'], zones: ['sea', 'reef'],        h: [.35, .55], floor: 'swim', near: 8,  far: 16, max: 2, weight: 2, swim: .5},
+  morayEel:      {parts: ['morayEel'],      zones: ['sea', 'reef'],        h: [.45, .75], floor: 'reef', near: 8,  far: 16, max: 2, weight: 2, motion: 4},
+  seaFan:        {parts: ['seaFan'],        zones: ['sea', 'reef'],        h: [.35, .60], floor: 'reef', near: 10, far: 22, max: 2, weight: 2, motion: 1},
+  treeFern:      {parts: ['treeFern'],      zones: ['forest', 'asia_southeast'], h: [1.10, 1.70], floor: 'land', near: 10, far: 24, max: 2, weight: 2},
+  elephantEar:   {parts: ['elephantEar'],   zones: ['town'],                 h: [.55, .90], floor: 'land', near: 7, far: 16, max: 2, weight: 2},
+  lilyValley:    {parts: ['lilyValley'],    zones: ['forest', 'mainland', 'town'], h: [.22, .38], floor: 'land', near: 6, far: 13, max: 2, weight: 2},
+  foxglove:      {parts: ['foxglove'],      zones: ['mainland', 'town'],   h: [.50, .80], floor: 'land', near: 7, far: 15, max: 2, weight: 2},
+  flyAgaric:     {parts: ['flyAgaric'],     zones: ['forest', 'mainland'], h: [.18, .32], floor: 'land', near: 5, far: 11, max: 2, weight: 2},
+  oysterMushroom:{parts: ['oysterMushroom'],zones: ['forest'],              h: [.12, .22], floor: 'land', near: 5, far: 10, max: 2, weight: 2, deadwood: 3.4},
+  mossyBoulder:  {parts: ['mossyBoulder'],  zones: ['forest', 'town', 'beach'], h: [.35, .60], floor: 'land', near: 8, far: 18, max: 2, weight: 2},
+  blackWidow:    {parts: ['blackWidow'],    zones: ['forest', 'town'],     h: [.07, .12], floor: 'land', near: 4, far: 8,  max: 1, weight: 1},
+  giantHornet:   {parts: ['giantHornet'],   zones: ['forest', 'mainland', 'asia_east'], h: [.10, .16], floor: 'land', near: 5, far: 10, max: 1, weight: 1, motion: 6},
+  monarch:       {parts: ['monarch'],       zones: ['forest', 'town'],     h: [.10, .16], floor: 'land', near: 5, far: 10, max: 1, weight: 1, motion: 6},
+  kingCobra:     {parts: ['kingCobra'],     zones: ['asia_southeast', 'asia_east'], h: [.70, 1.00], floor: 'land', near: 8, far: 16, max: 1, weight: 2, motion: 7}
 };
-const D28F_LAND = ['forest', 'mainland', 'town', 'beach'];
+const D28F_LAND = ['forest', 'mainland', 'town', 'beach','asia_east','asia_southeast','asia_coast'];
 const D28F_SEA = ['sea', 'reef'];
 
 function d28fReady() { return typeof scanData015D4 !== 'undefined' && !!scanData015D4[K28F('azalea')]; }
 function d28fLoad() {
   const s = document.createElement('script'); s.src = 'data/models28f.js'; s.async = false;
-  s.onload = () => { D28F_LOADED = Date.now(); bound = null; };
+  s.onload = () => { D28F_LOADED = Date.now(); bound = null; setTimeout(d29cLoad, 1400); };
   s.onerror = () => { if (++D28F_TRIES < 4) setTimeout(d28fLoad, 2600); };
   document.body.appendChild(s);
 }
@@ -894,6 +933,21 @@ function d28fWaitForQuiet() {
   }, 1200);
 }
 window.addEventListener('load', () => d28fWaitForQuiet());
+/* No.015-D29-C: second CC0 payload (21 models). Same lazy, quiet-moment loading, and it
+   only adds scenery bundles, so a missing file leaves the D29-B world unchanged. */
+let D29C_LOADED = 0, D29C_TRIES = 0;
+function d29cLoad() {
+  if (D29C_LOADED || !D28F_LOADED) return;
+  const s = document.createElement('script'); s.src = 'data/models29c.js'; s.async = false;
+  s.onload = () => { D29C_LOADED = Date.now(); bound = null; };
+  s.onerror = () => { if (++D29C_TRIES < 4) setTimeout(d29cLoad, 2600); };
+  document.body.appendChild(s);
+}
+window.d29cStatus = () => ({loaded: !!D29C_LOADED, tries: D29C_TRIES,
+  bundles: typeof scanData015D4 === 'undefined' ? 0 : Object.keys(scanData015D4).filter(k => k.startsWith('d28f-') && D29C_BUNDLES.includes(k.slice(5))).length,
+  draws: Object.fromEntries(Object.entries(d28fDraws).filter(([k]) => D29C_BUNDLES.includes(k))),
+  tris: Object.fromEntries(Object.entries(d28fTris).filter(([k]) => D29C_BUNDLES.includes(k)))});
+const D29C_BUNDLES = ['stonefish','lionfish','blueRingOcto','coneShell','stingray','seaKrait','kingCobra','giantHornet','blackWidow','lilyValley','foxglove','elephantEar','flyAgaric','moonJelly','porcupinefish','morayEel','seaFan','treeFern','oysterMushroom','mossyBoulder','monarch'];
 
 /* ---------- placement plans: deterministic, one per zone, cached ---------- */
 const d28fPlan = {};
@@ -917,7 +971,7 @@ function d28fFree(zone, x, z) {
 }
 function planLand28F(zone) {
   const list = [], specs = Object.keys(D28F_SPEC).filter(k => D28F_SPEC[k].zones.includes(zone) && D28F_SPEC[k].floor === 'land' && k !== 'scorpion'), E = fieldSizeD26(zone);
-  const step = 6;
+  const step = zone==='asia_southeast'?5:zone==='asia_coast'?7:6;
   for (let ix = 0; ix < Math.ceil(E / step); ix++) for (let iz = 0; iz < Math.ceil(E / step); iz++) {
     const seed = ix * 7919 + iz * 104729 + zone.length * 37;
     const x = ix * step + step * (.12 + .76 * rnd013(seed)), z = iz * step + step * (.12 + .76 * rnd013(seed + 11));
@@ -980,6 +1034,31 @@ function planSea28F(zone) {
       list.push({bundle: 'urchin', x, z, h: s.h[0] + .08, a: rnd013(seed + 59) * 6.283, near: s.near, far: s.far, max: s.max, floor: 'sand', motion: 0, alpha: 1});
     }
   }
+  /* D29-C: reef life and sand residents around the existing obstacles. Each bundle is
+     distance-capped by D28F_SPEC.max, so density rises without an unbounded draw count. */
+  for (const o of obs) {
+    const seed = Math.round(o.x * 17 + o.z * 31);
+    const put = (key, r, ang, h, floor) => {
+      const s = D28F_SPEC[key], x = o.x + Math.cos(ang) * r, z = o.z + Math.sin(ang) * r;
+      list.push({bundle: key, x, z, h, a: ang + 1.2, near: s.near, far: s.far, max: s.max, floor,
+        motion: s.motion || 0, alpha: s.alpha || 1, swim: s.swim || 0, phase: (seed % 628) / 100});
+    };
+    put('seaFan', 4.6 + (seed % 3) * .5, seed * .23, .55 + (seed % 4) * .06, 'reef');
+    put('stonefish', 2.1, seed * .41 + 1.1, .36, 'reef');
+    put('blueRingOcto', 1.7, seed * .53, .2, 'reef');
+    put('lionfish', 3.4, seed * .37 + 2.4, .52, 'swim');
+    if (seed % 2) put('morayEel', 3.9, seed * .61 + .8, .58, 'reef');
+    if (seed % 3 === 0) put('coneShell', 1.9, seed * .71 + 2.0, .14, 'sand');
+  }
+  for (let ix = 0; ix < 9; ix++) for (let iz = 0; iz < 9; iz++) {
+    const seed = ix * 7331 + iz * 3571 + 29, E2 = fieldSizeD26(zone) - 4;
+    const x = Math.min(E2, 5 + ix * (E2 - 6) / 9 + rnd013(seed) * 3.5), z = Math.min(E2, 5 + iz * (E2 - 6) / 9 + rnd013(seed + 3) * 3.5);
+    const pick = (seed * 7 + zone.length) % 17;
+    if (pick === 0) list.push({bundle: 'stingray', x, z, h: .62, a: rnd013(seed) * 6.283, near: 10, far: 20, max: 1, floor: 'sand', motion: 0, alpha: 1, swim: .7, phase: rnd013(seed + 5) * 6.283});
+    else if (pick === 1) list.push({bundle: 'seaKrait', x, z, h: .95, a: rnd013(seed + 1) * 6.283, near: 10, far: 20, max: 1, floor: 'swim', motion: 0, alpha: 1, swim: .8, phase: rnd013(seed + 9) * 6.283});
+    else if (pick === 2) list.push({bundle: 'moonJelly', x, z, h: .42, a: rnd013(seed + 2) * 6.283, near: 9, far: 19, max: 2, floor: 'float', motion: 2, alpha: .8, phase: rnd013(seed + 11) * 6.283});
+    else if (pick === 3) list.push({bundle: 'porcupinefish', x, z, h: .42, a: rnd013(seed + 4) * 6.283, near: 8, far: 16, max: 2, floor: 'swim', motion: 0, alpha: 1, swim: .5, phase: rnd013(seed + 13) * 6.283});
+  }
   // keep every sea placement inside the playable field
   const lim = fieldSizeD26(zone) - 3;
   for (const p of list) { p.x = Math.max(3, Math.min(lim, p.x)); p.z = Math.max(3, Math.min(lim, p.z)); }
@@ -1000,7 +1079,7 @@ function d28fMipEligible28G(name,w,h){
  return (name.startsWith('d28f-')||name.startsWith('d28j-'))&&pot(w)&&pot(h);
 }
 const d28fPinned28G=new Set();
-function d28fCap(){return S.quality==='low'?0:S.quality==='high'?9:5}
+function d28fCap(){return S.quality==='low'?0:S.quality==='high'?14:8}
 function d28fLive28G(){return Object.keys(scans015D4).filter(k=>k.startsWith('d28f-'))}
 function d28fRelease28G(k){
  const v=scans015D4[k];if(!v)return;
@@ -1107,9 +1186,12 @@ function d28fPose28G(p,zone,t){
  if(x<1.2||z<1.2||x>lim||z>lim||Ocean.hit(x,z,d28fY(p,t)))return p;
  return {...p,x,z,a:p.floor==='swim'?Math.atan2(-Math.sin(a),Math.cos(a)):p.a};
 }
+// D29-B: cached 8m cells; keep exact distance/frustum checks below.
+const sceneryGridD29B=new WeakMap();
+function nearbySceneryD29B(plan,x,z,r){let g=sceneryGridD29B.get(plan);if(!g){g=new Map();for(const p of plan){const k=Math.floor(p.x/8)+','+Math.floor(p.z/8);if(!g.has(k))g.set(k,[]);g.get(k).push(p)}sceneryGridD29B.set(plan,g)}const out=[];for(let a=Math.floor((x-r)/8);a<=Math.floor((x+r)/8);a++)for(let b=Math.floor((z-r)/8);b<=Math.floor((z+r)/8);b++)for(const p of g.get(a+','+b)||[])if(Math.hypot(p.x-x,p.z-z)<=r)out.push(p);return out}
 function d28fBuckets28G(plan,zone,t){
  const buckets=new Map(),high=S.quality==='high';
- for(const original of plan){
+ for(const original of nearbySceneryD29B(plan,S.x,S.z,30)){
   const p=d28fPose28G(original,zone,t),dist=Math.hypot(p.x-S.x,p.z-S.z);
   if(dist>p.far*(high?1:.75)||outside8({radius8:1.4},p.x,d28fY(p,t),p.z,p.h,p.h,p.h))continue;
   if(!buckets.has(p.bundle))buckets.set(p.bundle,[]);
@@ -1121,12 +1203,12 @@ function modelsD28F(zone,t){
  if(!gl||previewMode||!d28fReady())return;
  D28F_INITS=0;d28fPinned28G.clear();d28fTrim28G(d28fCap());
  if(S.quality==='low')return;
- const selected=d28fBuckets28G(plan28F(zone),zone,t).filter(([b])=>b!=='barracuda').slice(0,S.quality==='high'?6:4);
+ const selected=d28fBuckets28G(plan28F(zone),zone,t).filter(([b])=>b!=='barracuda').slice(0,S.quality==='high'?9:6);
  // Reserve nearby bundles in distance order before the opaque/translucent passes.
  for(const [bundle] of selected)d28fPrepare28G(bundle);
  for(const [bundle,items] of selected.filter(x=>(x[1][0].alpha||1)>=.99))drawBundle28F(bundle,items,t);
  for(const [bundle,items] of selected.filter(x=>(x[1][0].alpha||1)<.99).sort((a,b)=>b[1][0].dist-a[1][0].dist))drawBundle28F(bundle,items,t);
- drawTreesJ(zone,t);
+ // D29-B: trees are drawn once by the main render pass.
  showcase28F(t);
 }
 

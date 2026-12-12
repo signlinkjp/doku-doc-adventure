@@ -1,0 +1,849 @@
+{
+ "note": "D29-C curated taxonomic targets for the 100-photo reference set. 'identification' records how far the photo can be claimed: species = Commons file title/description matched the scientific name; genus or higher = only a genus/family-level reference photo, labelled as such in the app.",
+ "taxa": {
+  "habu": {
+   "taxon": "Protobothrops flavoviridis",
+   "identification": "species",
+   "ja": "ハブ",
+   "terms": [
+    "Protobothrops flavoviridis"
+   ]
+  },
+  "jelly": {
+   "taxon": "Chironex yamaguchii",
+   "identification": "species",
+   "ja": "ハブクラゲ",
+   "terms": [
+    "Chironex yamaguchii",
+    "Chironex fleckeri"
+   ]
+  },
+  "star": {
+   "taxon": "Acanthaster planci",
+   "identification": "species",
+   "ja": "オニヒトデ",
+   "terms": [
+    "Acanthaster planci",
+    "Acanthaster solaris"
+   ]
+  },
+  "octo": {
+   "taxon": "Hapalochlaena lunulata",
+   "identification": "species",
+   "ja": "ヒョウモンダコ",
+   "terms": [
+    "Hapalochlaena lunulata",
+    "Hapalochlaena"
+   ]
+  },
+  "hime": {
+   "taxon": "Ovophis okinavensis",
+   "identification": "species",
+   "ja": "ヒメハブ",
+   "terms": [
+    "Ovophis okinavensis",
+    "Trimeresurus okinavensis"
+   ]
+  },
+  "taiwan": {
+   "taxon": "Protobothrops mucrosquamatus",
+   "identification": "species",
+   "ja": "タイワンハブ",
+   "terms": [
+    "Protobothrops mucrosquamatus"
+   ]
+  },
+  "stone": {
+   "taxon": "Synanceia verrucosa",
+   "identification": "species",
+   "ja": "オニダルマオコゼ",
+   "terms": [
+    "Synanceia verrucosa"
+   ]
+  },
+  "lion": {
+   "taxon": "Pterois volitans",
+   "identification": "species",
+   "ja": "ミノカサゴ",
+   "terms": [
+    "Pterois volitans",
+    "Pterois"
+   ]
+  },
+  "catfish": {
+   "taxon": "Plotosus lineatus",
+   "identification": "species",
+   "ja": "ゴンズイ",
+   "terms": [
+    "Plotosus lineatus"
+   ]
+  },
+  "urchin": {
+   "taxon": "Diadema setosum",
+   "identification": "species",
+   "ja": "ガンガゼ",
+   "terms": [
+    "Diadema setosum"
+   ]
+  },
+  "cone": {
+   "taxon": "Conus marmoreus",
+   "identification": "genus",
+   "ja": "イモガイの仲間",
+   "terms": [
+    "Conus marmoreus",
+    "Conus geographus",
+    "Conus"
+   ]
+  },
+  "seasnake": {
+   "taxon": "Laticauda semifasciata",
+   "identification": "species",
+   "ja": "エラブウミヘビ",
+   "terms": [
+    "Laticauda semifasciata",
+    "Laticauda"
+   ]
+  },
+  "anemone": {
+   "taxon": "Phyllodiscus semoni",
+   "identification": "species",
+   "ja": "ウンバチイソギンチャク",
+   "terms": [
+    "Phyllodiscus semoni"
+   ]
+  },
+  "physalia": {
+   "taxon": "Physalia physalis",
+   "identification": "species",
+   "ja": "カツオノエボシ",
+   "terms": [
+    "Physalia physalis"
+   ]
+  },
+  "velella": {
+   "taxon": "Velella velella",
+   "identification": "species",
+   "ja": "カツオノカンムリ",
+   "terms": [
+    "Velella velella"
+   ]
+  },
+  "coconut": {
+   "taxon": "Birgus latro",
+   "identification": "species",
+   "ja": "ヤシガニ",
+   "terms": [
+    "Birgus latro"
+   ]
+  },
+  "alocasia": {
+   "taxon": "Alocasia odora",
+   "identification": "species",
+   "ja": "クワズイモ",
+   "terms": [
+    "Alocasia odora"
+   ]
+  },
+  "flower": {
+   "taxon": "Narcissus tazetta",
+   "identification": "genus",
+   "ja": "スイセン類",
+   "terms": [
+    "Narcissus tazetta",
+    "Narcissus"
+   ]
+  },
+  "veratrum": {
+   "taxon": "Veratrum oxysepalum",
+   "identification": "genus",
+   "ja": "バイケイソウ類",
+   "terms": [
+    "Veratrum oxysepalum",
+    "Veratrum album",
+    "Veratrum"
+   ]
+  },
+  "gloriosa": {
+   "taxon": "Gloriosa superba",
+   "identification": "species",
+   "ja": "グロリオサ",
+   "terms": [
+    "Gloriosa superba"
+   ]
+  },
+  "colchicum": {
+   "taxon": "Colchicum autumnale",
+   "identification": "species",
+   "ja": "イヌサフラン",
+   "terms": [
+    "Colchicum autumnale"
+   ]
+  },
+  "snowflake": {
+   "taxon": "Leucojum aestivum",
+   "identification": "species",
+   "ja": "スノーフレーク",
+   "terms": [
+    "Leucojum aestivum"
+   ]
+  },
+  "mush2": {
+   "taxon": "Omphalotus japonicus",
+   "identification": "species",
+   "ja": "ツキヨタケ",
+   "terms": [
+    "Omphalotus japonicus",
+    "Lampteromyces japonicus"
+   ]
+  },
+  "mush3": {
+   "taxon": "Entoloma rhodopolium",
+   "identification": "species",
+   "ja": "クサウラベニタケ",
+   "terms": [
+    "Entoloma rhodopolium"
+   ]
+  },
+  "flowerurchin": {
+   "taxon": "Toxopneustes pileolus",
+   "identification": "species",
+   "ja": "ラッパウニ",
+   "terms": [
+    "Toxopneustes pileolus"
+   ]
+  },
+  "anemone2": {
+   "taxon": "Actinodendron",
+   "identification": "genus",
+   "ja": "フサウンバチイソギンチャク",
+   "terms": [
+    "Actinodendron",
+    "Phyllodiscus"
+   ]
+  },
+  "onioko": {
+   "taxon": "Scorpaenopsis cirrhosa",
+   "identification": "genus",
+   "ja": "オニカサゴの仲間",
+   "terms": [
+    "Scorpaenopsis",
+    "Scorpaena"
+   ]
+  },
+  "smallstone": {
+   "taxon": "Erosa erosa",
+   "identification": "species",
+   "ja": "ヒメオニオコゼ",
+   "terms": [
+    "Erosa erosa"
+   ]
+  },
+  "firecoral": {
+   "taxon": "Millepora dichotoma",
+   "identification": "genus",
+   "ja": "ミレポラサンゴ",
+   "terms": [
+    "Millepora dichotoma",
+    "Millepora"
+   ]
+  },
+  "worm": {
+   "taxon": "Chloeia flava",
+   "identification": "species",
+   "ja": "ウミケムシの仲間",
+   "terms": [
+    "Chloeia flava",
+    "Chloeia"
+   ]
+  },
+  "hydroid": {
+   "taxon": "Aglaophenia",
+   "identification": "genus",
+   "ja": "シロガヤの仲間",
+   "terms": [
+    "Aglaophenia"
+   ]
+  },
+  "iramo": {
+   "taxon": "Macrorhynchia",
+   "identification": "genus",
+   "ja": "イラモ",
+   "terms": [
+    "Macrorhynchia",
+    "stinging hydroid"
+   ]
+  },
+  "lyngbya": {
+   "taxon": "Lyngbya majuscula",
+   "identification": "species",
+   "ja": "リングビア（有毒藻類）",
+   "terms": [
+    "Lyngbya majuscula",
+    "Lyngbya"
+   ]
+  },
+  "hanabusa": {
+   "taxon": "Actiniaria",
+   "identification": "higher",
+   "ja": "ハナブサイソギンチャク",
+   "terms": [
+    "sea anemone",
+    "Actiniaria"
+   ]
+  },
+  "aconite": {
+   "taxon": "Aconitum",
+   "identification": "genus",
+   "ja": "トリカブト類",
+   "terms": [
+    "Aconitum japonicum",
+    "Aconitum"
+   ]
+  },
+  "datura": {
+   "taxon": "Datura stramonium",
+   "identification": "species",
+   "ja": "チョウセンアサガオ類",
+   "terms": [
+    "Datura stramonium"
+   ]
+  },
+  "lycoris": {
+   "taxon": "Lycoris radiata",
+   "identification": "species",
+   "ja": "ヒガンバナ",
+   "terms": [
+    "Lycoris radiata"
+   ]
+  },
+  "pokeweed": {
+   "taxon": "Phytolacca americana",
+   "identification": "species",
+   "ja": "ヨウシュヤマゴボウ",
+   "terms": [
+    "Phytolacca americana"
+   ]
+  },
+  "waterhemlock": {
+   "taxon": "Cicuta virosa",
+   "identification": "species",
+   "ja": "ドクゼリ",
+   "terms": [
+    "Cicuta virosa"
+   ]
+  },
+  "omphalotus": {
+   "taxon": "Tricholoma ustale",
+   "identification": "species",
+   "ja": "カキシメジ",
+   "terms": [
+    "Tricholoma ustale"
+   ]
+  },
+  "amanita": {
+   "taxon": "Amanita virosa",
+   "identification": "species",
+   "ja": "ドクツルタケ",
+   "terms": [
+    "Amanita virosa"
+   ]
+  },
+  "kaentake": {
+   "taxon": "Trichoderma cornu-damae",
+   "identification": "species",
+   "ja": "カエンタケ",
+   "terms": [
+    "Trichoderma cornu-damae",
+    "Podostroma cornu-damae"
+   ]
+  },
+  "puffer": {
+   "taxon": "Takifugu rubripes",
+   "identification": "genus",
+   "ja": "フグの自然毒",
+   "terms": [
+    "Takifugu rubripes",
+    "Takifugu"
+   ]
+  },
+  "potato": {
+   "taxon": "Solanum tuberosum",
+   "identification": "species",
+   "ja": "ジャガイモの自然毒",
+   "terms": [
+    "Solanum tuberosum"
+   ]
+  },
+  "gourd": {
+   "taxon": "Lagenaria siceraria",
+   "identification": "species",
+   "ja": "ユウガオの自然毒",
+   "terms": [
+    "Lagenaria siceraria"
+   ]
+  },
+  "jp_mamushi": {
+   "taxon": "Gloydius blomhoffii",
+   "identification": "species",
+   "ja": "マムシ",
+   "terms": [
+    "Gloydius blomhoffii",
+    "Agkistrodon blomhoffii"
+   ]
+  },
+  "jp_yamakagashi": {
+   "taxon": "Rhabdophis tigrinus",
+   "identification": "species",
+   "ja": "ヤマカガシ",
+   "terms": [
+    "Rhabdophis tigrinus"
+   ]
+  },
+  "jp_flyagaric": {
+   "taxon": "Amanita muscaria",
+   "identification": "species",
+   "ja": "ベニテングタケ",
+   "terms": [
+    "Amanita muscaria"
+   ]
+  },
+  "jp_scopolia": {
+   "taxon": "Scopolia japonica",
+   "identification": "species",
+   "ja": "ハシリドコロ",
+   "terms": [
+    "Scopolia japonica"
+   ]
+  },
+  "ok_canetoad": {
+   "taxon": "Rhinella marina",
+   "identification": "species",
+   "ja": "オオヒキガエル",
+   "terms": [
+    "Rhinella marina",
+    "Bufo marinus"
+   ]
+  },
+  "jp_pantherina": {
+   "taxon": "Amanita pantherina",
+   "identification": "species",
+   "ja": "テングタケ",
+   "terms": [
+    "Amanita pantherina"
+   ]
+  },
+  "jp_hypholoma": {
+   "taxon": "Hypholoma fasciculare",
+   "identification": "species",
+   "ja": "ニガクリタケ",
+   "terms": [
+    "Hypholoma fasciculare"
+   ]
+  },
+  "jp_pleurocybella": {
+   "taxon": "Pleurocybella porrigens",
+   "identification": "species",
+   "ja": "スギヒラタケ",
+   "terms": [
+    "Pleurocybella porrigens"
+   ]
+  },
+  "jp_dokusasako": {
+   "taxon": "Paralepista flaccida",
+   "identification": "species",
+   "ja": "ドクササコ",
+   "terms": [
+    "Paralepista flaccida",
+    "Lepista flaccida"
+   ]
+  },
+  "jp_digitalis": {
+   "taxon": "Digitalis purpurea",
+   "identification": "species",
+   "ja": "ジギタリス",
+   "terms": [
+    "Digitalis purpurea"
+   ]
+  },
+  "jp_oleander": {
+   "taxon": "Nerium oleander",
+   "identification": "species",
+   "ja": "キョウチクトウ",
+   "terms": [
+    "Nerium oleander"
+   ]
+  },
+  "jp_lilyvalley": {
+   "taxon": "Convallaria majalis",
+   "identification": "species",
+   "ja": "スズラン",
+   "terms": [
+    "Convallaria majalis"
+   ]
+  },
+  "ok_parrotfish": {
+   "taxon": "Scarus ovifrons",
+   "identification": "species",
+   "ja": "アオブダイ",
+   "terms": [
+    "Scarus ovifrons"
+   ]
+  },
+  "ok_boxfish": {
+   "taxon": "Ostracion immaculatus",
+   "identification": "species",
+   "ja": "ハコフグ",
+   "terms": [
+    "Ostracion immaculatus",
+    "Ostracion"
+   ]
+  },
+  "jp_neptunea": {
+   "taxon": "Neptunea polycostata",
+   "identification": "genus",
+   "ja": "エゾバイ科巻貝",
+   "terms": [
+    "Neptunea polycostata",
+    "Neptunea"
+   ]
+  },
+  "d17_entoloma": {
+   "taxon": "Entoloma sinuatum",
+   "identification": "species",
+   "ja": "クサウラベニタケ",
+   "terms": [
+    "Entoloma sinuatum"
+   ]
+  },
+  "d17_verna": {
+   "taxon": "Amanita verna",
+   "identification": "species",
+   "ja": "シロタマゴテングタケ",
+   "terms": [
+    "Amanita verna"
+   ]
+  },
+  "d17_tamago": {
+   "taxon": "Amanita javanica",
+   "identification": "genus",
+   "ja": "タマゴタケモドキ",
+   "terms": [
+    "Amanita javanica",
+    "Amanita hemibapha"
+   ]
+  },
+  "d17_boletus": {
+   "taxon": "Boletus",
+   "identification": "genus",
+   "ja": "ドクヤマドリ",
+   "terms": [
+    "Boletus venenatus",
+    "Boletus"
+   ]
+  },
+  "d17_russula": {
+   "taxon": "Russula subnigricans",
+   "identification": "species",
+   "ja": "ニセクロハツ",
+   "terms": [
+    "Russula subnigricans"
+   ]
+  },
+  "d17_scleroderma": {
+   "taxon": "Scleroderma citrinum",
+   "identification": "genus",
+   "ja": "ニセショウロ",
+   "terms": [
+    "Scleroderma citrinum",
+    "Scleroderma"
+   ]
+  },
+  "d17_tricholoma": {
+   "taxon": "Tricholoma",
+   "identification": "genus",
+   "ja": "ネズミシメジ",
+   "terms": [
+    "Tricholoma virgatum",
+    "Tricholoma"
+   ]
+  },
+  "d17_clitocybe": {
+   "taxon": "Clitocybe nebularis",
+   "identification": "species",
+   "ja": "ハイイロシメジ",
+   "terms": [
+    "Clitocybe nebularis"
+   ]
+  },
+  "d17_psilocybe": {
+   "taxon": "Psilocybe argentipes",
+   "identification": "species",
+   "ja": "ヒカゲシビレタケ",
+   "terms": [
+    "Psilocybe argentipes"
+   ]
+  },
+  "d17_galerina": {
+   "taxon": "Galerina marginata",
+   "identification": "genus",
+   "ja": "ヒメアジロガサ",
+   "terms": [
+    "Galerina marginata",
+    "Galerina"
+   ]
+  },
+  "d17_hydrangea": {
+   "taxon": "Hydrangea macrophylla",
+   "identification": "species",
+   "ja": "アジサイ",
+   "terms": [
+    "Hydrangea macrophylla"
+   ]
+  },
+  "d17_amacha": {
+   "taxon": "Hydrangea serrata",
+   "identification": "species",
+   "ja": "アマチャ",
+   "terms": [
+    "Hydrangea serrata"
+   ]
+  },
+  "d17_gelsemium": {
+   "taxon": "Gelsemium sempervirens",
+   "identification": "species",
+   "ja": "カロライナジャスミン",
+   "terms": [
+    "Gelsemium sempervirens"
+   ]
+  },
+  "d17_rhododendron": {
+   "taxon": "Rhododendron degronianum",
+   "identification": "genus",
+   "ja": "シャクナゲ",
+   "terms": [
+    "Rhododendron degronianum",
+    "Rhododendron"
+   ]
+  },
+  "d17_zephyranthes": {
+   "taxon": "Zephyranthes candida",
+   "identification": "species",
+   "ja": "タマスダレ",
+   "terms": [
+    "Zephyranthes candida"
+   ]
+  },
+  "d17_brugmansia": {
+   "taxon": "Brugmansia suaveolens",
+   "identification": "species",
+   "ja": "キダチチョウセンアサガオ",
+   "terms": [
+    "Brugmansia suaveolens",
+    "Brugmansia"
+   ]
+  },
+  "d17_arisaema": {
+   "taxon": "Arisaema serratum",
+   "identification": "genus",
+   "ja": "テンナンショウ類",
+   "terms": [
+    "Arisaema serratum",
+    "Arisaema"
+   ]
+  },
+  "d17_conium": {
+   "taxon": "Conium maculatum",
+   "identification": "species",
+   "ja": "ドクニンジン",
+   "terms": [
+    "Conium maculatum"
+   ]
+  },
+  "d17_symplocarpus": {
+   "taxon": "Symplocarpus foetidus",
+   "identification": "genus",
+   "ja": "ヒメザゼンソウ",
+   "terms": [
+    "Symplocarpus foetidus",
+    "Symplocarpus"
+   ]
+  },
+  "d17_runnerbean": {
+   "taxon": "Phaseolus coccineus",
+   "identification": "species",
+   "ja": "ベニバナインゲン",
+   "terms": [
+    "Phaseolus coccineus"
+   ]
+  },
+  "d17_nagazuka": {
+   "taxon": "Stichaeus grigorjewi",
+   "identification": "species",
+   "ja": "ナガズカ",
+   "terms": [
+    "Stichaeus grigorjewi",
+    "Stichaeus"
+   ]
+  },
+  "d17_carp": {
+   "taxon": "Cyprinus carpio",
+   "identification": "species",
+   "ja": "コイ",
+   "terms": [
+    "Cyprinus carpio"
+   ]
+  },
+  "d17_eel": {
+   "taxon": "Anguilla japonica",
+   "identification": "genus",
+   "ja": "ウナギ類",
+   "terms": [
+    "Anguilla japonica",
+    "Anguilla"
+   ]
+  },
+  "d17_ishinagi": {
+   "taxon": "Stereolepis doederleini",
+   "identification": "species",
+   "ja": "イシナギ",
+   "terms": [
+    "Stereolepis doederleini",
+    "Stereolepis ischinagi"
+   ]
+  },
+  "d17_kinshibai": {
+   "taxon": "Hypericum patulum",
+   "identification": "genus",
+   "ja": "キンシバイ",
+   "terms": [
+    "Hypericum patulum",
+    "Hypericum"
+   ]
+  },
+  "d17_abalone": {
+   "taxon": "Haliotis discus",
+   "identification": "genus",
+   "ja": "アワビ類",
+   "terms": [
+    "Haliotis discus",
+    "Haliotis"
+   ]
+  },
+  "d17_centipede": {
+   "taxon": "Scolopendra subspinipes",
+   "identification": "genus",
+   "ja": "ムカデ類",
+   "terms": [
+    "Scolopendra subspinipes",
+    "Scolopendra"
+   ]
+  },
+  "d17_hornet": {
+   "taxon": "Vespa mandarinia",
+   "identification": "genus",
+   "ja": "スズメバチ類",
+   "terms": [
+    "Vespa mandarinia",
+    "Vespa"
+   ]
+  },
+  "d17_redback": {
+   "taxon": "Latrodectus hasselti",
+   "identification": "species",
+   "ja": "セアカゴケグモ",
+   "terms": [
+    "Latrodectus hasselti"
+   ]
+  },
+  "d17_brownwidow": {
+   "taxon": "Latrodectus geometricus",
+   "identification": "species",
+   "ja": "ハイイロゴケグモ",
+   "terms": [
+    "Latrodectus geometricus"
+   ]
+  },
+  "tw_cobra": {
+   "taxon": "Naja atra",
+   "identification": "species",
+   "ja": "眼鏡蛇",
+   "terms": [
+    "Naja atra"
+   ]
+  },
+  "tw_krait": {
+   "taxon": "Bungarus multicinctus",
+   "identification": "species",
+   "ja": "雨傘節",
+   "terms": [
+    "Bungarus multicinctus"
+   ]
+  },
+  "tw_pitviper": {
+   "taxon": "Protobothrops mucrosquamatus",
+   "identification": "species",
+   "ja": "龜殼花",
+   "terms": [
+    "Protobothrops mucrosquamatus"
+   ]
+  },
+  "tw_hundredpace": {
+   "taxon": "Deinagkistrodon acutus",
+   "identification": "species",
+   "ja": "百步蛇",
+   "terms": [
+    "Deinagkistrodon acutus"
+   ]
+  },
+  "tw_greenpit": {
+   "taxon": "Trimeresurus stejnegeri",
+   "identification": "species",
+   "ja": "赤尾青竹絲",
+   "terms": [
+    "Trimeresurus stejnegeri"
+   ]
+  },
+  "tw_russells": {
+   "taxon": "Daboia siamensis",
+   "identification": "species",
+   "ja": "鎖鏈蛇",
+   "terms": [
+    "Daboia siamensis",
+    "Daboia russelii"
+   ]
+  },
+  "hk_bamboo": {
+   "taxon": "Trimeresurus albolabris",
+   "identification": "species",
+   "ja": "Bamboo pit viper",
+   "terms": [
+    "Trimeresurus albolabris"
+   ]
+  },
+  "sg_spitting": {
+   "taxon": "Naja sumatrana",
+   "identification": "species",
+   "ja": "Equatorial spitting cobra",
+   "terms": [
+    "Naja sumatrana"
+   ]
+  },
+  "asia_kingcobra": {
+   "taxon": "Ophiophagus hannah",
+   "identification": "species",
+   "ja": "キングコブラ類",
+   "terms": [
+    "Ophiophagus hannah"
+   ]
+  },
+  "asia_hornet_reference": {
+   "taxon": "Vespa velutina",
+   "identification": "genus",
+   "ja": "スズメバチ類（参考展示）",
+   "terms": [
+    "Vespa velutina"
+   ]
+  }
+ }
+}

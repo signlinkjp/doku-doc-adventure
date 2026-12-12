@@ -1,0 +1,60 @@
+{
+  "status": "source metadata only; no binary acquired; species review required before medical release",
+  "photos": [
+    {
+      "id": "habu",
+      "file": "Protobothrops_flavoviridis_285176627.jpg",
+      "taxon": "Protobothrops flavoviridis",
+      "author": "Simon Colenutt",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Protobothrops_flavoviridis_285176627.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Protobothrops_flavoviridis_285176627.jpg",
+      "local": ""
+    },
+    {
+      "id": "lion",
+      "file": "Pterois_volitans_485729175.jpg",
+      "taxon": "Pterois volitans",
+      "author": "Pierre Pericard",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Pterois_volitans_485729175.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Pterois_volitans_485729175.jpg",
+      "local": ""
+    },
+    {
+      "id": "octo",
+      "file": "Greater_blue-ringed_octopus_(Hapalochlaena_lunulata).jpg",
+      "taxon": "Hapalochlaena lunulata",
+      "author": "Rickard Zerpe",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Greater_blue-ringed_octopus_(Hapalochlaena_lunulata).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Greater_blue-ringed_octopus_%28Hapalochlaena_lunulata%29.jpg",
+      "local": ""
+    },
+    {
+      "id": "jp_oleander",
+      "file": "Oleandro_(Nerium_Oleander).jpg",
+      "taxon": "Nerium oleander",
+      "author": "PROPOLI87",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Oleandro_(Nerium_Oleander).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Oleandro_%28Nerium_Oleander%29.jpg",
+      "local": ""
+    },
+    {
+      "id": "physalia",
+      "file": "Physalia_physalis,_SC,_BR_imported_from_iNaturalist_photo_618677344.jpg",
+      "taxon": "Physalia physalis",
+      "author": "André Ambrozio",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Physalia_physalis%2C_SC%2C_BR_imported_from_iNaturalist_photo_618677344.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Physalia_physalis%2C_SC%2C_BR_imported_from_iNaturalist_photo_618677344.jpg",
+      "local": ""
+    }
+  ]
+}

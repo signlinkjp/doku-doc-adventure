@@ -39,7 +39,7 @@
  "treesStatus": {
   "loaded": true,
   "tries": 0,
-  "draws": 180,
+  "draws": 144,
   "ready": {
    "islandTree": [
     {
@@ -98,8 +98,8 @@
   "state": "ready",
   "loaded": true,
   "gpu": true,
-  "draws": 5,
-  "tri": 93810,
+  "draws": 6,
+  "tri": 112572,
   "joints": 5,
   "animated": [
    1,
@@ -149,14 +149,14 @@
    "loaded": true,
    "state": "ready",
    "playing": [
-    "cicada",
     "wind-leaves",
-    "birds"
+    "birds",
+    "cicada"
    ],
    "cache": [
-    "cicada",
     "wind-leaves",
-    "birds"
+    "birds",
+    "cicada"
    ],
    "bytes": 4939200,
    "pending": [],

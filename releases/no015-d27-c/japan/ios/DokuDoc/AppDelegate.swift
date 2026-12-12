@@ -1,5 +1,6 @@
 import UIKit
 import WebKit
+import AVFoundation
 
 @main
 final class AppDelegate: UIResponder, UIApplicationDelegate {
@@ -10,6 +11,9 @@ final class AppDelegate: UIResponder, UIApplicationDelegate {
         window.makeKeyAndVisible()
         self.window = window
         return true
+    }
+    func applicationDidBecomeActive(_ application: UIApplication) {
+        (window?.rootViewController as? GameViewController)?.resumeGameAudio()
     }
     func applicationWillResignActive(_ application: UIApplication) {
         (window?.rootViewController as? GameViewController)?.suspendGame()
@@ -45,6 +49,7 @@ final class GameViewController: UIViewController, WKNavigationDelegate, WKUIDele
         let config = WKWebViewConfiguration()
         config.websiteDataStore = .default()
         config.allowsInlineMediaPlayback = true
+        config.mediaTypesRequiringUserActionForPlayback = []
         config.userContentController.add(self, name: "dokuSave")
         config.userContentController.add(self, name: "dokuQuizSave")
         web = WKWebView(frame: .zero, configuration: config)
@@ -85,6 +90,12 @@ final class GameViewController: UIViewController, WKNavigationDelegate, WKUIDele
             uc.addUserScript(WKUserScript(source: script, injectionTime: .atDocumentStart, forMainFrameOnly: true))
         }
         web.loadFileURL(url, allowingReadAccessTo: url.deletingLastPathComponent())
+    }
+    func resumeGameAudio() {
+        do {
+            try AVAudioSession.sharedInstance().setCategory(.playback, mode: .default, options: [.mixWithOthers])
+            try AVAudioSession.sharedInstance().setActive(true)
+        } catch { NSLog("DokuDoc audio session: %@", String(describing: error)) }
     }
     func suspendGame() { web?.evaluateJavaScript("window.DokuQuizStorage?.flush();window.dokuSuspend?.()", completionHandler: nil) }
     func userContentController(_ userContentController: WKUserContentController, didReceive message: WKScriptMessage) {

@@ -1,0 +1,707 @@
+{
+  "goal": 100,
+  "downloaded": 0,
+  "approved": 0,
+  "targets": [
+    {
+      "id": "habu",
+      "name": "ハブ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "jelly",
+      "name": "ハブクラゲ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "star",
+      "name": "オニヒトデ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "octo",
+      "name": "ヒョウモンダコの仲間",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "hime",
+      "name": "ヒメハブ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "taiwan",
+      "name": "タイワンハブ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "stone",
+      "name": "オニダルマオコゼ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "lion",
+      "name": "ミノカサゴの仲間",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "catfish",
+      "name": "ゴンズイ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "urchin",
+      "name": "ガンガゼ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "cone",
+      "name": "イモガイの仲間",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "seasnake",
+      "name": "ウミヘビの仲間",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "anemone",
+      "name": "ウンバチイソギンチャク",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "physalia",
+      "name": "カツオノエボシ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "velella",
+      "name": "カツオノカンムリ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "coconut",
+      "name": "ヤシガニの自然毒",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "alocasia",
+      "name": "クワズイモ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "flower",
+      "name": "スイセン類",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "veratrum",
+      "name": "バイケイソウ類",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "gloriosa",
+      "name": "グロリオサ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "colchicum",
+      "name": "イヌサフラン",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "snowflake",
+      "name": "スノーフレーク",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "mush2",
+      "name": "ツキヨタケ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "mush3",
+      "name": "クサウラベニタケ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "flowerurchin",
+      "name": "ラッパウニ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "anemone2",
+      "name": "フサウンバチイソギンチャク",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "onioko",
+      "name": "オニカサゴの仲間",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "smallstone",
+      "name": "ヒメオニオコゼ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "firecoral",
+      "name": "ミレポラサンゴ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "worm",
+      "name": "ウミケムシの仲間",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "hydroid",
+      "name": "シロガヤの仲間",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "iramo",
+      "name": "イラモ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "lyngbya",
+      "name": "リングビア（有毒藻類）",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "hanabusa",
+      "name": "ハナブサイソギンチャク",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "aconite",
+      "name": "トリカブト類",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "datura",
+      "name": "チョウセンアサガオ類",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "lycoris",
+      "name": "ヒガンバナ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "pokeweed",
+      "name": "ヨウシュヤマゴボウ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "waterhemlock",
+      "name": "ドクゼリ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "omphalotus",
+      "name": "カキシメジ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "amanita",
+      "name": "ドクツルタケ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "kaentake",
+      "name": "カエンタケ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "puffer",
+      "name": "フグの自然毒",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "potato",
+      "name": "ジャガイモの自然毒",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "gourd",
+      "name": "ユウガオの自然毒",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "jp_mamushi",
+      "name": "マムシ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "jp_yamakagashi",
+      "name": "ヤマカガシ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "jp_flyagaric",
+      "name": "ベニテングタケ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "jp_scopolia",
+      "name": "ハシリドコロ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "ok_canetoad",
+      "name": "オオヒキガエル（八重山の外来種教材）",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "jp_pantherina",
+      "name": "テングタケ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "jp_hypholoma",
+      "name": "ニガクリタケ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "jp_pleurocybella",
+      "name": "スギヒラタケ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "jp_dokusasako",
+      "name": "ドクササコ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "jp_digitalis",
+      "name": "ジギタリス",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "jp_oleander",
+      "name": "キョウチクトウ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "jp_lilyvalley",
+      "name": "スズラン",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "ok_parrotfish",
+      "name": "アオブダイの自然毒",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "ok_boxfish",
+      "name": "ハコフグの自然毒",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "jp_neptunea",
+      "name": "エゾバイ科巻貝の自然毒",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_entoloma",
+      "name": "クサウラベニタケ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_verna",
+      "name": "シロタマゴテングタケ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_tamago",
+      "name": "タマゴタケモドキ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_boletus",
+      "name": "ドクヤマドリ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_russula",
+      "name": "ニセクロハツ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_scleroderma",
+      "name": "ニセショウロ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_tricholoma",
+      "name": "ネズミシメジ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_clitocybe",
+      "name": "ハイイロシメジ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_psilocybe",
+      "name": "ヒカゲシビレタケ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_galerina",
+      "name": "ヒメアジロガサ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_hydrangea",
+      "name": "アジサイ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_amacha",
+      "name": "アマチャ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_gelsemium",
+      "name": "カロライナジャスミン",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_rhododendron",
+      "name": "シャクナゲ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_zephyranthes",
+      "name": "タマスダレ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_brugmansia",
+      "name": "キダチチョウセンアサガオ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_arisaema",
+      "name": "テンナンショウ類",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_conium",
+      "name": "ドクニンジン",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_symplocarpus",
+      "name": "ヒメザゼンソウ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_runnerbean",
+      "name": "ベニバナインゲンの自然毒",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_nagazuka",
+      "name": "ナガズカの自然毒",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_carp",
+      "name": "コイの胆のう毒",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_eel",
+      "name": "ウナギ類の血清毒",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_ishinagi",
+      "name": "イシナギのビタミンA過剰",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_kinshibai",
+      "name": "キンシバイの自然毒",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_abalone",
+      "name": "アワビ類の光過敏症",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_centipede",
+      "name": "ムカデ類",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_hornet",
+      "name": "スズメバチ類",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_redback",
+      "name": "セアカゴケグモ（国内編）",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "d17_brownwidow",
+      "name": "ハイイロゴケグモ",
+      "taxon": null,
+      "region": "Japan/Okinawa",
+      "status": "needs taxonomic review"
+    },
+    {
+      "id": "tw_cobra",
+      "name": "眼鏡蛇",
+      "taxon": "Naja atra",
+      "region": "asia_east",
+      "status": "research station; photo review required"
+    },
+    {
+      "id": "tw_krait",
+      "name": "雨傘節",
+      "taxon": "Bungarus multicinctus",
+      "region": "asia_east",
+      "status": "research station; photo review required"
+    },
+    {
+      "id": "tw_pitviper",
+      "name": "龜殼花（既存タイワンハブの地域別教材を再利用予定）",
+      "taxon": "Protobothrops mucrosquamatus",
+      "region": "asia_east",
+      "status": "research station; photo review required"
+    },
+    {
+      "id": "tw_hundredpace",
+      "name": "百步蛇",
+      "taxon": "Deinagkistrodon acutus",
+      "region": "asia_east",
+      "status": "research station; photo review required"
+    },
+    {
+      "id": "tw_greenpit",
+      "name": "赤尾青竹絲",
+      "taxon": "Trimeresurus stejnegeri",
+      "region": "asia_east",
+      "status": "research station; photo review required"
+    },
+    {
+      "id": "tw_russells",
+      "name": "鎖鏈蛇",
+      "taxon": "Daboia siamensis",
+      "region": "asia_east",
+      "status": "research station; photo review required"
+    },
+    {
+      "id": "hk_bamboo",
+      "name": "Bamboo pit viper",
+      "taxon": "Trimeresurus albolabris",
+      "region": "asia_east",
+      "status": "research station; photo review required"
+    },
+    {
+      "id": "sg_spitting",
+      "name": "Equatorial spitting cobra",
+      "taxon": "Naja sumatrana",
+      "region": "asia_southeast",
+      "status": "research station; photo review required"
+    },
+    {
+      "id": "asia_kingcobra",
+      "name": "キングコブラ類",
+      "taxon": "Ophiophagus spp. (model identity unverified)",
+      "region": "asia_southeast",
+      "status": "research station; photo review required"
+    },
+    {
+      "id": "asia_hornet_reference",
+      "name": "スズメバチ類（参考展示）",
+      "taxon": "Vespa spp. (model identity unverified)",
+      "region": "asia_east",
+      "status": "research station; photo review required"
+    }
+  ]
+}
