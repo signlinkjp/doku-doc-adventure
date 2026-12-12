@@ -164,6 +164,11 @@ jobs:
           sw_vers
           xcode-select -p
           xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version
+          SDK="$(xcrun --sdk iphoneos --show-sdk-version)"
+          test "${SDK%%.*}" -ge 26
+          xcodebuild -help > "$RUNNER_TEMP/xcodebuild-help.txt" 2>&1
+          grep -q testFlightInternalTestingOnly "$RUNNER_TEMP/xcodebuild-help.txt"
 
       - name: Verify the project settings
         run: |
