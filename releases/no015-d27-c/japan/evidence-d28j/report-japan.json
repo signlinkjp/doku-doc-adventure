@@ -39,7 +39,7 @@
  "treesStatus": {
   "loaded": true,
   "tries": 0,
-  "draws": 288,
+  "draws": 282,
   "ready": {
    "islandTree": [
     {
@@ -98,8 +98,8 @@
   "state": "ready",
   "loaded": true,
   "gpu": true,
-  "draws": 16,
-  "tri": 300192,
+  "draws": 3,
+  "tri": 56286,
   "joints": 5,
   "animated": [
    1,
