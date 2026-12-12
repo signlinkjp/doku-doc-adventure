@@ -18,7 +18,8 @@ python3 releases/no015-d27-c/patches/d27c/sync_release.py releases/no015-d27-c
 - `japan/web/index.html` … クイックメニューに `#quizLabBtn` / `#quizDictBtn` と `.labline` の CSS（合計 +821B）
 - `japan/web/app/main.js` … `loadQuizLab()` / `openQuizLab()` の小さなブートストラップ、図鑑（`#quizLabOpen` / `#quizDictOpen`）と博士の研究所（`#docQuizLab` / `#docQuizDict`）からの導線
 - `japan/web/quiz-lab/lab.js` … 遅延ローダー・オーバーレイ・戻り先・画面切替時のスクロール復帰
-- `japan/web/quiz-lab/storage.js` … `doku.quiz.lab.*` の保存。iOS では `dokuQuizSave` ブリッジ経由でネイティブ `QuizStore` へ書き抜け
+- `japan/web/quiz-lab/storage.js` … `doku.quiz.lab.*` の保存。D28-A 以降は `window.localStorage` を差し替えず、`DokuQuizStorage.store` だけが `dokuQuizSave` ブリッジ経由でネイティブ `QuizStore`（`DokuDocJapan/quiz-v1.json`）へ書き抜ける。ゲームのセーブ（`save-v1.json`）とは keys も経路も分離したまま
+- `japan/web/quiz-lab/ui.js` … QL-007 とバイト一致。保存だけ `DokuQuizStorage.store` 経由（未定義なら localStorage へフォールバック）
 - `japan/web/quiz-lab/lab.css` … 本編の配色に合わせたスコープ付きスタイル
 - `japan/web/test_quizlab_d27c.py` … 組み込みE2E（42項目）
 

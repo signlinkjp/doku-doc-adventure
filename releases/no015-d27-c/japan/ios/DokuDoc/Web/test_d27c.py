@@ -84,6 +84,28 @@ def main():
         ck('habitat note text shows the label and the fictional caveat',
            ev('(()=>{const e=entries.find(e=>e.id==="habu");return habitatNote27C(e).includes("生息環境")&&habitatNote27C(e).includes("架空")})()'))
         ck('exhibits stay exhibits', ev('entries.filter(e=>e.habitatD27&&e.habitatD27.mode==="exhibit").length===24'))
+        ck('D28-C regional sites do not expand canonical curriculum',
+           ev('["forest","town","beach","sea","mainland"].every(z=>sightingsForD28C(z).length>0)&&entries.every(e=>!e.sightingD28)'))
+        ck('D28-C repeated sites respect collisions and habitat tags',
+           ev('["forest","town","beach","sea","mainland"].every(z=>sightingsForD28C(z).every(e=>clearAtD26(z,e.x,e.z)&&e.habitatD27.habitats.some(h=>habitatAt27C(z,e.x,e.z).has(h))))'))
+        ck('D28-C repeated sites share canonical questions',
+           ev('["forest","town","beach","sea","mainland"].every(z=>sightingsForD28C(z).every(e=>JSON.stringify(questionsD12(e))===JSON.stringify(questionsD12(e.curriculumEntryD28))))'))
+        ck('D28-C wildlife model budgets preserve marker coverage',
+           ev('(()=>{const l=Array.from({length:30},(_,i)=>({x:5+i*.3,z:5}));return ["low","auto","high"].every((q,i)=>{const p=wildlifeDrawPlanD28C(l,5,5,q);return p.full.length===[5,8,12][i]&&p.full.length+p.markers.length===30})})()'))
+        ck('D28-C museum and unreviewed overseas areas not populated',
+           ev('!sightingsForD28C("museum").length&&!sightingsForD28C("asia_east").length'))
+
+        ck('D28-B town sightings exist without expanding the curriculum',
+           ev('townSightingsD28.length>=30&&new Set(townSightingsD28.map(e=>e.id)).size>=5&&entries.every(e=>!e.sightingD28)'))
+        ck('D28-B town sightings clear of colliders and match habitat',
+           ev('townSightingsD28.every(e=>clearAtD26(e.zone,e.x,e.z)&&e.habitatD27.habitats.some(h=>habitatAt27C(e.zone,e.x,e.z).has(h)))'))
+        ck('D28-B original quiz questions are used for repeated sightings',
+           ev('townSightingsD28.every(e=>JSON.stringify(questionsD12(e))===JSON.stringify(questionsD12(e.curriculumEntryD28)))'))
+        ck('D28-B town entry has a nearby wildlife sighting',
+           ev('townSightingsD28.some(e=>Math.hypot(e.x-5,e.z-5)<8)'))
+        ck('D28-B town observation guides remain available after collection',
+           ev('(()=>{const old={zone:S.zone,x:S.x,z:S.z,observed:S.observed};try{S.zone="town";S.x=75;S.z=75;S.observed=zoneEntriesD26("town").map(e=>e.id);return exploreHint27().includes(locale()==="ja"?"再観察":"Revisit")}finally{Object.assign(S,old)}})()'))
+
         if MODE != 'japan':
             ck('all 100 Japan lessons carry their habitat record in the dev build too',
                ev('Object.keys(HAB27).every(id=>{const e=entries.find(x=>x.id===id);return !!e&&!!e.habitatD27})'))
@@ -129,6 +151,20 @@ def main():
         print('SPREAD', spread, flush=True)
         ck('creature spread kept (mainland > 120, sea > 80)', spread['mainland']['span'] > 120 and spread['sea']['span'] > 80, spread['mainland'])
 
+        # D28-D: check waypoint plans, collision samples and discovery state.
+        ck('D28-D wildlife waypoint paths stay clear',
+           ev('(()=>{let n=0;for(const z of D27Z)for(const e of sightingsForD28C(z)){const s=roamStateD28D(e);if(!s)continue;n++;for(let i=0;i<=100;i++){const x=s.x+s.dx*i/100,p=s.z+s.dz*i/100;if(!clearAtD26(z,x,p))return false}}return n>=100})()'))
+        ck('D28-D canonical curriculum never receives roaming state',
+           ev('entries.every(e=>roamStateD28D(e)===null)'))
+        ck('D28-D motion freezes near player and does not award discovery credit',
+           ev('(()=>{const e=sightingsForD28C("forest").find(e=>roamStateD28D(e));if(!e)return false;const old={zone:S.zone,x:S.x,z:S.z,observed:S.observed,master:S.master,rp:S.rp},clock=lastRoamD28D,prev=noticeUntil;try{S.zone=e.zone;S.x=e.x;S.z=e.z;let x=e.x,z=e.z;advanceWildlifeD28D(performance.now());return e.x===x&&e.z===z&&S.rp===old.rp&&S.observed===old.observed}finally{Object.assign(S,old);lastRoamD28D=clock;noticeUntil=prev}})()'))
+        ck('D28-D observation marker remains bounded',
+           ev('D27Z.size===5&&[...D27Z].every(z=>sightingsForD28C(z).every(e=>{const m=sightingMarkerD28D(e,1000);return m.size>=.22&&m.size<=.311&&typeof m.color==="string"}))'))
+        # D28-E: gait must track movement and be quiet during pauses.
+        ck('D28-E gait quiet during rest, alternate legs while moving',
+           ev('(()=>{const e=sightingsForD28C("town").find(e=>roamStateD28D(e));if(!e)return false;const s=roamStateD28D(e),old={rest:s.rest,lastMove:s.lastMove};try{s.rest=1;s.lastMove=1000;const a=gaitD28E(e,1000);s.rest=0;const b=gaitD28E(e,1000);return a.activity===0&&Math.abs(a.step(0))<=.12&&b.activity===1&&Math.abs(b.step(0)+b.step(1))<1e-9&&gaitD28E(e,1181).activity===0}finally{Object.assign(s,old)}})()'))
+        ck('D28-E exhibits remain stationary and gait is finite',
+           ev('entries.filter(e=>e.habitatD27?.mode==="exhibit").every(e=>gaitD28E(e,1000).activity===0)&&[...D27Z].every(z=>sightingsForD28C(z).every(e=>{const g=gaitD28E(e,5000);return Number.isFinite(g.phase)&&Number.isFinite(g.step(3))&&Math.abs(g.step(3))<=1}))'))
         # ---------- rendering ----------
         rows = []
         for zone in (['forest', 'mainland', 'town', 'beach', 'sea', 'museum'] if MODE == 'japan' else ['forest', 'mainland', 'asia_east']):
