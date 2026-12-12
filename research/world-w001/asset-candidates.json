@@ -1,0 +1,86 @@
+[
+  {
+    "name": "ヒメハブ",
+    "topic": "hime",
+    "source": "https://sketchfab.com/3d-models/cc0-okinawa-pit-viper-o-okinavensis-18858ce6cc7c4a74b7f208a1c3a7b195",
+    "license_listing": "CC0",
+    "use": "既存教材の種一致スキャン候補",
+    "new_to_previous_csv": true,
+    "acquisition": "未取得",
+    "publish_allowed": false,
+    "bytes": null,
+    "sha256": null
+  },
+  {
+    "name": "ニホンマムシ別モデル",
+    "topic": "jp_mamushi",
+    "source": "https://sketchfab.com/3d-models/cc0-japanese-pit-viper-g-blomhoffii-47b980b2cbff4c9287c568e70112fb40",
+    "license_listing": "CC0",
+    "use": "既存候補と品質比較",
+    "new_to_previous_csv": true,
+    "acquisition": "未取得",
+    "publish_allowed": false,
+    "bytes": null,
+    "sha256": null
+  },
+  {
+    "name": "シマヘビ",
+    "topic": null,
+    "source": "https://sketchfab.com/3d-models/cc0-striped-snake-elaphe-quadrivirgata-da5064cb57334497949af1e787b70e77",
+    "license_listing": "CC0",
+    "use": "非毒生物との比較専用・毒生物として扱わない",
+    "new_to_previous_csv": true,
+    "acquisition": "未取得",
+    "publish_allowed": false,
+    "bytes": null,
+    "sha256": null
+  },
+  {
+    "name": "シロマダラ",
+    "topic": null,
+    "source": "https://sketchfab.com/3d-models/cc0-dinodon-orientale-75cd01d43c6d47ca843327919e536cac",
+    "license_listing": "CC0",
+    "use": "比較専用・分類と種の確認後に使用",
+    "new_to_previous_csv": true,
+    "acquisition": "未取得",
+    "publish_allowed": false,
+    "bytes": null,
+    "sha256": null
+  },
+  {
+    "name": "Prionastraea spectabilis 標本",
+    "topic": null,
+    "source": "https://3d.si.edu/object/3d/prionastraea-spectabilis%3Ad5bea90f-8442-4f59-815e-88c63671c7c9",
+    "license_listing": "CC0",
+    "use": "サンゴ骨格の展示・生体の色や現地分布を推定しない",
+    "new_to_previous_csv": true,
+    "acquisition": "未取得",
+    "publish_allowed": false,
+    "bytes": null,
+    "sha256": null
+  },
+  {
+    "name": "Astraea (Fissicella) cellulosa 標本",
+    "topic": null,
+    "source": "https://3d.si.edu/object/3d/astraea-fissicella-cellulosa%3Aa50e1d06-292e-44d9-8526-4c1d2e1d8f01",
+    "license_listing": "CC0",
+    "use": "標本の比較・分類確認後",
+    "new_to_previous_csv": true,
+    "acquisition": "未取得",
+    "publish_allowed": false,
+    "bytes": null,
+    "sha256": null
+  },
+  {
+    "name": "苔岩セット",
+    "topic": null,
+    "source": "https://polyhaven.com/a/rock_moss_set_01",
+    "license_listing": "CC0",
+    "use": "森林景観",
+    "new_to_previous_csv": false,
+    "acquisition": "未取得",
+    "publish_allowed": false,
+    "bytes": null,
+    "sha256": null
+  }
+]

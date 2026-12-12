@@ -1,0 +1,1552 @@
+[
+  {
+    "legacy_id": "habu",
+    "name": "ハブ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "forest",
+        "grass"
+      ],
+      "label": "林縁の草むら・水辺",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "venom"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "fungi",
+    "name": "毒キノコが疑われる誤食",
+    "scope": "legacy_lesson",
+    "habitat": null,
+    "dictionary_ids": [],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "jelly",
+    "name": "ハブクラゲ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "shallow_water",
+        "sandy_bottom"
+      ],
+      "label": "浅い海・砂浜近く",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "cnidaria"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "star",
+    "name": "オニヒトデ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "reef",
+        "reef_garden"
+      ],
+      "label": "サンゴ礁の礁池〜礁斜面",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "spine"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "octo",
+    "name": "ヒョウモンダコの仲間",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "reef",
+        "reef_garden",
+        "sandy_bottom"
+      ],
+      "label": "サンゴ礁の隙間・砂底",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "ttx"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "cleaner",
+    "name": "家庭内の有害物質誤飲",
+    "scope": "legacy_lesson",
+    "habitat": null,
+    "dictionary_ids": [],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "hime",
+    "name": "ヒメハブ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "forest",
+        "grass"
+      ],
+      "label": "林床の落ち葉・草むら",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "venom"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "taiwan",
+    "name": "タイワンハブ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "forest",
+        "grass"
+      ],
+      "label": "林縁の草むら",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "venom"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "stone",
+    "name": "オニダルマオコゼ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "sandy_bottom",
+        "reef"
+      ],
+      "label": "砂底に潜む",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "spine"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "lion",
+    "name": "ミノカサゴの仲間",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "reef",
+        "reef_garden"
+      ],
+      "label": "サンゴ礁の岩陰",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "spine"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "catfish",
+    "name": "ゴンズイ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "sandy_bottom",
+        "reef"
+      ],
+      "label": "砂底・岩陰",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "spine"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "urchin",
+    "name": "ガンガゼ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "reef",
+        "reef_garden"
+      ],
+      "label": "サンゴ礁の岩の隙間",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "spine"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "cone",
+    "name": "イモガイの仲間",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "reef",
+        "sandy_bottom",
+        "shallow_water"
+      ],
+      "label": "礁池の砂底〜転石",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "conotoxin"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "seasnake",
+    "name": "ウミヘビの仲間",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "reef",
+        "sandy_bottom",
+        "shallow_water"
+      ],
+      "label": "礁池・砂底",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "venom"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "anemone",
+    "name": "ウンバチイソギンチャク",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "reef",
+        "reef_garden",
+        "shallow_water"
+      ],
+      "label": "礁池の岩に固着",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "cnidaria"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "physalia",
+    "name": "カツオノエボシ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "sand",
+        "shallow_water",
+        "dune"
+      ],
+      "label": "打ち上げられた砂浜・汀線",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "cnidaria"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "velella",
+    "name": "カツオノカンムリ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "sand",
+        "dune"
+      ],
+      "label": "砂浜の打ち上げ帯",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "coconut",
+    "name": "ヤシガニの自然毒",
+    "scope": "legacy_lesson",
+    "habitat": null,
+    "dictionary_ids": [],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "alocasia",
+    "name": "クワズイモ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "riverbank",
+        "forest"
+      ],
+      "label": "湿った林床・沢沿い",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "oxalate"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "flower",
+    "name": "スイセン類",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "garden",
+        "grass"
+      ],
+      "label": "庭・畑の植栽",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "lycorine"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "veratrum",
+    "name": "バイケイソウ類",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "grass",
+        "wetland"
+      ],
+      "label": "山地の湿った草地",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "veratrum"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "gloriosa",
+    "name": "グロリオサ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "garden"
+      ],
+      "label": "庭の植栽（つる性）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "colchicine"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "colchicum",
+    "name": "イヌサフラン",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "garden"
+      ],
+      "label": "庭の植栽",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "colchicine"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "snowflake",
+    "name": "スノーフレーク",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "garden"
+      ],
+      "label": "庭の植栽（球根）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "lycorine"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "mush2",
+    "name": "ツキヨタケ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "deadwood",
+        "forest"
+      ],
+      "label": "ブナ林の倒木・枯れ木",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "illudin"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "mush3",
+    "name": "クサウラベニタケ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "広葉樹林の林床",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [],
+    "mapping_status": "同一和名の教材・統合要検討"
+  },
+  {
+    "legacy_id": "flowerurchin",
+    "name": "ラッパウニ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "reef",
+        "reef_garden"
+      ],
+      "label": "サンゴ礁の岩の隙間",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "anemone2",
+    "name": "フサウンバチイソギンチャク",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "reef",
+        "reef_garden"
+      ],
+      "label": "サンゴ礁の岩に固着",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "cnidaria"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "medicine",
+    "name": "医薬品の誤飲",
+    "scope": "legacy_lesson",
+    "habitat": null,
+    "dictionary_ids": [],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "onioko",
+    "name": "オニカサゴの仲間",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "sandy_bottom",
+        "reef"
+      ],
+      "label": "砂底・岩礁の陰",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "smallstone",
+    "name": "ヒメオニオコゼ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "sandy_bottom"
+      ],
+      "label": "砂底",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "firecoral",
+    "name": "ミレポラサンゴ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "reef",
+        "reef_garden"
+      ],
+      "label": "サンゴ礁の浅所（枝状群体）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "worm",
+    "name": "ウミケムシの仲間",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "sandy_bottom"
+      ],
+      "label": "砂泥底",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "hydroid",
+    "name": "シロガヤの仲間",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "reef",
+        "reef_garden"
+      ],
+      "label": "サンゴ礁の岩面",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "iramo",
+    "name": "イラモ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "reef",
+        "sandy_bottom"
+      ],
+      "label": "礁池の砂底〜岩礁",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "lyngbya",
+    "name": "リングビア（有毒藻類）",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "rock_pool",
+        "shallow_water",
+        "sand"
+      ],
+      "label": "潮だまり・浅瀬の岩面",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "hanabusa",
+    "name": "ハナブサイソギンチャク",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "sandy_bottom",
+        "reef",
+        "shallow_water"
+      ],
+      "label": "砂底に埋没",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "aconite",
+    "name": "トリカブト類",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "forest",
+        "grass"
+      ],
+      "label": "山地の林縁・草原",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "aconitine"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "datura",
+    "name": "チョウセンアサガオ類",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "garden",
+        "street"
+      ],
+      "label": "庭・空地の雑草",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "tropane"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "lycoris",
+    "name": "ヒガンバナ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "garden",
+        "riverbank"
+      ],
+      "label": "土手・あぜ道",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "lycorine"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "pokeweed",
+    "name": "ヨウシュヤマゴボウ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "street",
+        "garden"
+      ],
+      "label": "空き地・道ばた",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "phytolacca"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "waterhemlock",
+    "name": "ドクゼリ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "wetland",
+        "riverbank"
+      ],
+      "label": "湿地・水辺",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "cicutoxin"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "omphalotus",
+    "name": "カキシメジ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "forest",
+        "deadwood"
+      ],
+      "label": "広葉樹林の切株・根元",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "ustalic"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "amanita",
+    "name": "ドクツルタケ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "林床（外生菌根）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "amatoxin"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "kaentake",
+    "name": "カエンタケ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "ナラ類の枯れ木・根元",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "trichothecene"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "puffer",
+    "name": "フグの自然毒",
+    "scope": "legacy_lesson",
+    "habitat": null,
+    "dictionary_ids": [
+      "ttx"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "shellfood",
+    "name": "二枚貝の貝毒",
+    "scope": "legacy_lesson",
+    "habitat": null,
+    "dictionary_ids": [
+      "stx",
+      "oa",
+      "domoic",
+      "brevetoxin",
+      "azaspiracid"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "ciguatera",
+    "name": "シガテラ食中毒",
+    "scope": "legacy_lesson",
+    "habitat": null,
+    "dictionary_ids": [
+      "ctx"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "potato",
+    "name": "ジャガイモの自然毒",
+    "scope": "legacy_lesson",
+    "habitat": null,
+    "dictionary_ids": [
+      "glycoalkaloid"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "gourd",
+    "name": "ユウガオの自然毒",
+    "scope": "legacy_lesson",
+    "habitat": null,
+    "dictionary_ids": [
+      "cucurbitacin"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "bleach",
+    "name": "漂白剤の事故",
+    "scope": "legacy_lesson",
+    "habitat": null,
+    "dictionary_ids": [
+      "hypochlorite"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "kerosene",
+    "name": "灯油の誤飲",
+    "scope": "legacy_lesson",
+    "habitat": null,
+    "dictionary_ids": [],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "remover",
+    "name": "除光液の事故",
+    "scope": "legacy_lesson",
+    "habitat": null,
+    "dictionary_ids": [],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "pesticide",
+    "name": "家庭用殺虫剤の事故",
+    "scope": "legacy_lesson",
+    "habitat": null,
+    "dictionary_ids": [],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "transfer",
+    "name": "飲料容器への移し替え事故",
+    "scope": "legacy_lesson",
+    "habitat": null,
+    "dictionary_ids": [],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "jp_mamushi",
+    "name": "マムシ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "forest",
+        "grass",
+        "riverbank",
+        "wetland"
+      ],
+      "label": "草むら・水辺",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "venom"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "jp_yamakagashi",
+    "name": "ヤマカガシ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "riverbank",
+        "wetland",
+        "grass"
+      ],
+      "label": "水辺・湿地",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "venom"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "jp_flyagaric",
+    "name": "ベニテングタケ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "林床（カバノキ科など）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "ibotenic"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "jp_scopolia",
+    "name": "ハシリドコロ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "林内の湿った斜面",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "tropane"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "ok_canetoad",
+    "name": "オオヒキガエル（八重山の外来種教材）",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "grass",
+        "wetland",
+        "riverbank"
+      ],
+      "label": "草地・水辺",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "bufadienolides"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "jp_pantherina",
+    "name": "テングタケ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "林床",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "ibotenic"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "jp_hypholoma",
+    "name": "ニガクリタケ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "deadwood",
+        "forest"
+      ],
+      "label": "倒木・切株に束生",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "fasciculol"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "jp_pleurocybella",
+    "name": "スギヒラタケ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "deadwood"
+      ],
+      "label": "スギの枯れ木",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "pleurocybella_unknown"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "jp_dokusasako",
+    "name": "ドクササコ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "forest",
+        "grass"
+      ],
+      "label": "竹林・雑木林の落ち葉",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "acromelic"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "jp_digitalis",
+    "name": "ジギタリス",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "garden"
+      ],
+      "label": "庭の植栽",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "cardiacglycosides"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "jp_oleander",
+    "name": "キョウチクトウ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "garden",
+        "street"
+      ],
+      "label": "庭木・街路樹",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "cardiacglycosides"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "jp_lilyvalley",
+    "name": "スズラン",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "garden"
+      ],
+      "label": "庭の植栽",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "cardiacglycosides"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "ok_parrotfish",
+    "name": "アオブダイの自然毒",
+    "scope": "legacy_lesson",
+    "habitat": null,
+    "dictionary_ids": [
+      "palytoxinlike"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "ok_boxfish",
+    "name": "ハコフグの自然毒",
+    "scope": "legacy_lesson",
+    "habitat": null,
+    "dictionary_ids": [
+      "palytoxinlike"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "jp_neptunea",
+    "name": "エゾバイ科巻貝の自然毒",
+    "scope": "legacy_lesson",
+    "habitat": null,
+    "dictionary_ids": [
+      "tetramine"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "d17_entoloma",
+    "name": "クサウラベニタケ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "林床",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [],
+    "mapping_status": "同一和名の教材・統合要検討"
+  },
+  {
+    "legacy_id": "d17_verna",
+    "name": "シロタマゴテングタケ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "林床（外生菌根）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "amatoxin"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "d17_tamago",
+    "name": "タマゴタケモドキ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "林床",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "d17_boletus",
+    "name": "ドクヤマドリ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "林床（外生菌根）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "d17_russula",
+    "name": "ニセクロハツ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "林床（外生菌根）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "russula_effect",
+      "cyclopropene"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "d17_scleroderma",
+    "name": "ニセショウロ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "forest",
+        "grass"
+      ],
+      "label": "林縁の裸地・砂地",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "d17_tricholoma",
+    "name": "ネズミシメジ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "forest",
+        "grass"
+      ],
+      "label": "林床・草地",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "d17_clitocybe",
+    "name": "ハイイロシメジ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "forest",
+        "grass"
+      ],
+      "label": "林床・草地（菌輪）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "d17_psilocybe",
+    "name": "ヒカゲシビレタケ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "deadwood",
+        "grass"
+      ],
+      "label": "腐朽した木片・草地",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "d17_galerina",
+    "name": "ヒメアジロガサ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "deadwood",
+        "forest"
+      ],
+      "label": "コケ・腐朽木",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "amatoxin"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "d17_hydrangea",
+    "name": "アジサイ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "garden"
+      ],
+      "label": "庭の植栽",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "hydrangea_unknown"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "d17_amacha",
+    "name": "アマチャ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "garden"
+      ],
+      "label": "庭の植栽",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "hydrangea_unknown"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "d17_gelsemium",
+    "name": "カロライナジャスミン",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "garden"
+      ],
+      "label": "庭の植栽（つる性）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "gelsemiumalk"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "d17_rhododendron",
+    "name": "シャクナゲ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "garden",
+        "forest"
+      ],
+      "label": "庭木・山地の林縁",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "grayanotoxin"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "d17_zephyranthes",
+    "name": "タマスダレ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "garden",
+        "grass"
+      ],
+      "label": "庭・道ばた",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "lycorine"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "d17_brugmansia",
+    "name": "キダチチョウセンアサガオ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "garden"
+      ],
+      "label": "庭の植栽（低木）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "tropane"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "d17_arisaema",
+    "name": "テンナンショウ類",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "forest",
+        "grass"
+      ],
+      "label": "林床",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "oxalate"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "d17_conium",
+    "name": "ドクニンジン",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "grass",
+        "riverbank",
+        "wetland"
+      ],
+      "label": "草地・水辺",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "coniine"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "d17_symplocarpus",
+    "name": "ヒメザゼンソウ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "wetland"
+      ],
+      "label": "湿原・湿地",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "d17_runnerbean",
+    "name": "ベニバナインゲンの自然毒",
+    "scope": "legacy_lesson",
+    "habitat": null,
+    "dictionary_ids": [
+      "lectin"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "d17_nagazuka",
+    "name": "ナガズカの自然毒",
+    "scope": "legacy_lesson",
+    "habitat": null,
+    "dictionary_ids": [
+      "ovarytoxin"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "d17_carp",
+    "name": "コイの胆のう毒",
+    "scope": "legacy_lesson",
+    "habitat": null,
+    "dictionary_ids": [
+      "biletox"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "d17_eel",
+    "name": "ウナギ類の血清毒",
+    "scope": "legacy_lesson",
+    "habitat": null,
+    "dictionary_ids": [
+      "serumtox"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "d17_ishinagi",
+    "name": "イシナギのビタミンA過剰",
+    "scope": "legacy_lesson",
+    "habitat": null,
+    "dictionary_ids": [
+      "vitamina"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "d17_kinshibai",
+    "name": "キンシバイの自然毒",
+    "scope": "legacy_lesson",
+    "habitat": null,
+    "dictionary_ids": [
+      "ttx"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "d17_abalone",
+    "name": "アワビ類の光過敏症",
+    "scope": "legacy_lesson",
+    "habitat": null,
+    "dictionary_ids": [
+      "pyropheophorbide"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "d17_centipede",
+    "name": "ムカデ類",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "deadwood",
+        "rock"
+      ],
+      "label": "落ち葉・石の下",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "centipedevenom"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "d17_hornet",
+    "name": "スズメバチ類",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "forest",
+        "deadwood"
+      ],
+      "label": "樹洞・枯れ木",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "hornetvenom",
+      "anaphylaxis"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "d17_redback",
+    "name": "セアカゴケグモ（国内編）",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "street",
+        "garden",
+        "rock"
+      ],
+      "label": "石垣・物陰",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "latrotoxin"
+    ],
+    "mapping_status": "要学名照合"
+  },
+  {
+    "legacy_id": "d17_brownwidow",
+    "name": "ハイイロゴケグモ",
+    "scope": "legacy_lesson",
+    "habitat": {
+      "habitats": [
+        "street",
+        "garden",
+        "rock"
+      ],
+      "label": "物陰・石垣",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "dictionary_ids": [
+      "latrotoxin"
+    ],
+    "mapping_status": "要学名照合"
+  }
+]

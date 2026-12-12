@@ -1,0 +1,8 @@
+PASS level 1 108 unique; 170 answer operations
+PASS level 2 127 unique; 130 answer operations
+PASS level 3 127 unique; 130 answer operations
+PASS level 4 111 unique; 120 answer operations
+PASS dictionary 50 and search
+PASS topic and 3D filters
+PASS mock storage restore and all mastered
+PASS 550 answer operations; 473 unique; 8 types; 20 rotating meshes; 0 JS errors

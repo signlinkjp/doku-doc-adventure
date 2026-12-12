@@ -1,0 +1,221 @@
+{
+ "generated": "2026-12-12",
+ "note": "DOKU DOC ADVENTURE!! 新規受領CC0アセット6点の検品結果と軽量版GLB（モバイル/Web組み込み検討用）",
+ "preview": [
+  "downloads/doku-doc-new6-preview.jpg",
+  "downloads/doku-doc-new6-lite-preview.jpg"
+ ],
+ "source_summary": {
+  "mamushi": {
+   "file": "cc0___japanese_pit_viper_g._blomhoffii-fdd735ae371e41e2b244262d1cc37dea.glb",
+   "format": "GLB (glTF2, KHR_materials_unlit)",
+   "bytes": 13113568,
+   "tris": 288873,
+   "verts": 260123,
+   "primitives": 5,
+   "note": "24頂点のCube（12tri）が同梱＝削除推奨",
+   "textures": [
+    "1024x1024 JPEG 184,018B (Cube用)",
+    "1024x1024 JPEG 1,132,748B (本体)"
+   ]
+  },
+  "habu": {
+   "file": "cc0___okinawa_pit_viper_o._okinavensis-490c7bfbdcd44461a938f09957b152b4.glb",
+   "format": "GLB (glTF2, KHR_materials_unlit)",
+   "bytes": 24501896,
+   "tris": 548540,
+   "verts": 518416,
+   "primitives": 9,
+   "note": "16,320断片（メッシュ分割）",
+   "textures": [
+    "1024x1024 JPEG 184,018B",
+    "1024x1024 JPEG 1,135,877B"
+   ]
+  },
+  "shima": {
+   "file": "cc0___striped_snake_elaphe_quadrivirgata-d2935a8672e74b1e849d7f12fe2a75d2.glb",
+   "format": "GLB (glTF2, KHR_materials_unlit)",
+   "bytes": 54639684,
+   "tris": 1401788,
+   "verts": 1145385,
+   "primitives": 19,
+   "textures": [
+    "1024x1024 JPEG 184,018B",
+    "1024x1024 JPEG 1,130,941B"
+   ]
+  },
+  "shiro": {
+   "file": "cc0___dinodon_orientale-e152f09b6876403e9c1e6c14fb7230cd.glb",
+   "format": "GLB (glTF2, KHR_materials_unlit)",
+   "bytes": 21879908,
+   "tris": 501093,
+   "verts": 455123,
+   "primitives": 8,
+   "note": "落ち葉の地面ごとスキャン（ダイオラマ型・8,245断片・穴あり）",
+   "textures": [
+    "1024x1024 JPEG 184,018B",
+    "1024x1024 JPEG 1,109,934B"
+   ]
+  },
+  "coral": {
+   "file": "Prionastraea_spectabilis-150k-4096_std-9291028741d343faab2576c965e7cfb0.glb",
+   "format": "GLB (glTF2, PBR)",
+   "bytes": 11426428,
+   "tris": 150000,
+   "verts": 89863,
+   "primitives": 1,
+   "textures": [
+    "4096x4096 JPEG 2,114,726B albedo",
+    "4096x4096 JPEG 1,293,266B occlusion",
+    "4096x4096 JPEG 3,341,251B normal"
+   ],
+   "note": "ライセンス表記なし（Smithsonian Open Access/CC0想定・要確認）"
+  },
+  "rockmoss": {
+   "file": "rock_moss_set_01_1k.gltf-0808e62de3924c59a22e708109ecff90.zip",
+   "format": "glTF + .bin + textures (zip 1,937,863B)",
+   "tris": 63127,
+   "verts": 33988,
+   "meshes": 6,
+   "textures": [
+    "1024 diff 168,099B",
+    "1024 nor_gl 209,975B",
+    "1024 rough 82,624B"
+   ],
+   "note": "04:48受領のZIPと中身が完全一致（重複）／D27-Cで5,501tri版が導入済み"
+  }
+ },
+ "lite": {
+  "mamushi": {
+   "src_mb": 13.11,
+   "src_tris": 288861,
+   "src_verts": 260099,
+   "out": "downloads/doku-doc-new6-lite/japanese-pit-viper-lite.glb",
+   "out_mb": 0.287,
+   "verts": 4016,
+   "tris": 7996,
+   "albedo": [
+    512,
+    512
+   ],
+   "tex_kb": 106.5,
+   "normal_kb": 0,
+   "occ_kb": 0,
+   "pruned": 4,
+   "span": [
+    0.349,
+    0.067,
+    0.061
+   ],
+   "parts": 4,
+   "sec": 2.4
+  },
+  "habu": {
+   "src_mb": 24.5,
+   "src_tris": 548528,
+   "src_verts": 518392,
+   "out": "downloads/doku-doc-new6-lite/okinawa-pit-viper-lite.glb",
+   "out_mb": 1.055,
+   "verts": 24892,
+   "tris": 25390,
+   "albedo": [
+    512,
+    512
+   ],
+   "tex_kb": 102.6,
+   "normal_kb": 0,
+   "occ_kb": 0,
+   "pruned": 0,
+   "span": [
+    27.706,
+    3.64,
+    1.373
+   ],
+   "parts": 8,
+   "sec": 8.4
+  },
+  "shima": {
+   "src_mb": 54.64,
+   "src_tris": 1401776,
+   "src_verts": 1145361,
+   "out": "downloads/doku-doc-new6-lite/striped-snake-lite.glb",
+   "out_mb": 0.32,
+   "verts": 5525,
+   "tris": 9999,
+   "albedo": [
+    512,
+    512
+   ],
+   "tex_kb": 79.9,
+   "normal_kb": 0,
+   "occ_kb": 0,
+   "pruned": 0,
+   "span": [
+    0.726,
+    0.067,
+    0.094
+   ],
+   "parts": 18,
+   "sec": 7.6
+  },
+  "coral": {
+   "src_mb": 11.43,
+   "src_tris": 150000,
+   "src_verts": 89863,
+   "out": "downloads/doku-doc-new6-lite/coral-prionastraea-lite.glb",
+   "out_mb": 1.554,
+   "verts": 24998,
+   "tris": 50000,
+   "albedo": [
+    1024,
+    1024
+   ],
+   "tex_kb": 255.6,
+   "normal_kb": 93.1,
+   "occ_kb": 92.6,
+   "pruned": 0,
+   "span": [
+    0.099,
+    0.059,
+    0.075
+   ],
+   "parts": 1,
+   "sec": 2.3
+  },
+  "rockmoss": {
+   "src_mb": 1.94,
+   "src_tris": 63127,
+   "src_verts": 33988,
+   "out": "downloads/doku-doc-new6-lite/rock-moss-set-lite.glb",
+   "out_mb": 0.182,
+   "verts": 2758,
+   "tris": 5500,
+   "albedo": [
+    512,
+    512
+   ],
+   "tex_kb": 44.2,
+   "normal_kb": 13.2,
+   "occ_kb": 0,
+   "pruned": 0,
+   "span": [
+    10.954,
+    1.778,
+    7.563
+   ],
+   "parts": 6,
+   "sec": 0.4
+  }
+ },
+ "not_lite": [
+  "shiro"
+ ],
+ "engine_format_estimate": "verts*17B + tris*6B + JPEG(albedo/normal/ORM)",
+ "engine_estimate_kb": {
+  "mamushi": 220.0,
+  "habu": 664.6,
+  "shima": 230.2,
+  "coral": 1149.3,
+  "rockmoss": 135.4
+ }
+}

@@ -1,0 +1,12 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {assess} from './release-gate.mjs';
+const read=n=>JSON.parse(fs.readFileSync(new URL(n,import.meta.url)));
+const rows=read('./world-candidates.json'),old=read('./legacy100-crosswalk.json'),a=read('./asset-candidates.json'),inv=read('./existing-cc0-glb-inventory.json');
+test('54 candidates unique IDs/taxa and not legacy IDs',()=>{assert.equal(rows.length,54);assert.equal(new Set(rows.map(x=>x.id)).size,54);assert.equal(new Set(rows.map(x=>x.taxon.toLowerCase())).size,54);assert.ok(rows.every(x=>!old.some(y=>y.legacy_id===x.id)))});
+test('100 legacy IDs preserved and parent refs resolve',()=>{assert.equal(new Set(old.map(x=>x.legacy_id)).size,100);for(const x of rows)assert.ok(!x.existing_parent||old.some(y=>y.legacy_id===x.existing_parent))});
+test('62 existing GLB entries hashed',()=>{assert.equal(inv.length,62);assert.ok(inv.every(x=>/^[a-f0-9]{64}$/.test(x.sha256)))});
+for(const x of rows)test('candidate gated '+x.id,()=>{assert.equal(assess(x).allowed,false);assert.ok(x.source_urls.length);assert.ok(x.learning_note)});
+const e={review_status:'approved',distribution_status:'approved',medical_status:'approved',source_urls:['https://example.invalid/source'],canonical_taxon_id:'test-only',publish_allowed:true};
+test('synthetic approved text-only entry passes',()=>assert.equal(assess(e).allowed,true));
+for(const key of Object.keys(e))test('missing '+key+' blocked',()=>{const t={...e};delete t[key];assert.equal(assess(t).allowed,false)});
+for(const x of a)test('unacquired asset blocked '+x.name,()=>assert.equal(assess(e,x).allowed,false));
+test('CC BY without credit blocked',()=>assert.equal(assess(e,{acquisition:'verified',verified_license:'CC-BY',license_evidence:'test-only',sha256:'a'.repeat(64),taxon_match:'approved',publish_allowed:true}).allowed,false));

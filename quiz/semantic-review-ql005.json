@@ -1,0 +1,217 @@
+{
+  "rejected": [
+    {
+      "concept": "russula_tree_assoc",
+      "prompt": "ニセクロハツの生態資料で示される樹木との関係は？",
+      "reason": "既存の生息環境問題と要確認：同じ発生基質の質問"
+    },
+    {
+      "concept": "reef_sample_selection",
+      "prompt": "架空のサンゴ礁調査で、毎回オニヒトデが見つかった場所だけを次回も調査して全礁の増減を評価する。改善方法は？",
+      "reason": "既存の調査方法・観察範囲の論点と近いので保留"
+    },
+    {
+      "concept": "habu_capture_effort",
+      "prompt": "架空の外来ヘビ調査でA地区は20人時で6件、B地区は10人時で4件の確認があった。1人時当たりの確認件数は？",
+      "reason": "既存の調査努力補正問題と論点重複"
+    },
+    {
+      "concept": "abalone_photo_term",
+      "prompt": "光過敏症の教材で、光と化学物質の関係を記述する際の適切な分類は？",
+      "reason": "既存QL4-0044と同じ光過敏症の基本概念"
+    },
+    {
+      "concept": "log_occlusion",
+      "prompt": "倒木の底面が撮影されていない写真資料から表面の菌類の数を集計する。報告に加えるべき条件は？",
+      "reason": "既存の欠測範囲・標本情報に関する問題との重複を抑制"
+    },
+    {
+      "concept": "coral_survey_pixel",
+      "prompt": "架空のサンゴ画像で100個の格子点のうち判読可能80点、その中でサンゴ上の点が32点。判読可能点に限った割合は？",
+      "reason": "既存QL4-0096の欠測観察と近いので保留"
+    },
+    {
+      "concept": "reef_stressors_multiselect",
+      "prompt": "石西礁湖の自然再生資料で、サンゴ礁の衰退に関わる異なる要因として記載されるものをすべて選ぼう。",
+      "reason": "今回の白化・赤土・食害の問題と論点が重なるため保留"
+    },
+    {
+      "concept": "toad_life_records",
+      "prompt": "オオヒキガエルの生活史資料に記載されるものをすべて選ぼう。",
+      "reason": "今回の卵・繁殖期の問題と論点が重なるため保留"
+    }
+  ],
+  "session_group_changes": [
+    {
+      "id": "QL3-0040",
+      "previous": null,
+      "new": "reef_survey_effort"
+    },
+    {
+      "id": "QL3-0041",
+      "previous": null,
+      "new": "reef_survey_effort"
+    },
+    {
+      "id": "QL3-0044",
+      "previous": null,
+      "new": "species_taxonomy_ambiguity"
+    },
+    {
+      "id": "QL4-0095",
+      "previous": null,
+      "new": "species_taxonomy_ambiguity"
+    },
+    {
+      "id": "QL-4-038",
+      "previous": "uncertain_toxin",
+      "new": "cause_unknown_hydrangea"
+    },
+    {
+      "id": "QL-4-046",
+      "previous": null,
+      "new": "cause_unknown_hydrangea"
+    },
+    {
+      "id": "QL2-0110",
+      "previous": "uncertain_toxin",
+      "new": "cause_unknown_hydrangea"
+    },
+    {
+      "id": "QL2-0140",
+      "previous": "uncertain_toxin",
+      "new": "cause_unknown_hydrangea"
+    },
+    {
+      "id": "QL-3-029",
+      "previous": null,
+      "new": "photo_identification_limits"
+    },
+    {
+      "id": "QL2-0073",
+      "previous": null,
+      "new": "photo_identification_limits"
+    },
+    {
+      "id": "QL3-0042",
+      "previous": null,
+      "new": "coral_duplicate_observation"
+    },
+    {
+      "id": "QL4-0118",
+      "previous": null,
+      "new": "coral_duplicate_observation"
+    },
+    {
+      "id": "QL3-0043",
+      "previous": null,
+      "new": "marine_observation_data_missing"
+    },
+    {
+      "id": "QL4-0096",
+      "previous": null,
+      "new": "marine_observation_data_missing"
+    },
+    {
+      "id": "QL4-0112",
+      "previous": null,
+      "new": "marine_observation_data_missing"
+    },
+    {
+      "id": "QL2-0098",
+      "previous": null,
+      "new": "venom_vs_allergy"
+    },
+    {
+      "id": "QL2-0111",
+      "previous": null,
+      "new": "venom_vs_allergy"
+    },
+    {
+      "id": "QL-3-027",
+      "previous": null,
+      "new": "unknown_toxin_pleuro"
+    },
+    {
+      "id": "QL4-0097",
+      "previous": null,
+      "new": "unknown_toxin_pleuro"
+    },
+    {
+      "id": "QL-4-040",
+      "previous": null,
+      "new": "food_toxin_classification"
+    },
+    {
+      "id": "QL2-0092",
+      "previous": null,
+      "new": "food_toxin_classification"
+    },
+    {
+      "id": "QL2-0108",
+      "previous": null,
+      "new": "food_toxin_classification"
+    },
+    {
+      "id": "QL2-0085",
+      "previous": null,
+      "new": "tamasudare_family"
+    },
+    {
+      "id": "QL4-0082",
+      "previous": null,
+      "new": "tamasudare_family"
+    },
+    {
+      "id": "QL-2-016",
+      "previous": null,
+      "new": "aconite_misidentification"
+    },
+    {
+      "id": "QL4-0054",
+      "previous": null,
+      "new": "aconite_misidentification"
+    },
+    {
+      "id": "QL3-0026",
+      "previous": null,
+      "new": "dokuzeri_family"
+    },
+    {
+      "id": "QL4-0057",
+      "previous": null,
+      "new": "dokuzeri_family"
+    },
+    {
+      "id": "QL2-0013",
+      "previous": null,
+      "new": "cone_taxonomy"
+    },
+    {
+      "id": "QL4-0004",
+      "previous": "basics_gastropod",
+      "new": "cone_taxonomy"
+    },
+    {
+      "id": "QL5-0041",
+      "previous": "habu_sensor_false_positive",
+      "new": "research_recall_precision"
+    },
+    {
+      "id": "QL5-0042",
+      "previous": "habu_sensor_recall",
+      "new": "research_recall_precision"
+    },
+    {
+      "id": "QL5-0068",
+      "previous": "reef_multiple_stressors",
+      "new": "coral_stressor_evidence"
+    },
+    {
+      "id": "QL5-0069",
+      "previous": "reef_red_soil",
+      "new": "coral_stressor_evidence"
+    }
+  ],
+  "limitations": "Manual targeted semantic review plus lexical screening; not exhaustive semantic equivalence."
+}

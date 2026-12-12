@@ -1,0 +1,27 @@
+{
+  "narcissus_misidentification": [
+    "QL-1-007",
+    "QL2-0020"
+  ],
+  "waterhemlock_habitat": [
+    "QL-2-014",
+    "QL3-0080"
+  ],
+  "spider_legs": [
+    "QL2-0122",
+    "QL2-0146"
+  ],
+  "cardiac_glycoside_plants": [
+    "QL-2-018",
+    "QL2-0066"
+  ],
+  "uncertain_toxin": [
+    "QL-4-038",
+    "QL2-0110",
+    "QL2-0140"
+  ],
+  "pleurocybella_substrate": [
+    "QL2-0063",
+    "QL3-0078"
+  ]
+}

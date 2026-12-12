@@ -1,0 +1,62 @@
+{
+  "rejected": [
+    {
+      "concept": "lion_fin_pattern",
+      "prompt": "ミノカサゴ類の2つの画像資料で、同じ種かどうかを研究する。尾びれの斑点が写っていない画像はどう扱う？",
+      "reason": "既存の欠測情報と不在の区別に近い"
+    },
+    {
+      "concept": "oleander_brug_flower",
+      "prompt": "キョウチクトウとキダチチョウセンアサガオの資料について正しい記述をすべて選ぼう。",
+      "reason": "新規の園芸形態組み合わせと重複"
+    },
+    {
+      "concept": "marine_structure_distinguish",
+      "prompt": "海の生物に関する形態用語を対応させよう。",
+      "reason": "marine_structure_matching と同じ構造の対応づけが重なるため保留"
+    },
+    {
+      "concept": "kerosene_documentation",
+      "prompt": "灯油の誤飲が疑われる事故の相談で、救助を遅らせずに伝えられる記録として役立つものを選ぼう。",
+      "reason": "既存の相談時情報の複数正解問題と重複"
+    },
+    {
+      "concept": "octo_model_limits",
+      "prompt": "ヒョウモンダコ風の立体模型を観察し、静止した形状データから直接記録できる項目をすべて選ぼう。",
+      "reason": "既存の形状と毒成分の区別に近く、腕のモデル表現は別途目視確認が必要"
+    },
+    {
+      "concept": "jelly_model_volume",
+      "prompt": "ハブクラゲ風模型を回転すると、正面写真だけでは重なって見えた構造が別々に見えることがある。形態記録で追加するべき情報は？",
+      "reason": "別模型の同一観察論点に近い"
+    },
+    {
+      "concept": "puffer_model_single_state",
+      "prompt": "フグ風の立体模型が一つの姿勢だけを保存している。姿勢や体形の変化を教材で表現する場合、追加するべきものは？",
+      "reason": "ウミヘビの静止模型の運動記録と類似"
+    }
+  ],
+  "groups": {
+    "velella_sail": "velella_structure",
+    "velella_surface": "velella_structure",
+    "marine_structure_matching": "marine_surface_shapes",
+    "flowerurchin_pedicellaria": "marine_surface_shapes",
+    "urchin_surface_comparison": "marine_surface_shapes",
+    "mamushi_birth": "snake_reproduction",
+    "snake_reproduction_match": "snake_reproduction",
+    "yama_diet_egg": "snake_reproduction",
+    "hime_diet": "hime_ecology",
+    "hime_ecology": "hime_ecology",
+    "brug_flower_direction": "garden_form",
+    "garden_form_match": "garden_form",
+    "oleander_woody": "garden_form",
+    "eel_protein": "food_chem_class",
+    "food_chem_class_match": "food_chem_class",
+    "pantherina_recorded_shape": "pantherina_morphology",
+    "hanabusa_arm_shape": "hanabusa_morphology",
+    "hanabusa_habitat_behavior": "hanabusa_morphology",
+    "cone_model_metadata": "model_shape_vs_chemistry",
+    "digitalis_model_morphology": "model_shape_vs_chemistry"
+  },
+  "limitations": "Targeted manual review + lexical screening. Not exhaustive semantic equivalence."
+}

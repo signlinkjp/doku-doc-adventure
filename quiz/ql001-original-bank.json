@@ -1,0 +1,2731 @@
+{
+  "version": "QL-001",
+  "language": "ja",
+  "sources": {
+    "sea": [
+      "沖縄県 海のキケン生物",
+      "https://www.pref.okinawa.jp/kurashikankyo/petgaiju/1018721/1005068/1005069.html"
+    ],
+    "snake": [
+      "沖縄県 ハブの分布",
+      "https://www.pref.okinawa.jp/kurashikankyo/petgaiju/1018721/1005049/1005057.html"
+    ],
+    "snake2": [
+      "沖縄県 ハブに気をつけよう",
+      "https://www.pref.okinawa.jp/kurashikankyo/petgaiju/1018721/1005049/1023450.html"
+    ],
+    "who": [
+      "WHO Snakebite envenoming",
+      "https://www.who.int/news-room/questions-and-answers/item/snakebite-envenoming"
+    ],
+    "plant": [
+      "厚労省 有毒植物による食中毒",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/yuudoku/index.html"
+    ],
+    "mush": [
+      "厚労省 毒キノコによる食中毒",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/kinoko/index.html"
+    ],
+    "natural": [
+      "厚労省 自然毒リスクプロファイル",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/poison/index.html"
+    ],
+    "puffer": [
+      "厚労省 フグ毒",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/poison/animal_01.html"
+    ],
+    "ciguatera": [
+      "厚労省 シガテラ毒 詳細",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/poison/animal_det_02.html"
+    ],
+    "whelk": [
+      "厚労省 巻貝・唾液腺毒",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/poison/animal_det_14.html"
+    ],
+    "snail": [
+      "厚労省 巻貝・フグ毒",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/poison/animal_15.html"
+    ],
+    "home": [
+      "日本中毒情報センター 家庭の中毒事故",
+      "https://www.j-poison-ic.jp/general-public/response-to-a-poisoning-accident/at-home/"
+    ],
+    "chemical": [
+      "日本中毒情報センター 家庭内化学製品",
+      "https://www.j-poison-ic.jp/general-public/response-to-a-poisoning-accident/chemical-products/"
+    ],
+    "digitalis": [
+      "厚労省 ジギタリス",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000082060.html"
+    ],
+    "amanita": [
+      "厚労省 ドクツルタケ",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000142727.html"
+    ],
+    "fly": [
+      "厚労省 ベニテングタケ",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000142728.html"
+    ],
+    "angel": [
+      "厚労省 シロタマゴテング",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000142708.html"
+    ],
+    "moon": [
+      "厚労省 ツキヨタケ",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000142114.html"
+    ],
+    "entoloma": [
+      "厚労省 クサウラベニタケ",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000142692.html"
+    ],
+    "fire": [
+      "厚労省 カエンタケ",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000143427.html"
+    ],
+    "water": [
+      "厚労省 ドクゼリ",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000082096.html"
+    ],
+    "aconite": [
+      "厚労省 トリカブト",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000082112.html"
+    ],
+    "spider": [
+      "環境省 ゴケグモ",
+      "https://www.env.go.jp/nature/intro/2outline/attention/gokegumo.html"
+    ],
+    "invasion": [
+      "九州環境局 ゴケグモ",
+      "https://kyushu.env.go.jp/wildlife/mat/m_2_8.html"
+    ],
+    "angelwings": [
+      "厚労省 スギヒラタケ",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000082103_00002.html"
+    ],
+    "dokusasako": [
+      "厚労省 ドクササコ",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000142713.html"
+    ]
+  },
+  "questions": [
+    {
+      "id": "QL-1-001",
+      "level": 1,
+      "type": "single",
+      "topics": [
+        "star"
+      ],
+      "prompt": "オニヒトデはどの仲間？",
+      "options": [
+        {
+          "id": "0",
+          "text": "魚類"
+        },
+        {
+          "id": "1",
+          "text": "棘皮動物"
+        },
+        {
+          "id": "2",
+          "text": "甲殻類"
+        },
+        {
+          "id": "3",
+          "text": "軟体動物"
+        }
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "ヒトデは棘皮動物。魚やカニとは別のグループ。",
+      "sources": [
+        "sea"
+      ],
+      "hint": "体のつくりで分類する。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "star",
+            "name": "オニヒトデ"
+          }
+        ],
+        "external_sources": [
+          "sea"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "生物・毒の知識"
+    },
+    {
+      "id": "QL-1-002",
+      "level": 1,
+      "type": "single",
+      "topics": [
+        "octo"
+      ],
+      "prompt": "ヒョウモンダコはどの仲間？",
+      "options": [
+        {
+          "id": "0",
+          "text": "甲殻類"
+        },
+        {
+          "id": "1",
+          "text": "刺胞動物"
+        },
+        {
+          "id": "2",
+          "text": "軟体動物"
+        },
+        {
+          "id": "3",
+          "text": "棘皮動物"
+        }
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "タコは軟体動物の頭足類。",
+      "sources": [
+        "sea"
+      ],
+      "hint": "タコの仲間の分類を思い出そう。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "octo",
+            "name": "ヒョウモンダコの仲間"
+          }
+        ],
+        "external_sources": [
+          "sea"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "生物・毒の知識"
+    },
+    {
+      "id": "QL-1-003",
+      "level": 1,
+      "type": "single",
+      "topics": [
+        "jelly",
+        "firecoral"
+      ],
+      "prompt": "クラゲとミレポラサンゴに共通する分類は？",
+      "options": [
+        {
+          "id": "0",
+          "text": "棘皮動物"
+        },
+        {
+          "id": "1",
+          "text": "刺胞動物"
+        },
+        {
+          "id": "2",
+          "text": "軟体動物"
+        },
+        {
+          "id": "3",
+          "text": "節足動物"
+        }
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "両方とも刺胞動物。形が大きく異なっても同じ動物門に属する。",
+      "sources": [
+        "sea"
+      ],
+      "hint": "外形と分類は別。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "jelly",
+            "name": "ハブクラゲ"
+          },
+          {
+            "id": "firecoral",
+            "name": "ミレポラサンゴ"
+          }
+        ],
+        "external_sources": [
+          "sea"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "生物・毒の知識"
+    },
+    {
+      "id": "QL-1-004",
+      "level": 1,
+      "type": "single",
+      "topics": [
+        "stone",
+        "catfish",
+        "lion"
+      ],
+      "prompt": "海中で棘を持つ魚に分類されるのは？",
+      "options": [
+        {
+          "id": "0",
+          "text": "ガンガゼ"
+        },
+        {
+          "id": "1",
+          "text": "オニヒトデ"
+        },
+        {
+          "id": "2",
+          "text": "ゴンズイ"
+        },
+        {
+          "id": "3",
+          "text": "ウミヘビ"
+        }
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "ゴンズイは魚類。棘で負傷することがある。",
+      "sources": [
+        "sea"
+      ],
+      "hint": "魚類を選ぶ。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "stone",
+            "name": "オニダルマオコゼ"
+          },
+          {
+            "id": "catfish",
+            "name": "ゴンズイ"
+          },
+          {
+            "id": "lion",
+            "name": "ミノカサゴの仲間"
+          }
+        ],
+        "external_sources": [
+          "sea"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "生物・毒の知識"
+    },
+    {
+      "id": "QL-1-005",
+      "level": 1,
+      "type": "single",
+      "topics": [
+        "habu"
+      ],
+      "prompt": "沖縄県が紹介するハブ類のうち外来種として定着したのは？",
+      "options": [
+        {
+          "id": "0",
+          "text": "ハブ"
+        },
+        {
+          "id": "1",
+          "text": "ヒメハブ"
+        },
+        {
+          "id": "2",
+          "text": "タイワンハブ"
+        },
+        {
+          "id": "3",
+          "text": "サキシマハブ"
+        }
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "タイワンハブは沖縄本島北部で定着している。",
+      "sources": [
+        "snake"
+      ],
+      "hint": "名前に地域が含まれる。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "habu",
+            "name": "ハブ"
+          }
+        ],
+        "external_sources": [
+          "snake"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "生物・毒の知識"
+    },
+    {
+      "id": "QL-1-006",
+      "level": 1,
+      "type": "single",
+      "topics": [
+        "mush2"
+      ],
+      "prompt": "キノコの生物学上の分類は？",
+      "options": [
+        {
+          "id": "0",
+          "text": "植物"
+        },
+        {
+          "id": "1",
+          "text": "菌類"
+        },
+        {
+          "id": "2",
+          "text": "細菌"
+        },
+        {
+          "id": "3",
+          "text": "動物"
+        }
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "キノコは菌類。自然毒の食品衛生上の分類とは区別する。",
+      "sources": [
+        "natural"
+      ],
+      "hint": "食品の分類と生物分類は違う。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "mush2",
+            "name": "ツキヨタケ"
+          }
+        ],
+        "external_sources": [
+          "natural"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "生物・毒の知識"
+    },
+    {
+      "id": "QL-1-007",
+      "level": 1,
+      "type": "single",
+      "topics": [
+        "flower"
+      ],
+      "prompt": "スイセンの葉と混同された例がある食用植物は？",
+      "options": [
+        {
+          "id": "0",
+          "text": "ニラ"
+        },
+        {
+          "id": "1",
+          "text": "シソ"
+        },
+        {
+          "id": "2",
+          "text": "レタス"
+        },
+        {
+          "id": "3",
+          "text": "キャベツ"
+        }
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "ニラなどとの誤認が報告されている。外見だけでは食用判断をしない。",
+      "sources": [
+        "plant"
+      ],
+      "hint": "細長い葉を持つ野菜。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "flower",
+            "name": "スイセン類"
+          }
+        ],
+        "external_sources": [
+          "plant"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "生物・毒の知識"
+    },
+    {
+      "id": "QL-1-008",
+      "level": 1,
+      "type": "single",
+      "topics": [
+        "puffer"
+      ],
+      "prompt": "フグ毒の代表的な名称は？",
+      "options": [
+        {
+          "id": "0",
+          "text": "テトラミン"
+        },
+        {
+          "id": "1",
+          "text": "シガトキシン"
+        },
+        {
+          "id": "2",
+          "text": "テトロドトキシン"
+        },
+        {
+          "id": "3",
+          "text": "イボテン酸"
+        }
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "代表的なフグ毒はテトロドトキシン。",
+      "sources": [
+        "puffer"
+      ],
+      "hint": "魚介類の自然毒の用語を思い出そう。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "puffer",
+            "name": "フグの自然毒"
+          }
+        ],
+        "external_sources": [
+          "puffer"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "生物・毒の知識"
+    },
+    {
+      "id": "QL-1-009",
+      "level": 1,
+      "type": "single",
+      "topics": [
+        "d17_centipede",
+        "d17_hornet",
+        "d17_redback"
+      ],
+      "prompt": "昆虫に分類されるのは？",
+      "options": [
+        {
+          "id": "0",
+          "text": "ムカデ"
+        },
+        {
+          "id": "1",
+          "text": "セアカゴケグモ"
+        },
+        {
+          "id": "2",
+          "text": "スズメバチ"
+        },
+        {
+          "id": "3",
+          "text": "ハイイロゴケグモ"
+        }
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "ハチは昆虫。クモとムカデは別の節足動物の分類。",
+      "sources": [
+        "spider"
+      ],
+      "hint": "脚の数や体の区分を思い出そう。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "d17_centipede",
+            "name": "ムカデ類"
+          },
+          {
+            "id": "d17_hornet",
+            "name": "スズメバチ類"
+          },
+          {
+            "id": "d17_redback",
+            "name": "セアカゴケグモ（国内編）"
+          }
+        ],
+        "external_sources": [
+          "spider"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "生物・毒の知識"
+    },
+    {
+      "id": "QL-1-010",
+      "level": 1,
+      "type": "true_false",
+      "topics": [
+        "physalia"
+      ],
+      "prompt": "カツオノエボシは浜に打ち上がっていても触れない方がよい。",
+      "options": [
+        {
+          "id": "0",
+          "text": "正しい"
+        },
+        {
+          "id": "1",
+          "text": "誤り"
+        }
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "漂着個体でも接触を避ける。",
+      "sources": [
+        "sea"
+      ],
+      "hint": "海から離れたことが安全を保証するか考える。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "physalia",
+            "name": "カツオノエボシ"
+          }
+        ],
+        "external_sources": [
+          "sea"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "生物・毒の知識"
+    },
+    {
+      "id": "QL-1-011",
+      "level": 1,
+      "type": "true_false",
+      "topics": [
+        "mush3"
+      ],
+      "prompt": "毒キノコと食用キノコは色だけで確実に区別できる。",
+      "options": [
+        {
+          "id": "0",
+          "text": "正しい"
+        },
+        {
+          "id": "1",
+          "text": "誤り"
+        }
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "色は食用判断の根拠にならない。",
+      "sources": [
+        "mush"
+      ],
+      "hint": "似た外見の種類が存在する。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "mush3",
+            "name": "クサウラベニタケ"
+          }
+        ],
+        "external_sources": [
+          "mush"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "生物・毒の知識"
+    },
+    {
+      "id": "QL-1-012",
+      "level": 1,
+      "type": "multi",
+      "topics": [
+        "jelly",
+        "star",
+        "stone"
+      ],
+      "prompt": "沖縄県の海の危険生物の教材に当てはまるものを全て選ぼう。",
+      "options": [
+        {
+          "id": "0",
+          "text": "ハブクラゲ"
+        },
+        {
+          "id": "1",
+          "text": "オニヒトデ"
+        },
+        {
+          "id": "2",
+          "text": "オニダルマオコゼ"
+        },
+        {
+          "id": "3",
+          "text": "イヌサフラン"
+        }
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2"
+      ],
+      "explanation": "前三者は海洋生物。イヌサフランは陸上植物。",
+      "sources": [
+        "sea",
+        "plant"
+      ],
+      "hint": "生息場所で考える。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "jelly",
+            "name": "ハブクラゲ"
+          },
+          {
+            "id": "star",
+            "name": "オニヒトデ"
+          },
+          {
+            "id": "stone",
+            "name": "オニダルマオコゼ"
+          }
+        ],
+        "external_sources": [
+          "sea",
+          "plant"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "生物・毒の知識"
+    },
+    {
+      "id": "QL-2-013",
+      "level": 2,
+      "type": "single",
+      "topics": [
+        "mush2"
+      ],
+      "prompt": "ツキヨタケの発生環境として資料に合うのは？",
+      "options": [
+        {
+          "id": "0",
+          "text": "海岸の砂地"
+        },
+        {
+          "id": "1",
+          "text": "広葉樹の倒木など"
+        },
+        {
+          "id": "2",
+          "text": "水田の水面"
+        },
+        {
+          "id": "3",
+          "text": "サンゴ礁"
+        }
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "ブナなどの木材に発生する。フィールドでは倒木の教材が適する。",
+      "sources": [
+        "moon"
+      ],
+      "hint": "木材を利用する菌類。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "mush2",
+            "name": "ツキヨタケ"
+          }
+        ],
+        "external_sources": [
+          "moon"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "生物・毒の知識"
+    },
+    {
+      "id": "QL-2-014",
+      "level": 2,
+      "type": "single",
+      "topics": [
+        "waterhemlock"
+      ],
+      "prompt": "ドクゼリの観察教材を置く環境として最も適切なのは？",
+      "options": [
+        {
+          "id": "0",
+          "text": "乾いた砂丘"
+        },
+        {
+          "id": "1",
+          "text": "岩礁の海底"
+        },
+        {
+          "id": "2",
+          "text": "湿地や水辺"
+        },
+        {
+          "id": "3",
+          "text": "乾燥した岩山"
+        }
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "ドクゼリは水辺の植物。採食判断には使わない。",
+      "sources": [
+        "water"
+      ],
+      "hint": "水分の多い環境か考える。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "waterhemlock",
+            "name": "ドクゼリ"
+          }
+        ],
+        "external_sources": [
+          "water"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "生物・毒の知識"
+    },
+    {
+      "id": "QL-2-015",
+      "level": 2,
+      "type": "single",
+      "topics": [
+        "colchicum"
+      ],
+      "prompt": "イヌサフランについて報告された誤認の組合せは？",
+      "options": [
+        {
+          "id": "0",
+          "text": "ギョウジャニンニク"
+        },
+        {
+          "id": "1",
+          "text": "シイタケ"
+        },
+        {
+          "id": "2",
+          "text": "アオブダイ"
+        },
+        {
+          "id": "3",
+          "text": "ニホンマムシ"
+        }
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "食用植物との誤認例がある。食用と確認できないものは口にしない。",
+      "sources": [
+        "plant"
+      ],
+      "hint": "山菜の誤認を考える。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "colchicum",
+            "name": "イヌサフラン"
+          }
+        ],
+        "external_sources": [
+          "plant"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "生物・毒の知識"
+    },
+    {
+      "id": "QL-2-016",
+      "level": 2,
+      "type": "single",
+      "topics": [
+        "aconite"
+      ],
+      "prompt": "トリカブトと誤認事故が報告されている山菜は？",
+      "options": [
+        {
+          "id": "0",
+          "text": "ニリンソウ"
+        },
+        {
+          "id": "1",
+          "text": "ニラ"
+        },
+        {
+          "id": "2",
+          "text": "ギョウジャニンニク"
+        },
+        {
+          "id": "3",
+          "text": "ノビル"
+        }
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "ニリンソウなどとの誤認が報告される。外見で安全を決めない。",
+      "sources": [
+        "aconite",
+        "plant"
+      ],
+      "hint": "山地の野草の比較。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "aconite",
+            "name": "トリカブト類"
+          }
+        ],
+        "external_sources": [
+          "aconite",
+          "plant"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "生物・毒の知識"
+    },
+    {
+      "id": "QL-2-017",
+      "level": 2,
+      "type": "single",
+      "topics": [
+        "jp_scopolia"
+      ],
+      "prompt": "ハシリドコロの誤認例に含まれる食用植物は？",
+      "options": [
+        {
+          "id": "0",
+          "text": "フキノトウ"
+        },
+        {
+          "id": "1",
+          "text": "ニラ"
+        },
+        {
+          "id": "2",
+          "text": "タマネギ"
+        },
+        {
+          "id": "3",
+          "text": "ジャガイモ"
+        }
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "フキノトウなどとの誤認事例がある。",
+      "sources": [
+        "plant"
+      ],
+      "hint": "山菜の芽を考える。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "jp_scopolia",
+            "name": "ハシリドコロ"
+          }
+        ],
+        "external_sources": [
+          "plant"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "生物・毒の知識"
+    },
+    {
+      "id": "QL-2-018",
+      "level": 2,
+      "type": "single",
+      "topics": [
+        "jp_digitalis",
+        "jp_oleander",
+        "jp_lilyvalley"
+      ],
+      "prompt": "ジギタリス・キョウチクトウ・スズランに共通する毒成分の分類は？",
+      "options": [
+        {
+          "id": "0",
+          "text": "強心配糖体"
+        },
+        {
+          "id": "1",
+          "text": "シガトキシン類"
+        },
+        {
+          "id": "2",
+          "text": "イボテン酸類"
+        },
+        {
+          "id": "3",
+          "text": "テトラミン"
+        }
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "3植物はいずれも強心配糖体を含む。",
+      "sources": [
+        "digitalis"
+      ],
+      "hint": "共通する毒成分のグループ。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "jp_digitalis",
+            "name": "ジギタリス"
+          },
+          {
+            "id": "jp_oleander",
+            "name": "キョウチクトウ"
+          },
+          {
+            "id": "jp_lilyvalley",
+            "name": "スズラン"
+          }
+        ],
+        "external_sources": [
+          "digitalis"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "生物・毒の知識"
+    },
+    {
+      "id": "QL-2-019",
+      "level": 2,
+      "type": "single",
+      "topics": [
+        "jp_neptunea",
+        "d17_kinshibai"
+      ],
+      "prompt": "エゾバイ科巻貝の唾液腺毒として知られるのは？",
+      "options": [
+        {
+          "id": "0",
+          "text": "イボテン酸"
+        },
+        {
+          "id": "1",
+          "text": "テトラミン"
+        },
+        {
+          "id": "2",
+          "text": "アコニチン"
+        },
+        {
+          "id": "3",
+          "text": "シガトキシン"
+        }
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "一部のエゾバイ科巻貝ではテトラミンが問題となる。巻貝の毒は一種類ではない。",
+      "sources": [
+        "whelk"
+      ],
+      "hint": "フグ毒とは別の名称。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "jp_neptunea",
+            "name": "エゾバイ科巻貝の自然毒"
+          },
+          {
+            "id": "d17_kinshibai",
+            "name": "キンシバイの自然毒"
+          }
+        ],
+        "external_sources": [
+          "whelk"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "生物・毒の知識"
+    },
+    {
+      "id": "QL-2-020",
+      "level": 2,
+      "type": "single",
+      "topics": [
+        "jp_flyagaric"
+      ],
+      "prompt": "ベニテングタケの毒成分の組合せとして資料にあるのは？",
+      "options": [
+        {
+          "id": "0",
+          "text": "シガトキシンとテトラミン"
+        },
+        {
+          "id": "1",
+          "text": "イボテン酸とムッシモール"
+        },
+        {
+          "id": "2",
+          "text": "アコニチンとコルヒチン"
+        },
+        {
+          "id": "3",
+          "text": "テトロドトキシンとサキシトキシン"
+        }
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "イボテン酸・ムッシモールなどが知られている。",
+      "sources": [
+        "fly"
+      ],
+      "hint": "キノコの成分を比較する。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "jp_flyagaric",
+            "name": "ベニテングタケ"
+          }
+        ],
+        "external_sources": [
+          "fly"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "生物・毒の知識"
+    },
+    {
+      "id": "QL-2-021",
+      "level": 2,
+      "type": "multi",
+      "topics": [
+        "d17_redback",
+        "d17_brownwidow"
+      ],
+      "prompt": "環境省が特定外来生物として注意を促すゴケグモを全て選ぼう。",
+      "options": [
+        {
+          "id": "0",
+          "text": "セアカゴケグモ"
+        },
+        {
+          "id": "1",
+          "text": "ハイイロゴケグモ"
+        },
+        {
+          "id": "2",
+          "text": "在来のアカオビゴケグモ"
+        },
+        {
+          "id": "3",
+          "text": "ジョロウグモ"
+        }
+      ],
+      "answer": [
+        "0",
+        "1"
+      ],
+      "explanation": "セアカ・ハイイロゴケグモは特定外来生物。アカオビゴケグモは在来種。",
+      "sources": [
+        "spider"
+      ],
+      "hint": "在来種と外来種の区別。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "d17_redback",
+            "name": "セアカゴケグモ（国内編）"
+          },
+          {
+            "id": "d17_brownwidow",
+            "name": "ハイイロゴケグモ"
+          }
+        ],
+        "external_sources": [
+          "spider"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "生物・毒の知識"
+    },
+    {
+      "id": "QL-2-022",
+      "level": 2,
+      "type": "match",
+      "topics": [
+        "puffer",
+        "ciguatera",
+        "jp_neptunea"
+      ],
+      "prompt": "食品安全教材と代表的な毒成分を対応させよう。",
+      "options": [
+        {
+          "id": "0",
+          "text": "テトロドトキシン"
+        },
+        {
+          "id": "1",
+          "text": "シガトキシン類"
+        },
+        {
+          "id": "2",
+          "text": "テトラミン"
+        }
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2"
+      ],
+      "explanation": "海産食品でも毒成分や由来は異なる。",
+      "sources": [
+        "puffer",
+        "ciguatera",
+        "whelk"
+      ],
+      "hint": "似た名前に注意。",
+      "review": "editorial_candidate",
+      "rows": [
+        "フグ毒",
+        "シガテラ毒",
+        "一部のエゾバイ科巻貝の唾液腺毒"
+      ],
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "puffer",
+            "name": "フグの自然毒"
+          },
+          {
+            "id": "ciguatera",
+            "name": "シガテラ食中毒"
+          },
+          {
+            "id": "jp_neptunea",
+            "name": "エゾバイ科巻貝の自然毒"
+          }
+        ],
+        "external_sources": [
+          "puffer",
+          "ciguatera",
+          "whelk"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "生物・毒の知識"
+    },
+    {
+      "id": "QL-2-023",
+      "level": 2,
+      "type": "match",
+      "topics": [
+        "flower",
+        "colchicum",
+        "aconite"
+      ],
+      "prompt": "報告のある誤認の組合せを対応させよう。",
+      "options": [
+        {
+          "id": "0",
+          "text": "ニラ"
+        },
+        {
+          "id": "1",
+          "text": "ギョウジャニンニク"
+        },
+        {
+          "id": "2",
+          "text": "ニリンソウ"
+        }
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2"
+      ],
+      "explanation": "誤認事故を学ぶ問題で、見分け方や食用判断の試験ではない。",
+      "sources": [
+        "plant"
+      ],
+      "hint": "園芸植物と山菜を区別。",
+      "review": "editorial_candidate",
+      "rows": [
+        "スイセン",
+        "イヌサフラン",
+        "トリカブト"
+      ],
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "flower",
+            "name": "スイセン類"
+          },
+          {
+            "id": "colchicum",
+            "name": "イヌサフラン"
+          },
+          {
+            "id": "aconite",
+            "name": "トリカブト類"
+          }
+        ],
+        "external_sources": [
+          "plant"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "生物・毒の知識"
+    },
+    {
+      "id": "QL-2-024",
+      "level": 2,
+      "type": "compare",
+      "topics": [
+        "habu",
+        "jelly"
+      ],
+      "prompt": "ハブの咬傷とハブクラゲの刺傷の違いとして適切なのは？",
+      "options": [
+        {
+          "id": "0",
+          "text": "同じ種類の毒とみなせる"
+        },
+        {
+          "id": "1",
+          "text": "どちらも名称がハブなので同種"
+        },
+        {
+          "id": "2",
+          "text": "ヘビの咬傷と刺胞動物の刺傷で異なる"
+        },
+        {
+          "id": "3",
+          "text": "どちらも食中毒に分類される"
+        }
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "名称が似ていても動物の分類と毒の伝わり方が違う。",
+      "sources": [
+        "who",
+        "sea"
+      ],
+      "hint": "名前でなく接触経路に着目。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "habu",
+            "name": "ハブ"
+          },
+          {
+            "id": "jelly",
+            "name": "ハブクラゲ"
+          }
+        ],
+        "external_sources": [
+          "who",
+          "sea"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "生物・毒の知識"
+    },
+    {
+      "id": "QL-3-025",
+      "level": 3,
+      "type": "case",
+      "topics": [
+        "ciguatera"
+      ],
+      "prompt": "シガテラ毒について、加熱済みの魚なら安全という主張をどう評価する？",
+      "options": [
+        {
+          "id": "0",
+          "text": "加熱が安全を保証する"
+        },
+        {
+          "id": "1",
+          "text": "加熱だけでは毒性が失われない"
+        },
+        {
+          "id": "2",
+          "text": "冷蔵と加熱を組み合わせれば保証できる"
+        },
+        {
+          "id": "3",
+          "text": "魚の種類は無関係と判断できる"
+        }
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "シガトキシン類は通常の加熱調理で毒性が失われない。食品安全情報に従う。",
+      "sources": [
+        "ciguatera"
+      ],
+      "hint": "細菌と自然毒は異なる。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "ciguatera",
+            "name": "シガテラ食中毒"
+          }
+        ],
+        "external_sources": [
+          "ciguatera"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "比較・応用"
+    },
+    {
+      "id": "QL-3-026",
+      "level": 3,
+      "type": "case",
+      "topics": [
+        "amanita"
+      ],
+      "prompt": "ドクツルタケの中毒を調べる研究ノート。消化器症状が一時的に軽くなったことから何が言える？",
+      "options": [
+        {
+          "id": "0",
+          "text": "中毒が終わったと確定できる"
+        },
+        {
+          "id": "1",
+          "text": "原因が細菌と確定する"
+        },
+        {
+          "id": "2",
+          "text": "重い臓器障害の可能性は否定できない"
+        },
+        {
+          "id": "3",
+          "text": "菌類の中毒ではないと判断できる"
+        }
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "症状が軽くなっても、その後に肝臓・腎臓などの障害が起こることがある。疑う場合は直ちに医療へ。",
+      "sources": [
+        "amanita"
+      ],
+      "hint": "時間経過で症状が変化する。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "amanita",
+            "name": "ドクツルタケ"
+          }
+        ],
+        "external_sources": [
+          "amanita"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "比較・応用"
+    },
+    {
+      "id": "QL-3-027",
+      "level": 3,
+      "type": "evidence",
+      "topics": [
+        "jp_pleurocybella"
+      ],
+      "prompt": "以前食用とされていたスギヒラタケについて、新たな健康被害報告があった。図鑑の扱いは？",
+      "options": [
+        {
+          "id": "0",
+          "text": "過去の食経験を優先"
+        },
+        {
+          "id": "1",
+          "text": "被害報告を無視する"
+        },
+        {
+          "id": "2",
+          "text": "知見を更新し注意情報を掲載"
+        },
+        {
+          "id": "3",
+          "text": "原因が完全解明されるまで安全とする"
+        }
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "食後の急性脳症を疑う事例が報告されている。公的な注意情報を優先する。",
+      "sources": [
+        "angelwings",
+        "mush"
+      ],
+      "hint": "知見は更新される。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "jp_pleurocybella",
+            "name": "スギヒラタケ"
+          }
+        ],
+        "external_sources": [
+          "angelwings",
+          "mush"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "研究・資料読解"
+    },
+    {
+      "id": "QL-3-028",
+      "level": 3,
+      "type": "compare",
+      "topics": [
+        "d17_kinshibai",
+        "jp_neptunea"
+      ],
+      "prompt": "巻貝の中毒を一律にテトラミン中毒と記録してよい？",
+      "options": [
+        {
+          "id": "0",
+          "text": "巻貝であればよい"
+        },
+        {
+          "id": "1",
+          "text": "フグ毒が関係する巻貝もあるので区別する"
+        },
+        {
+          "id": "2",
+          "text": "加熱された巻貝なら記録不要"
+        },
+        {
+          "id": "3",
+          "text": "産地だけで毒成分を確定する"
+        }
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "キンシバイ類などはフグ毒との関連が知られ、一部のエゾバイ科は唾液腺毒が問題となる。",
+      "sources": [
+        "snail",
+        "whelk"
+      ],
+      "hint": "分類群だけで成分が決まるか。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "d17_kinshibai",
+            "name": "キンシバイの自然毒"
+          },
+          {
+            "id": "jp_neptunea",
+            "name": "エゾバイ科巻貝の自然毒"
+          }
+        ],
+        "external_sources": [
+          "snail",
+          "whelk"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "比較・応用"
+    },
+    {
+      "id": "QL-3-029",
+      "level": 3,
+      "type": "evidence",
+      "topics": [
+        "d17_verna",
+        "amanita"
+      ],
+      "prompt": "白いテングタケ属の標本を写真だけで種まで確定することについて、最も適切な説明は？",
+      "options": [
+        {
+          "id": "0",
+          "text": "白色だけで種が確定する"
+        },
+        {
+          "id": "1",
+          "text": "白いものは全て同種である"
+        },
+        {
+          "id": "2",
+          "text": "近縁の白色種の区別は難しいことがある"
+        },
+        {
+          "id": "3",
+          "text": "撮影場所だけで食用性が確定する"
+        }
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "白色の近縁種を外部形態のみで区別しにくい場合がある。食用判断に使わない。",
+      "sources": [
+        "angel"
+      ],
+      "hint": "形態と同定の確実性。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "d17_verna",
+            "name": "シロタマゴテングタケ"
+          },
+          {
+            "id": "amanita",
+            "name": "ドクツルタケ"
+          }
+        ],
+        "external_sources": [
+          "angel"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "研究・資料読解"
+    },
+    {
+      "id": "QL-3-030",
+      "level": 3,
+      "type": "compare",
+      "topics": [
+        "jp_digitalis",
+        "jp_oleander"
+      ],
+      "prompt": "園芸植物の資料で強心配糖体という共通点が判明した。言えることは？",
+      "options": [
+        {
+          "id": "0",
+          "text": "同じ植物種である"
+        },
+        {
+          "id": "1",
+          "text": "同じ毒成分群を含むが植物種や成分は同一とは限らない"
+        },
+        {
+          "id": "2",
+          "text": "すべて同じ症状になる"
+        },
+        {
+          "id": "3",
+          "text": "食用植物に分類できる"
+        }
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "成分群の共通性は種や臨床経過の同一性を意味しない。",
+      "sources": [
+        "digitalis"
+      ],
+      "hint": "分類の階層を考える。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "jp_digitalis",
+            "name": "ジギタリス"
+          },
+          {
+            "id": "jp_oleander",
+            "name": "キョウチクトウ"
+          }
+        ],
+        "external_sources": [
+          "digitalis"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "比較・応用"
+    },
+    {
+      "id": "QL-3-031",
+      "level": 3,
+      "type": "multi",
+      "topics": [
+        "cleaner",
+        "transfer"
+      ],
+      "prompt": "家庭内の誤飲について、救急・中毒相談へ伝えるために重要な情報を全て選ぼう。",
+      "options": [
+        {
+          "id": "0",
+          "text": "製品名や容器表示"
+        },
+        {
+          "id": "1",
+          "text": "推定される量"
+        },
+        {
+          "id": "2",
+          "text": "事故が起きた時刻"
+        },
+        {
+          "id": "3",
+          "text": "自分が推測した毒成分だけ"
+        }
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2"
+      ],
+      "explanation": "製品、量、時刻などの具体的情報が役立つ。不確かな成分推測だけで判断しない。重い症状では救急要請を優先。",
+      "sources": [
+        "home"
+      ],
+      "hint": "事実と推測を分ける。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "cleaner",
+            "name": "家庭内の有害物質誤飲"
+          },
+          {
+            "id": "transfer",
+            "name": "飲料容器への移し替え事故"
+          }
+        ],
+        "external_sources": [
+          "home"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "比較・応用"
+    },
+    {
+      "id": "QL-3-032",
+      "level": 3,
+      "type": "multi",
+      "topics": [
+        "flower",
+        "colchicum"
+      ],
+      "prompt": "家庭菜園と花壇の誤食防止策として適切なものを全て選ぼう。",
+      "options": [
+        {
+          "id": "0",
+          "text": "食用と観賞用の栽培場所を分ける"
+        },
+        {
+          "id": "1",
+          "text": "植物名の表示を保つ"
+        },
+        {
+          "id": "2",
+          "text": "食用と確実に判断できない収穫物は口にしない"
+        },
+        {
+          "id": "3",
+          "text": "花壇の植物も野菜と同じ基準で扱う"
+        }
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2"
+      ],
+      "explanation": "混在と誤認を防ぐ管理が重要。",
+      "sources": [
+        "plant",
+        "digitalis"
+      ],
+      "hint": "誤認の機会そのものを減らす。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "flower",
+            "name": "スイセン類"
+          },
+          {
+            "id": "colchicum",
+            "name": "イヌサフラン"
+          }
+        ],
+        "external_sources": [
+          "plant",
+          "digitalis"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "比較・応用"
+    },
+    {
+      "id": "QL-3-033",
+      "level": 3,
+      "type": "match",
+      "topics": [
+        "jp_flyagaric",
+        "mush2",
+        "jp_digitalis"
+      ],
+      "prompt": "教材と資料に記載された毒成分を対応させよう。",
+      "options": [
+        {
+          "id": "0",
+          "text": "イボテン酸"
+        },
+        {
+          "id": "1",
+          "text": "イルジンS"
+        },
+        {
+          "id": "2",
+          "text": "強心配糖体"
+        }
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2"
+      ],
+      "explanation": "毒キノコにも複数の成分群があり、植物毒とも異なる。",
+      "sources": [
+        "fly",
+        "moon",
+        "digitalis"
+      ],
+      "hint": "それぞれの資料を区別する。",
+      "review": "editorial_candidate",
+      "rows": [
+        "ベニテングタケ",
+        "ツキヨタケ",
+        "ジギタリス"
+      ],
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "jp_flyagaric",
+            "name": "ベニテングタケ"
+          },
+          {
+            "id": "mush2",
+            "name": "ツキヨタケ"
+          },
+          {
+            "id": "jp_digitalis",
+            "name": "ジギタリス"
+          }
+        ],
+        "external_sources": [
+          "fly",
+          "moon",
+          "digitalis"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "比較・応用"
+    },
+    {
+      "id": "QL-3-034",
+      "level": 3,
+      "type": "order",
+      "topics": [
+        "d17_redback",
+        "d17_brownwidow"
+      ],
+      "prompt": "架空の研究所で、既に安全に撮影されたクモの画像を図鑑へ登録する手順。未確認の同定を公開しない順に並べよう。",
+      "options": [
+        {
+          "id": "0",
+          "text": "暫定情報と根拠を記録する"
+        },
+        {
+          "id": "1",
+          "text": "専門資料や専門家で同定を確認する"
+        },
+        {
+          "id": "2",
+          "text": "確認結果を付けて公開する"
+        }
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2"
+      ],
+      "explanation": "資料確認を経て公開する。現実の生体を捕獲する課題ではない。",
+      "sources": [
+        "spider"
+      ],
+      "hint": "公開は確認より後。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "d17_redback",
+            "name": "セアカゴケグモ（国内編）"
+          },
+          {
+            "id": "d17_brownwidow",
+            "name": "ハイイロゴケグモ"
+          }
+        ],
+        "external_sources": [
+          "spider"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "研究・資料読解"
+    },
+    {
+      "id": "QL-3-035",
+      "level": 3,
+      "type": "true_false",
+      "topics": [
+        "jp_neptunea"
+      ],
+      "prompt": "一部の巻貝では、加熱時に唾液腺のテトラミンが他の組織や煮汁へ移ることが報告されている。",
+      "options": [
+        {
+          "id": "0",
+          "text": "正しい"
+        },
+        {
+          "id": "1",
+          "text": "誤り"
+        }
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "加熱で安全になるとみなすのは適切でない。公的な食品安全情報に従う。",
+      "sources": [
+        "whelk"
+      ],
+      "hint": "毒成分の移動と分解は別。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "jp_neptunea",
+            "name": "エゾバイ科巻貝の自然毒"
+          }
+        ],
+        "external_sources": [
+          "whelk"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "比較・応用"
+    },
+    {
+      "id": "QL-3-036",
+      "level": 3,
+      "type": "true_false",
+      "topics": [
+        "habu",
+        "taiwan"
+      ],
+      "prompt": "タイワンハブが沖縄本島の一部で定着したという資料から、沖縄のすべての島に分布すると結論できる。",
+      "options": [
+        {
+          "id": "0",
+          "text": "正しい"
+        },
+        {
+          "id": "1",
+          "text": "誤り"
+        }
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "特定地域の定着情報を全島へ一般化できない。",
+      "sources": [
+        "snake"
+      ],
+      "hint": "資料の地理的範囲に着目。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "habu",
+            "name": "ハブ"
+          },
+          {
+            "id": "taiwan",
+            "name": "タイワンハブ"
+          }
+        ],
+        "external_sources": [
+          "snake"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "比較・応用"
+    },
+    {
+      "id": "QL-4-037",
+      "level": 4,
+      "type": "case",
+      "topics": [
+        "jelly",
+        "physalia"
+      ],
+      "prompt": "研究所の資料はハブクラゲとカツオノエボシを別々に扱う。救助教材の設計で最も重要な判断は？",
+      "options": [
+        {
+          "id": "0",
+          "text": "分類が近いので処置も共通化"
+        },
+        {
+          "id": "1",
+          "text": "種類別の公的指針を参照し、不明時は専門家へ引き継ぐ"
+        },
+        {
+          "id": "2",
+          "text": "地域名だけで処置を決定"
+        },
+        {
+          "id": "3",
+          "text": "見た目の大きさだけで分類"
+        }
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "分類が近くても応急対応は同一とは限らない。自己判断を促さず専門家の指示につなぐ。",
+      "sources": [
+        "sea"
+      ],
+      "hint": "一つのルールを全種類へ広げられるか。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "jelly",
+            "name": "ハブクラゲ"
+          },
+          {
+            "id": "physalia",
+            "name": "カツオノエボシ"
+          }
+        ],
+        "external_sources": [
+          "sea"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "比較・応用"
+    },
+    {
+      "id": "QL-4-038",
+      "level": 4,
+      "type": "evidence",
+      "topics": [
+        "d17_hydrangea",
+        "d17_amacha"
+      ],
+      "prompt": "アジサイの中毒事例について原因成分が確定していない。図鑑の毒成分欄は？",
+      "options": [
+        {
+          "id": "0",
+          "text": "既知の別の植物毒を割り当てる"
+        },
+        {
+          "id": "1",
+          "text": "原因成分未確定と記載し、事例の出典を示す"
+        },
+        {
+          "id": "2",
+          "text": "中毒事例自体を削除する"
+        },
+        {
+          "id": "3",
+          "text": "成分不明なので無毒とする"
+        }
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "事例の存在と成分の確定は別。未知は未知として明記する。",
+      "sources": [
+        "natural"
+      ],
+      "hint": "観察結果と原因の証明を区別。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "d17_hydrangea",
+            "name": "アジサイ"
+          },
+          {
+            "id": "d17_amacha",
+            "name": "アマチャ"
+          }
+        ],
+        "external_sources": [
+          "natural"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "研究・資料読解"
+    },
+    {
+      "id": "QL-4-039",
+      "level": 4,
+      "type": "evidence",
+      "topics": [
+        "puffer",
+        "d17_kinshibai"
+      ],
+      "prompt": "同じテトロドトキシン関連の教材が魚と巻貝に存在する。この共通点から確実に言えるのは？",
+      "options": [
+        {
+          "id": "0",
+          "text": "魚類と巻貝は同種"
+        },
+        {
+          "id": "1",
+          "text": "両者に同じ毒成分が関係する事例がある"
+        },
+        {
+          "id": "2",
+          "text": "個体ごとの毒性は同一"
+        },
+        {
+          "id": "3",
+          "text": "両者の食用規則は同一"
+        }
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "共通成分の事例があるだけで、生物分類・個体差・食品規則の同一性は示されない。",
+      "sources": [
+        "puffer",
+        "snail"
+      ],
+      "hint": "共通点の範囲を限定する。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "puffer",
+            "name": "フグの自然毒"
+          },
+          {
+            "id": "d17_kinshibai",
+            "name": "キンシバイの自然毒"
+          }
+        ],
+        "external_sources": [
+          "puffer",
+          "snail"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "研究・資料読解"
+    },
+    {
+      "id": "QL-4-040",
+      "level": 4,
+      "type": "compare",
+      "topics": [
+        "d17_carp",
+        "d17_eel"
+      ],
+      "prompt": "図鑑に「コイの胆のう毒」「ウナギ類の血清毒」がある。学習者が魚種全体を有毒と分類した場合の修正は？",
+      "options": [
+        {
+          "id": "0",
+          "text": "部位・摂取経路に関するリスクと通常の食品利用を区別"
+        },
+        {
+          "id": "1",
+          "text": "すべての魚介を有毒と分類"
+        },
+        {
+          "id": "2",
+          "text": "食品利用の例は削除"
+        },
+        {
+          "id": "3",
+          "text": "すべての自然毒を同じ成分とする"
+        }
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "特定の部位や経路のリスクを種全体の通常の食利用へ一般化しない。",
+      "sources": [
+        "natural"
+      ],
+      "hint": "毒性情報の対象を限定する。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "d17_carp",
+            "name": "コイの胆のう毒"
+          },
+          {
+            "id": "d17_eel",
+            "name": "ウナギ類の血清毒"
+          }
+        ],
+        "external_sources": [
+          "natural"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "比較・応用"
+    },
+    {
+      "id": "QL-4-041",
+      "level": 4,
+      "type": "evidence",
+      "topics": [
+        "ciguatera",
+        "shellfood"
+      ],
+      "prompt": "魚介の自然毒を学ぶ際、食物連鎖の影響について適切なのは？",
+      "options": [
+        {
+          "id": "0",
+          "text": "全ての毒は動物自身だけが合成する"
+        },
+        {
+          "id": "1",
+          "text": "餌などを介して毒が蓄積する場合もある"
+        },
+        {
+          "id": "2",
+          "text": "全ての毒は同じ餌に由来する"
+        },
+        {
+          "id": "3",
+          "text": "生物の種類が違えば蓄積は起きない"
+        }
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "自然毒には餌を通じて蓄積するものもある。全ての毒に当てはまるわけではない。",
+      "sources": [
+        "natural"
+      ],
+      "hint": "毒の由来と生物の分類を分ける。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "ciguatera",
+            "name": "シガテラ食中毒"
+          },
+          {
+            "id": "shellfood",
+            "name": "二枚貝の貝毒"
+          }
+        ],
+        "external_sources": [
+          "natural"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "研究・資料読解"
+    },
+    {
+      "id": "QL-4-042",
+      "level": 4,
+      "type": "evidence",
+      "topics": [
+        "mush2",
+        "mush3"
+      ],
+      "prompt": "架空の中毒報告表に、A地域は報告20件、B地域は10件とある。人口・調査期間・採取者数が不明。この表だけで言えることは？",
+      "options": [
+        {
+          "id": "0",
+          "text": "A地域の個人リスクが2倍"
+        },
+        {
+          "id": "1",
+          "text": "A地域の報告件数が2倍"
+        },
+        {
+          "id": "2",
+          "text": "B地域はキノコの毒性が低い"
+        },
+        {
+          "id": "3",
+          "text": "A地域のキノコは2倍有毒"
+        }
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "報告件数の比は2だが、リスク比較には分母や調査条件が必要。数値はゲーム内の架空データ。",
+      "sources": [
+        "mush"
+      ],
+      "hint": "件数と発生率の違い。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "mush2",
+            "name": "ツキヨタケ"
+          },
+          {
+            "id": "mush3",
+            "name": "クサウラベニタケ"
+          }
+        ],
+        "external_sources": [
+          "mush"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "研究・資料読解"
+    },
+    {
+      "id": "QL-4-043",
+      "level": 4,
+      "type": "evidence",
+      "topics": [
+        "habu",
+        "hime",
+        "taiwan"
+      ],
+      "prompt": "架空の観察記録で森林Aにハブが3回、森林Bに0回記録された。観察時間が違う。適切な結論は？",
+      "options": [
+        {
+          "id": "0",
+          "text": "Bに絶対に生息しない"
+        },
+        {
+          "id": "1",
+          "text": "Aの個体数が正確に3匹"
+        },
+        {
+          "id": "2",
+          "text": "記録差はあるが生息有無や密度は断定できない"
+        },
+        {
+          "id": "3",
+          "text": "AとBで毒の成分が異なる"
+        }
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "観察努力や重複観察を確認しないと分布・密度を断定できない。架空記録の読解問題。",
+      "sources": [
+        "snake"
+      ],
+      "hint": "未観察と不在は違う。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "habu",
+            "name": "ハブ"
+          },
+          {
+            "id": "hime",
+            "name": "ヒメハブ"
+          },
+          {
+            "id": "taiwan",
+            "name": "タイワンハブ"
+          }
+        ],
+        "external_sources": [
+          "snake"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "研究・資料読解"
+    },
+    {
+      "id": "QL-4-044",
+      "level": 4,
+      "type": "multi",
+      "topics": [
+        "d17_redback",
+        "d17_brownwidow"
+      ],
+      "prompt": "外来生物の図鑑記述を検証する際に必要な項目を全て選ぼう。",
+      "options": [
+        {
+          "id": "0",
+          "text": "同定の根拠"
+        },
+        {
+          "id": "1",
+          "text": "対象地域と記録時期"
+        },
+        {
+          "id": "2",
+          "text": "公的情報の出典"
+        },
+        {
+          "id": "3",
+          "text": "モデルの色が好みかどうか"
+        }
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2"
+      ],
+      "explanation": "外来種の分布や指定は根拠と時点が必要。3Dモデルの好みは証拠でない。",
+      "sources": [
+        "spider",
+        "invasion"
+      ],
+      "hint": "記述の再現性を考える。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "d17_redback",
+            "name": "セアカゴケグモ（国内編）"
+          },
+          {
+            "id": "d17_brownwidow",
+            "name": "ハイイロゴケグモ"
+          }
+        ],
+        "external_sources": [
+          "spider",
+          "invasion"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "比較・応用"
+    },
+    {
+      "id": "QL-4-045",
+      "level": 4,
+      "type": "multi",
+      "topics": [
+        "amanita",
+        "jp_pleurocybella"
+      ],
+      "prompt": "毒キノコの症状資料を作るときに適切な編集方針を全て選ぼう。",
+      "options": [
+        {
+          "id": "0",
+          "text": "症状が現れる時期の違いを示す"
+        },
+        {
+          "id": "1",
+          "text": "未解明の点を明記する"
+        },
+        {
+          "id": "2",
+          "text": "症状だけで原因種を確定しない"
+        },
+        {
+          "id": "3",
+          "text": "症状が消えれば安全と断定する"
+        }
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2"
+      ],
+      "explanation": "症状経過や不確実性を区別する。原因が疑われれば専門家へ。",
+      "sources": [
+        "amanita",
+        "angelwings"
+      ],
+      "hint": "症状と診断は別。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "amanita",
+            "name": "ドクツルタケ"
+          },
+          {
+            "id": "jp_pleurocybella",
+            "name": "スギヒラタケ"
+          }
+        ],
+        "external_sources": [
+          "amanita",
+          "angelwings"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "比較・応用"
+    },
+    {
+      "id": "QL-4-046",
+      "level": 4,
+      "type": "match",
+      "topics": [
+        "d17_hydrangea",
+        "d17_verna",
+        "ciguatera"
+      ],
+      "prompt": "資料の主張と適切な科学的扱いを結び付けよう。",
+      "options": [
+        {
+          "id": "0",
+          "text": "未確定であることを記録"
+        },
+        {
+          "id": "1",
+          "text": "外見だけの断定を避ける"
+        },
+        {
+          "id": "2",
+          "text": "加熱で安全とはみなさない"
+        }
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2"
+      ],
+      "explanation": "不明点、同定限界、既知のリスクを区別する。",
+      "sources": [
+        "natural",
+        "angel",
+        "ciguatera"
+      ],
+      "hint": "各文の証拠の種類を考える。",
+      "review": "editorial_candidate",
+      "rows": [
+        "アジサイの原因成分が未確定",
+        "白いテングタケ属の種同定が困難",
+        "シガテラ毒の加熱耐性が報告される"
+      ],
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "d17_hydrangea",
+            "name": "アジサイ"
+          },
+          {
+            "id": "d17_verna",
+            "name": "シロタマゴテングタケ"
+          },
+          {
+            "id": "ciguatera",
+            "name": "シガテラ食中毒"
+          }
+        ],
+        "external_sources": [
+          "natural",
+          "angel",
+          "ciguatera"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "比較・応用"
+    },
+    {
+      "id": "QL-4-047",
+      "level": 4,
+      "type": "order",
+      "topics": [
+        "mush2",
+        "d17_entoloma"
+      ],
+      "prompt": "新しい毒キノコ教材の公開前に行う編集作業を順に並べよう。",
+      "options": [
+        {
+          "id": "0",
+          "text": "教材IDと対象の種・分類を明確にする"
+        },
+        {
+          "id": "1",
+          "text": "公的資料と説明・正解の対応を確認する"
+        },
+        {
+          "id": "2",
+          "text": "専門家による安全性・曖昧さのレビューを受ける"
+        },
+        {
+          "id": "3",
+          "text": "承認された版に出典と更新日を付けて公開する"
+        }
+      ],
+      "answer": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "explanation": "公開前に対象、根拠、レビューを確定する。",
+      "sources": [
+        "mush",
+        "natural"
+      ],
+      "hint": "対象と根拠を先に確定。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "mush2",
+            "name": "ツキヨタケ"
+          },
+          {
+            "id": "d17_entoloma",
+            "name": "クサウラベニタケ"
+          }
+        ],
+        "external_sources": [
+          "mush",
+          "natural"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "研究・資料読解"
+    },
+    {
+      "id": "QL-4-048",
+      "level": 4,
+      "type": "evidence",
+      "topics": [
+        "mush3",
+        "d17_entoloma"
+      ],
+      "prompt": "既存図鑑に「クサウラベニタケ」が2つの教材IDで登録されている。学習問題数の集計で最も適切なのは？",
+      "options": [
+        {
+          "id": "0",
+          "text": "名前が同じなので無条件で片方を削除"
+        },
+        {
+          "id": "1",
+          "text": "2件の教材IDは保持し、同じ対象を扱う可能性を別途確認する"
+        },
+        {
+          "id": "2",
+          "text": "2件だから必ず異なる2種と数える"
+        },
+        {
+          "id": "3",
+          "text": "名称を変更して別種に見せる"
+        }
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "実際に旧版にmush3とd17_entolomaが存在する。教材ID数と生物種数を分け、同定確認後に扱いを決定する。",
+      "sources": [
+        "entoloma"
+      ],
+      "hint": "教材と生物種の集計単位を区別。",
+      "review": "editorial_candidate",
+      "basis": {
+        "internal_topics": [
+          {
+            "id": "mush3",
+            "name": "クサウラベニタケ"
+          },
+          {
+            "id": "d17_entoloma",
+            "name": "クサウラベニタケ"
+          }
+        ],
+        "external_sources": [
+          "entoloma"
+        ],
+        "source_checked_date": "2026-12-12",
+        "note": "公的資料と内蔵教材を照合した編集候補。専門家監修前。"
+      },
+      "domain": "研究・資料読解"
+    }
+  ]
+}

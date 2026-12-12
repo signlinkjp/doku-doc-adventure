@@ -1,0 +1,90 @@
+[
+  {
+    "model": "wild_octo",
+    "topic": "octo",
+    "source": "blue-ringed-octopus.glb",
+    "original_sha256": "fccf8313b1bd350d270acdba20a8727cd9c997bc66f9dbc22e86805a23dc1103",
+    "source_archive_sha256": "ee87403b39f5922709084d21e25f60aa439356d20c1828aed4d2cc6800dad567",
+    "standard_triangles": 5500,
+    "detail_triangles": 19770,
+    "license": "not embedded; user supplied, prior listing CC0, verify before release",
+    "release_blocked": true
+  },
+  {
+    "model": "wild_lion",
+    "topic": "lion",
+    "source": "lionfish.glb",
+    "original_sha256": "745593431a9ba89a0b518620a1d443ba852cf59519d147272e8b59dd93826216",
+    "source_archive_sha256": "ee87403b39f5922709084d21e25f60aa439356d20c1828aed4d2cc6800dad567",
+    "standard_triangles": 5500,
+    "detail_triangles": 19972,
+    "license": "not embedded; user supplied, prior listing CC0, verify before release",
+    "release_blocked": true
+  },
+  {
+    "model": "wild_seasnake",
+    "topic": "seasnake",
+    "source": "banded-sea-krait.glb",
+    "original_sha256": "db75cad0bdabbfe2bc5a58aaf1f77ac1a33fccb8b92ca6283fe48627f2718d0a",
+    "source_archive_sha256": "ee87403b39f5922709084d21e25f60aa439356d20c1828aed4d2cc6800dad567",
+    "standard_triangles": 5500,
+    "detail_triangles": 19100,
+    "license": "not embedded; user supplied, prior listing CC0, verify before release",
+    "release_blocked": true
+  },
+  {
+    "model": "wild_cone",
+    "topic": "cone",
+    "source": "cone-snail-shell.glb",
+    "original_sha256": "7dca5a28c0b1c73e70adf80121af7c52bdbd71e593188d8ad63592f1d66c1d36",
+    "source_archive_sha256": "ee87403b39f5922709084d21e25f60aa439356d20c1828aed4d2cc6800dad567",
+    "standard_triangles": 5500,
+    "detail_triangles": 18600,
+    "license": "not embedded; user supplied, prior listing CC0, verify before release",
+    "release_blocked": true
+  },
+  {
+    "model": "wild_jelly",
+    "topic": "jelly",
+    "source": "box-jellyfish.glb",
+    "original_sha256": "ded50692bc61d4b2a1c18505f9704eb88443254b93d6e158a1375e13e42bad39",
+    "source_archive_sha256": "ee87403b39f5922709084d21e25f60aa439356d20c1828aed4d2cc6800dad567",
+    "standard_triangles": 5499,
+    "detail_triangles": 19336,
+    "license": "not embedded; user supplied, prior listing CC0, verify before release",
+    "release_blocked": true
+  },
+  {
+    "model": "wild_jp_lilyvalley",
+    "topic": "jp_lilyvalley",
+    "source": "lily-of-the-valley-sprig.glb",
+    "original_sha256": "d2d6b6d3746c3ad0c21a0919cc2a005db69f775d91c36e3531a730a09d690305",
+    "source_archive_sha256": "ee87403b39f5922709084d21e25f60aa439356d20c1828aed4d2cc6800dad567",
+    "standard_triangles": 5500,
+    "detail_triangles": 18944,
+    "license": "not embedded; user supplied, prior listing CC0, verify before release",
+    "release_blocked": true
+  },
+  {
+    "model": "wild_jp_digitalis",
+    "topic": "jp_digitalis",
+    "source": "pink-foxglove-flowers.glb",
+    "original_sha256": "a46c156828ad2daafffb8b16661d8152a385fe759411cdf56267437208d9b72a",
+    "source_archive_sha256": "ee87403b39f5922709084d21e25f60aa439356d20c1828aed4d2cc6800dad567",
+    "standard_triangles": 5499,
+    "detail_triangles": 19116,
+    "license": "not embedded; user supplied, prior listing CC0, verify before release",
+    "release_blocked": true
+  },
+  {
+    "model": "wild_puffer",
+    "topic": "puffer",
+    "source": "pufferfish.glb",
+    "original_sha256": "0070184a62611ea1a25530f286f8adda199f88e052ef790c019fd74c71673a49",
+    "source_archive_sha256": "ee87403b39f5922709084d21e25f60aa439356d20c1828aed4d2cc6800dad567",
+    "standard_triangles": 5500,
+    "detail_triangles": 19994,
+    "license": "not embedded; user supplied, prior listing CC0, verify before release",
+    "release_blocked": true
+  }
+]

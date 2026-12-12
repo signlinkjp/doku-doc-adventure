@@ -1,0 +1,712 @@
+{
+  "matched": [
+    "README-D27C.md",
+    "NO015-D27C.md",
+    "japan/web/index.html",
+    "japan/web/test_d26.py",
+    "japan/web/test_d27b.py",
+    "japan/web/test_d27c.py",
+    "japan/web/data/assets8.js",
+    "japan/web/data/assets9.js",
+    "japan/web/data/atlas.js",
+    "japan/web/data/curriculum.js",
+    "japan/web/data/habitat-d27b.js",
+    "japan/web/data/habitat-d27c.js",
+    "japan/web/data/imported.js",
+    "japan/web/data/islands.js",
+    "japan/web/data/meshes.js",
+    "japan/web/data/nature.js",
+    "japan/web/data/scans.js",
+    "japan/web/data/scenery27c.js",
+    "japan/web/data/terrain-maps.js",
+    "japan/web/data/textures.js",
+    "japan/web/app/explore-d27b.js",
+    "japan/web/app/explore-d27c.js",
+    "japan/web/app/main.js",
+    "japan/web/app/motion-d27c.js",
+    "japan/web/app/render.js",
+    "japan/web/assets/no014b/rock_01_diff_1k.jpg",
+    "japan/web/assets/no015d21/dirt.jpg",
+    "japan/web/assets/no015d21/forest.jpg",
+    "japan/web/assets/no015d21/provenance.json",
+    "japan/web/assets/no015d21/sand.jpg",
+    "japan/web/data/wild.js"
+  ],
+  "mismatched": [],
+  "habitats": {
+    "habu": {
+      "habitats": [
+        "forest",
+        "grass"
+      ],
+      "label": "林縁の草むら・水辺",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "hime": {
+      "habitats": [
+        "forest",
+        "grass"
+      ],
+      "label": "林床の落ち葉・草むら",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "taiwan": {
+      "habitats": [
+        "forest",
+        "grass"
+      ],
+      "label": "林縁の草むら",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "alocasia": {
+      "habitats": [
+        "riverbank",
+        "forest"
+      ],
+      "label": "湿った林床・沢沿い",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "ok_canetoad": {
+      "habitats": [
+        "grass",
+        "wetland",
+        "riverbank"
+      ],
+      "label": "草地・水辺",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "star": {
+      "habitats": [
+        "reef",
+        "reef_garden"
+      ],
+      "label": "サンゴ礁の礁池〜礁斜面",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "octo": {
+      "habitats": [
+        "reef",
+        "reef_garden",
+        "sandy_bottom"
+      ],
+      "label": "サンゴ礁の隙間・砂底",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "lion": {
+      "habitats": [
+        "reef",
+        "reef_garden"
+      ],
+      "label": "サンゴ礁の岩陰",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "urchin": {
+      "habitats": [
+        "reef",
+        "reef_garden"
+      ],
+      "label": "サンゴ礁の岩の隙間",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "onioko": {
+      "habitats": [
+        "sandy_bottom",
+        "reef"
+      ],
+      "label": "砂底・岩礁の陰",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "firecoral": {
+      "habitats": [
+        "reef",
+        "reef_garden"
+      ],
+      "label": "サンゴ礁の浅所（枝状群体）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "hydroid": {
+      "habitats": [
+        "reef",
+        "reef_garden"
+      ],
+      "label": "サンゴ礁の岩面",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "iramo": {
+      "habitats": [
+        "reef",
+        "sandy_bottom"
+      ],
+      "label": "礁池の砂底〜岩礁",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "jelly": {
+      "habitats": [
+        "shallow_water",
+        "sandy_bottom"
+      ],
+      "label": "浅い海・砂浜近く",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "stone": {
+      "habitats": [
+        "sandy_bottom",
+        "reef"
+      ],
+      "label": "砂底に潜む",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "catfish": {
+      "habitats": [
+        "sandy_bottom",
+        "reef"
+      ],
+      "label": "砂底・岩陰",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "worm": {
+      "habitats": [
+        "sandy_bottom"
+      ],
+      "label": "砂泥底",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "hanabusa": {
+      "habitats": [
+        "sandy_bottom",
+        "reef",
+        "shallow_water"
+      ],
+      "label": "砂底に埋没",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "smallstone": {
+      "habitats": [
+        "sandy_bottom"
+      ],
+      "label": "砂底",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "cone": {
+      "habitats": [
+        "reef",
+        "sandy_bottom",
+        "shallow_water"
+      ],
+      "label": "礁池の砂底〜転石",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "seasnake": {
+      "habitats": [
+        "reef",
+        "sandy_bottom",
+        "shallow_water"
+      ],
+      "label": "礁池・砂底",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "anemone": {
+      "habitats": [
+        "reef",
+        "reef_garden",
+        "shallow_water"
+      ],
+      "label": "礁池の岩に固着",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "flowerurchin": {
+      "habitats": [
+        "reef",
+        "reef_garden"
+      ],
+      "label": "サンゴ礁の岩の隙間",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "anemone2": {
+      "habitats": [
+        "reef",
+        "reef_garden"
+      ],
+      "label": "サンゴ礁の岩に固着",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "physalia": {
+      "habitats": [
+        "sand",
+        "shallow_water",
+        "dune"
+      ],
+      "label": "打ち上げられた砂浜・汀線",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "velella": {
+      "habitats": [
+        "sand",
+        "dune"
+      ],
+      "label": "砂浜の打ち上げ帯",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "lyngbya": {
+      "habitats": [
+        "rock_pool",
+        "shallow_water",
+        "sand"
+      ],
+      "label": "潮だまり・浅瀬の岩面",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "flower": {
+      "habitats": [
+        "garden",
+        "grass"
+      ],
+      "label": "庭・畑の植栽",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "gloriosa": {
+      "habitats": [
+        "garden"
+      ],
+      "label": "庭の植栽（つる性）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "colchicum": {
+      "habitats": [
+        "garden"
+      ],
+      "label": "庭の植栽",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "veratrum": {
+      "habitats": [
+        "grass",
+        "wetland"
+      ],
+      "label": "山地の湿った草地",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "mush2": {
+      "habitats": [
+        "deadwood",
+        "forest"
+      ],
+      "label": "ブナ林の倒木・枯れ木",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "mush3": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "広葉樹林の林床",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "omphalotus": {
+      "habitats": [
+        "forest",
+        "deadwood"
+      ],
+      "label": "広葉樹林の切株・根元",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "amanita": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "林床（外生菌根）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "kaentake": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "ナラ類の枯れ木・根元",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "jp_flyagaric": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "林床（カバノキ科など）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "jp_pantherina": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "林床",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "jp_hypholoma": {
+      "habitats": [
+        "deadwood",
+        "forest"
+      ],
+      "label": "倒木・切株に束生",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "jp_pleurocybella": {
+      "habitats": [
+        "deadwood"
+      ],
+      "label": "スギの枯れ木",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "jp_dokusasako": {
+      "habitats": [
+        "forest",
+        "grass"
+      ],
+      "label": "竹林・雑木林の落ち葉",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d17_entoloma": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "林床",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d17_verna": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "林床（外生菌根）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d17_tamago": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "林床",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d17_boletus": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "林床（外生菌根）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d17_russula": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "林床（外生菌根）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d17_scleroderma": {
+      "habitats": [
+        "forest",
+        "grass"
+      ],
+      "label": "林縁の裸地・砂地",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d17_tricholoma": {
+      "habitats": [
+        "forest",
+        "grass"
+      ],
+      "label": "林床・草地",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d17_clitocybe": {
+      "habitats": [
+        "forest",
+        "grass"
+      ],
+      "label": "林床・草地（菌輪）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d17_psilocybe": {
+      "habitats": [
+        "deadwood",
+        "grass"
+      ],
+      "label": "腐朽した木片・草地",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d17_galerina": {
+      "habitats": [
+        "deadwood",
+        "forest"
+      ],
+      "label": "コケ・腐朽木",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "snowflake": {
+      "habitats": [
+        "garden"
+      ],
+      "label": "庭の植栽（球根）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "datura": {
+      "habitats": [
+        "garden",
+        "street"
+      ],
+      "label": "庭・空地の雑草",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "lycoris": {
+      "habitats": [
+        "garden",
+        "riverbank"
+      ],
+      "label": "土手・あぜ道",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "jp_digitalis": {
+      "habitats": [
+        "garden"
+      ],
+      "label": "庭の植栽",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "jp_oleander": {
+      "habitats": [
+        "garden",
+        "street"
+      ],
+      "label": "庭木・街路樹",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "jp_lilyvalley": {
+      "habitats": [
+        "garden"
+      ],
+      "label": "庭の植栽",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d17_hydrangea": {
+      "habitats": [
+        "garden"
+      ],
+      "label": "庭の植栽",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d17_amacha": {
+      "habitats": [
+        "garden"
+      ],
+      "label": "庭の植栽",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d17_gelsemium": {
+      "habitats": [
+        "garden"
+      ],
+      "label": "庭の植栽（つる性）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d17_rhododendron": {
+      "habitats": [
+        "garden",
+        "forest"
+      ],
+      "label": "庭木・山地の林縁",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d17_zephyranthes": {
+      "habitats": [
+        "garden",
+        "grass"
+      ],
+      "label": "庭・道ばた",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d17_brugmansia": {
+      "habitats": [
+        "garden"
+      ],
+      "label": "庭の植栽（低木）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "aconite": {
+      "habitats": [
+        "forest",
+        "grass"
+      ],
+      "label": "山地の林縁・草原",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "pokeweed": {
+      "habitats": [
+        "street",
+        "garden"
+      ],
+      "label": "空き地・道ばた",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "jp_scopolia": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "林内の湿った斜面",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d17_arisaema": {
+      "habitats": [
+        "forest",
+        "grass"
+      ],
+      "label": "林床",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d17_conium": {
+      "habitats": [
+        "grass",
+        "riverbank",
+        "wetland"
+      ],
+      "label": "草地・水辺",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "waterhemlock": {
+      "habitats": [
+        "wetland",
+        "riverbank"
+      ],
+      "label": "湿地・水辺",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d17_symplocarpus": {
+      "habitats": [
+        "wetland"
+      ],
+      "label": "湿原・湿地",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "jp_mamushi": {
+      "habitats": [
+        "forest",
+        "grass",
+        "riverbank",
+        "wetland"
+      ],
+      "label": "草むら・水辺",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "jp_yamakagashi": {
+      "habitats": [
+        "riverbank",
+        "wetland",
+        "grass"
+      ],
+      "label": "水辺・湿地",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d17_centipede": {
+      "habitats": [
+        "deadwood",
+        "rock"
+      ],
+      "label": "落ち葉・石の下",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d17_hornet": {
+      "habitats": [
+        "forest",
+        "deadwood"
+      ],
+      "label": "樹洞・枯れ木",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d17_redback": {
+      "habitats": [
+        "street",
+        "garden",
+        "rock"
+      ],
+      "label": "石垣・物陰",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d17_brownwidow": {
+      "habitats": [
+        "street",
+        "garden",
+        "rock"
+      ],
+      "label": "物陰・石垣",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    }
+  }
+}

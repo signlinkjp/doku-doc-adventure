@@ -1,0 +1,17 @@
+# Quaternius 素材のライセンス
+
+Quaternius（https://quaternius.com / https://quaternius.itch.io）のアセットは作者が CC0（Public Domain）として公開している。
+配布元ページのライセンス表記:
+
+- 150+ LowPoly Nature Models: https://quaternius.itch.io/150-lowpoly-nature-models （CC0）
+- LowPoly Animated Fish: https://quaternius.itch.io/lowpoly-animated-fish （CC0）
+- LowPoly Animated Monsters: https://quaternius.itch.io/lowpoly-animated-monsters （CC0）
+- Poly Pizza 上の Quaternius 作品は各モデルページに「Public Domain (CC0)」と明記:
+  - Snake: https://poly.pizza/m/x9x0viZs8V
+  - Spider: https://poly.pizza/m/yRYJiAJyiM
+
+本フォルダ内の Quaternius 由来ファイル:
+- models/quaternius-creatures/snake.glb, spider.glb （Poly Pizza から GLB 取得）
+- models/quaternius-fish/*.glb （LowPoly Animated Fish の OBJ を GLB へ変換。色は MTL の Kd を baseColorFactor として保持）
+
+変換作業: trimesh 4.x / pygltflib で OBJ→GLB。形状・色は変更なし、再配布制限なし（CC0）。

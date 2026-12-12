@@ -1,0 +1,23 @@
+QL-006 baseline verification (before QL-007 changes)
+=====================================================
+Date: 2026-12-12 (Asia/Tokyo)
+Base: attachments/2026-12-12/DOKU-DOC-QL006-quiz-lab-7508272851094c768367297c6a91b0a8.zip
+
+1) node test-ql006.cjs
+   551 PASS / 0 FAIL
+   Answer combinations checked: 570
+   (last line: "551 PASS / 0 FAIL; structure and behavior, not factual/medical validation")
+
+2) python test-ui-ql006.py (Chromium, headless, viewport 390x844)
+   PASS level 1 110 unique; 170 answer operations
+   PASS level 2 146 unique; 150 answer operations
+   PASS level 3 154 unique; 160 answer operations
+   PASS level 4 122 unique; 130 answer operations
+   PASS dictionary 50 and search
+   PASS reserved meshes rotation and detail 3
+   PASS topic and 3D filters
+   PASS mock storage restore and all mastered
+   PASS 610 answer operations; 532 unique; 8 types; 25 rotating meshes; 0 JS errors
+
+Both baseline suites passed on the unmodified QL-006 package.
+QL-007 keeps every one of the 532 questions byte-for-byte identical (deep-equal in test-ql007.cjs).

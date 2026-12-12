@@ -1,0 +1,577 @@
+{
+ "new_questions_with_warnings": 0,
+ "new_questions_with_failures": 0,
+ "bank_failures": [
+  {
+   "id": "QL-3-030",
+   "origin": "QL001",
+   "hard": [
+    "correct option is far longer than every distractor"
+   ],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL-4-037",
+   "origin": "QL001",
+   "hard": [
+    "correct option is far longer than every distractor"
+   ],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL2-0005",
+   "origin": "QL002",
+   "hard": [
+    "correct option is far shorter than every distractor"
+   ],
+   "warn": []
+  },
+  {
+   "id": "QL2-0047",
+   "origin": "QL002",
+   "hard": [
+    "correct option is far longer than every distractor"
+   ],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL2-0068",
+   "origin": "QL002",
+   "hard": [
+    "correct option is far longer than every distractor"
+   ],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL2-0085",
+   "origin": "QL002",
+   "hard": [
+    "correct option is far longer than every distractor"
+   ],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL2-0116",
+   "origin": "QL002",
+   "hard": [
+    "correct option is far longer than every distractor"
+   ],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL2-0118",
+   "origin": "QL002",
+   "hard": [
+    "correct option is far longer than every distractor"
+   ],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL2-0119",
+   "origin": "QL002",
+   "hard": [
+    "correct option is far longer than every distractor"
+   ],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL2-0131",
+   "origin": "QL002",
+   "hard": [
+    "correct option is far longer than every distractor"
+   ],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL2-0139",
+   "origin": "QL002",
+   "hard": [
+    "option 0 contains option 1"
+   ],
+   "warn": []
+  },
+  {
+   "id": "QL4-0006",
+   "origin": "QL004",
+   "hard": [
+    "correct option is far longer than every distractor"
+   ],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL4-0014",
+   "origin": "QL004",
+   "hard": [
+    "correct option is far longer than every distractor"
+   ],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL5-0014",
+   "origin": "QL005",
+   "hard": [
+    "correct option is far longer than every distractor"
+   ],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL5-0039",
+   "origin": "QL005",
+   "hard": [
+    "option 1 contains option 3"
+   ],
+   "warn": []
+  }
+ ],
+ "bank_warnings": [
+  {
+   "id": "QL-2-013",
+   "origin": "QL001",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL-2-015",
+   "origin": "QL001",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL-3-025",
+   "origin": "QL001",
+   "hard": [],
+   "warn": [
+    "absolute word only in key: だけ"
+   ]
+  },
+  {
+   "id": "QL-3-028",
+   "origin": "QL001",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL-4-038",
+   "origin": "QL001",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL-4-039",
+   "origin": "QL001",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL-4-040",
+   "origin": "QL001",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL-4-043",
+   "origin": "QL001",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL-4-048",
+   "origin": "QL001",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL2-0003",
+   "origin": "QL002",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL2-0018",
+   "origin": "QL002",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL2-0019",
+   "origin": "QL002",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL2-0030",
+   "origin": "QL002",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL2-0038",
+   "origin": "QL002",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL2-0041",
+   "origin": "QL002",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL2-0042",
+   "origin": "QL002",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL2-0058",
+   "origin": "QL002",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL2-0059",
+   "origin": "QL002",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL2-0063",
+   "origin": "QL002",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL2-0064",
+   "origin": "QL002",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL2-0069",
+   "origin": "QL002",
+   "hard": [],
+   "warn": [
+    "absolute word only in key: すべて"
+   ]
+  },
+  {
+   "id": "QL2-0073",
+   "origin": "QL002",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL2-0092",
+   "origin": "QL002",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL2-0096",
+   "origin": "QL002",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL2-0098",
+   "origin": "QL002",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL2-0114",
+   "origin": "QL002",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL2-0117",
+   "origin": "QL002",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL2-0128",
+   "origin": "QL002",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL3-0030",
+   "origin": "QL003",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL3-0038",
+   "origin": "QL003",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL3-0043",
+   "origin": "QL003",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL3-0045",
+   "origin": "QL003",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL3-0065",
+   "origin": "QL003",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL3-0072",
+   "origin": "QL003",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL3-0076",
+   "origin": "QL003",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL4-0021",
+   "origin": "QL004",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL4-0027",
+   "origin": "QL004",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL4-0062",
+   "origin": "QL004",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL4-0074",
+   "origin": "QL004",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL4-0083",
+   "origin": "QL004",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL4-0116",
+   "origin": "QL004",
+   "hard": [],
+   "warn": [
+    "absolute word only in key: だけ"
+   ]
+  },
+  {
+   "id": "QL5-0017",
+   "origin": "QL005",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL5-0025",
+   "origin": "QL005",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL5-0026",
+   "origin": "QL005",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL5-0029",
+   "origin": "QL005",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL5-0031",
+   "origin": "QL005",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL5-0036",
+   "origin": "QL005",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL5-0046",
+   "origin": "QL005",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL5-0052",
+   "origin": "QL005",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL5-0054",
+   "origin": "QL005",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL5-0068",
+   "origin": "QL005",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL5-0069",
+   "origin": "QL005",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  },
+  {
+   "id": "QL6-0028",
+   "origin": "QL006",
+   "hard": [],
+   "warn": [
+    "correct option noticeably longer"
+   ]
+  }
+ ],
+ "note": "Heuristic checks only (duplicate text, containment, length giveaway, absolute wording). No semantic proof."
+}

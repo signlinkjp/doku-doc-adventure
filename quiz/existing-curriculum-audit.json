@@ -1,0 +1,590 @@
+{
+  "base": "D27-B Japan Web",
+  "topics": 100,
+  "questions": 412,
+  "unique_stems": 260,
+  "repeated_correct": [
+    [
+      "安全を確保し、速やかに医療機関や中毒相談へ連絡する",
+      41
+    ],
+    [
+      "対象・接触や摂取の経緯・時刻・現在の症状",
+      30
+    ],
+    [
+      "触れずに距離を保って観察する",
+      21
+    ],
+    [
+      "二次事故を避け、安全な救助を要請する",
+      21
+    ],
+    [
+      "種類に応じた対応を専門家に確認する",
+      21
+    ],
+    [
+      "食用と確認できない自然物は採取・摂食しない",
+      20
+    ],
+    [
+      "製品情報を確認し、中毒相談・救急機関の指示を受ける",
+      13
+    ],
+    [
+      "摂取・接触を中止し、速やかに医療へ相談する",
+      13
+    ],
+    [
+      "安全を確保し、監視員・救助隊へ知らせる",
+      11
+    ],
+    [
+      "速やかに医療機関・救急へ相談する",
+      9
+    ],
+    [
+      "安全を確保し、監視員や救急機関に連絡する",
+      8
+    ],
+    [
+      "元の容器で子どもの手が届かない場所に保管する",
+      7
+    ],
+    [
+      "自己判断で吐かせず、専門家の指示を受ける",
+      7
+    ],
+    [
+      "採取・試食せず、食用にしない",
+      6
+    ],
+    [
+      "食事を中止し、速やかに医療へ相談する",
+      6
+    ],
+    [
+      "食べたもの・時刻・症状を分かる範囲で伝える",
+      6
+    ],
+    [
+      "食品安全情報を確認し、危険な部位や不明な食品を食べない",
+      6
+    ],
+    [
+      "安全な距離を保ち、別の道を選ぶ",
+      4
+    ],
+    [
+      "負傷者の動きを抑え、速やかに救急医療につなぐ",
+      4
+    ],
+    [
+      "分かる範囲の事故情報を伝え、捕獲はしない",
+      4
+    ]
+  ],
+  "per_topic": [
+    {
+      "id": "habu",
+      "name": "ハブ",
+      "questions": 6
+    },
+    {
+      "id": "fungi",
+      "name": "毒キノコが疑われる誤食",
+      "questions": 4
+    },
+    {
+      "id": "jelly",
+      "name": "ハブクラゲ",
+      "questions": 6
+    },
+    {
+      "id": "star",
+      "name": "オニヒトデ",
+      "questions": 6
+    },
+    {
+      "id": "octo",
+      "name": "ヒョウモンダコの仲間",
+      "questions": 6
+    },
+    {
+      "id": "cleaner",
+      "name": "家庭内の有害物質誤飲",
+      "questions": 4
+    },
+    {
+      "id": "hime",
+      "name": "ヒメハブ",
+      "questions": 5
+    },
+    {
+      "id": "taiwan",
+      "name": "タイワンハブ",
+      "questions": 5
+    },
+    {
+      "id": "stone",
+      "name": "オニダルマオコゼ",
+      "questions": 6
+    },
+    {
+      "id": "lion",
+      "name": "ミノカサゴの仲間",
+      "questions": 6
+    },
+    {
+      "id": "catfish",
+      "name": "ゴンズイ",
+      "questions": 6
+    },
+    {
+      "id": "urchin",
+      "name": "ガンガゼ",
+      "questions": 5
+    },
+    {
+      "id": "cone",
+      "name": "イモガイの仲間",
+      "questions": 7
+    },
+    {
+      "id": "seasnake",
+      "name": "ウミヘビの仲間",
+      "questions": 5
+    },
+    {
+      "id": "anemone",
+      "name": "ウンバチイソギンチャク",
+      "questions": 5
+    },
+    {
+      "id": "physalia",
+      "name": "カツオノエボシ",
+      "questions": 6
+    },
+    {
+      "id": "velella",
+      "name": "カツオノカンムリ",
+      "questions": 4
+    },
+    {
+      "id": "coconut",
+      "name": "ヤシガニの自然毒",
+      "questions": 5
+    },
+    {
+      "id": "alocasia",
+      "name": "クワズイモ",
+      "questions": 7
+    },
+    {
+      "id": "flower",
+      "name": "スイセン類",
+      "questions": 3
+    },
+    {
+      "id": "veratrum",
+      "name": "バイケイソウ類",
+      "questions": 3
+    },
+    {
+      "id": "gloriosa",
+      "name": "グロリオサ",
+      "questions": 3
+    },
+    {
+      "id": "colchicum",
+      "name": "イヌサフラン",
+      "questions": 3
+    },
+    {
+      "id": "snowflake",
+      "name": "スノーフレーク",
+      "questions": 3
+    },
+    {
+      "id": "mush2",
+      "name": "ツキヨタケ",
+      "questions": 3
+    },
+    {
+      "id": "mush3",
+      "name": "クサウラベニタケ",
+      "questions": 3
+    },
+    {
+      "id": "flowerurchin",
+      "name": "ラッパウニ",
+      "questions": 4
+    },
+    {
+      "id": "anemone2",
+      "name": "フサウンバチイソギンチャク",
+      "questions": 4
+    },
+    {
+      "id": "medicine",
+      "name": "医薬品の誤飲",
+      "questions": 4
+    },
+    {
+      "id": "onioko",
+      "name": "オニカサゴの仲間",
+      "questions": 4
+    },
+    {
+      "id": "smallstone",
+      "name": "ヒメオニオコゼ",
+      "questions": 4
+    },
+    {
+      "id": "firecoral",
+      "name": "ミレポラサンゴ",
+      "questions": 5
+    },
+    {
+      "id": "worm",
+      "name": "ウミケムシの仲間",
+      "questions": 4
+    },
+    {
+      "id": "hydroid",
+      "name": "シロガヤの仲間",
+      "questions": 5
+    },
+    {
+      "id": "iramo",
+      "name": "イラモ",
+      "questions": 4
+    },
+    {
+      "id": "lyngbya",
+      "name": "リングビア（有毒藻類）",
+      "questions": 5
+    },
+    {
+      "id": "hanabusa",
+      "name": "ハナブサイソギンチャク",
+      "questions": 4
+    },
+    {
+      "id": "aconite",
+      "name": "トリカブト類",
+      "questions": 3
+    },
+    {
+      "id": "datura",
+      "name": "チョウセンアサガオ類",
+      "questions": 3
+    },
+    {
+      "id": "lycoris",
+      "name": "ヒガンバナ",
+      "questions": 3
+    },
+    {
+      "id": "pokeweed",
+      "name": "ヨウシュヤマゴボウ",
+      "questions": 3
+    },
+    {
+      "id": "waterhemlock",
+      "name": "ドクゼリ",
+      "questions": 3
+    },
+    {
+      "id": "omphalotus",
+      "name": "カキシメジ",
+      "questions": 3
+    },
+    {
+      "id": "amanita",
+      "name": "ドクツルタケ",
+      "questions": 3
+    },
+    {
+      "id": "kaentake",
+      "name": "カエンタケ",
+      "questions": 3
+    },
+    {
+      "id": "puffer",
+      "name": "フグの自然毒",
+      "questions": 7
+    },
+    {
+      "id": "shellfood",
+      "name": "二枚貝の貝毒",
+      "questions": 7
+    },
+    {
+      "id": "ciguatera",
+      "name": "シガテラ食中毒",
+      "questions": 7
+    },
+    {
+      "id": "potato",
+      "name": "ジャガイモの自然毒",
+      "questions": 3
+    },
+    {
+      "id": "gourd",
+      "name": "ユウガオの自然毒",
+      "questions": 3
+    },
+    {
+      "id": "bleach",
+      "name": "漂白剤の事故",
+      "questions": 5
+    },
+    {
+      "id": "kerosene",
+      "name": "灯油の誤飲",
+      "questions": 5
+    },
+    {
+      "id": "remover",
+      "name": "除光液の事故",
+      "questions": 4
+    },
+    {
+      "id": "pesticide",
+      "name": "家庭用殺虫剤の事故",
+      "questions": 4
+    },
+    {
+      "id": "transfer",
+      "name": "飲料容器への移し替え事故",
+      "questions": 4
+    },
+    {
+      "id": "jp_mamushi",
+      "name": "マムシ",
+      "questions": 3
+    },
+    {
+      "id": "jp_yamakagashi",
+      "name": "ヤマカガシ",
+      "questions": 3
+    },
+    {
+      "id": "jp_flyagaric",
+      "name": "ベニテングタケ",
+      "questions": 4
+    },
+    {
+      "id": "jp_scopolia",
+      "name": "ハシリドコロ",
+      "questions": 3
+    },
+    {
+      "id": "ok_canetoad",
+      "name": "オオヒキガエル（八重山の外来種教材）",
+      "questions": 4
+    },
+    {
+      "id": "jp_pantherina",
+      "name": "テングタケ",
+      "questions": 3
+    },
+    {
+      "id": "jp_hypholoma",
+      "name": "ニガクリタケ",
+      "questions": 3
+    },
+    {
+      "id": "jp_pleurocybella",
+      "name": "スギヒラタケ",
+      "questions": 3
+    },
+    {
+      "id": "jp_dokusasako",
+      "name": "ドクササコ",
+      "questions": 3
+    },
+    {
+      "id": "jp_digitalis",
+      "name": "ジギタリス",
+      "questions": 3
+    },
+    {
+      "id": "jp_oleander",
+      "name": "キョウチクトウ",
+      "questions": 3
+    },
+    {
+      "id": "jp_lilyvalley",
+      "name": "スズラン",
+      "questions": 3
+    },
+    {
+      "id": "ok_parrotfish",
+      "name": "アオブダイの自然毒",
+      "questions": 3
+    },
+    {
+      "id": "ok_boxfish",
+      "name": "ハコフグの自然毒",
+      "questions": 3
+    },
+    {
+      "id": "jp_neptunea",
+      "name": "エゾバイ科巻貝の自然毒",
+      "questions": 3
+    },
+    {
+      "id": "d17_entoloma",
+      "name": "クサウラベニタケ",
+      "questions": 4
+    },
+    {
+      "id": "d17_verna",
+      "name": "シロタマゴテングタケ",
+      "questions": 4
+    },
+    {
+      "id": "d17_tamago",
+      "name": "タマゴタケモドキ",
+      "questions": 4
+    },
+    {
+      "id": "d17_boletus",
+      "name": "ドクヤマドリ",
+      "questions": 4
+    },
+    {
+      "id": "d17_russula",
+      "name": "ニセクロハツ",
+      "questions": 4
+    },
+    {
+      "id": "d17_scleroderma",
+      "name": "ニセショウロ",
+      "questions": 4
+    },
+    {
+      "id": "d17_tricholoma",
+      "name": "ネズミシメジ",
+      "questions": 4
+    },
+    {
+      "id": "d17_clitocybe",
+      "name": "ハイイロシメジ",
+      "questions": 4
+    },
+    {
+      "id": "d17_psilocybe",
+      "name": "ヒカゲシビレタケ",
+      "questions": 4
+    },
+    {
+      "id": "d17_galerina",
+      "name": "ヒメアジロガサ",
+      "questions": 4
+    },
+    {
+      "id": "d17_hydrangea",
+      "name": "アジサイ",
+      "questions": 4
+    },
+    {
+      "id": "d17_amacha",
+      "name": "アマチャ",
+      "questions": 4
+    },
+    {
+      "id": "d17_gelsemium",
+      "name": "カロライナジャスミン",
+      "questions": 4
+    },
+    {
+      "id": "d17_rhododendron",
+      "name": "シャクナゲ",
+      "questions": 4
+    },
+    {
+      "id": "d17_zephyranthes",
+      "name": "タマスダレ",
+      "questions": 4
+    },
+    {
+      "id": "d17_brugmansia",
+      "name": "キダチチョウセンアサガオ",
+      "questions": 4
+    },
+    {
+      "id": "d17_arisaema",
+      "name": "テンナンショウ類",
+      "questions": 4
+    },
+    {
+      "id": "d17_conium",
+      "name": "ドクニンジン",
+      "questions": 4
+    },
+    {
+      "id": "d17_symplocarpus",
+      "name": "ヒメザゼンソウ",
+      "questions": 4
+    },
+    {
+      "id": "d17_runnerbean",
+      "name": "ベニバナインゲンの自然毒",
+      "questions": 4
+    },
+    {
+      "id": "d17_nagazuka",
+      "name": "ナガズカの自然毒",
+      "questions": 4
+    },
+    {
+      "id": "d17_carp",
+      "name": "コイの胆のう毒",
+      "questions": 4
+    },
+    {
+      "id": "d17_eel",
+      "name": "ウナギ類の血清毒",
+      "questions": 4
+    },
+    {
+      "id": "d17_ishinagi",
+      "name": "イシナギのビタミンA過剰",
+      "questions": 4
+    },
+    {
+      "id": "d17_kinshibai",
+      "name": "キンシバイの自然毒",
+      "questions": 4
+    },
+    {
+      "id": "d17_abalone",
+      "name": "アワビ類の光過敏症",
+      "questions": 4
+    },
+    {
+      "id": "d17_centipede",
+      "name": "ムカデ類",
+      "questions": 4
+    },
+    {
+      "id": "d17_hornet",
+      "name": "スズメバチ類",
+      "questions": 4
+    },
+    {
+      "id": "d17_redback",
+      "name": "セアカゴケグモ（国内編）",
+      "questions": 4
+    },
+    {
+      "id": "d17_brownwidow",
+      "name": "ハイイロゴケグモ",
+      "questions": 4
+    }
+  ]
+}

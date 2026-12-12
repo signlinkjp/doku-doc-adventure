@@ -1,0 +1,979 @@
+[
+  {
+    "id": "world-5166ad088754",
+    "ja": "サキシマハブ",
+    "taxon": "Protobothrops elegans",
+    "rank": "species",
+    "category": "爬虫類",
+    "region_priority": "沖縄",
+    "exposure": "咬傷",
+    "learning_note": "八重山の在来分布と沖縄島への移入を区別する教材。",
+    "source_urls": [
+      "https://www.pref.okinawa.jp/kurashikankyo/petgaiju/1018721/1005054.html",
+      "https://www.nies.go.jp/biodiversity/invasive/DB/detail/30190.html"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-cf0ec87d800d",
+    "ja": "ドクウツボ",
+    "taxon": "Gymnothorax javanicus",
+    "rank": "species_candidate",
+    "category": "魚類",
+    "region_priority": "沖縄",
+    "exposure": "食品由来",
+    "learning_note": "シガテラ関連魚として掲載される。学名と地域分布の追加照合が必要。",
+    "source_urls": [
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/poison/index.html"
+    ],
+    "existing_parent": "ciguatera",
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-036da2d25f59",
+    "ja": "オニカマス",
+    "taxon": "Sphyraena barracuda",
+    "rank": "species_candidate",
+    "category": "魚類",
+    "region_priority": "沖縄",
+    "exposure": "食品由来",
+    "learning_note": "シガテラ関連魚。外見から毒性を決められないことを学ぶ。",
+    "source_urls": [
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/poison/index.html"
+    ],
+    "existing_parent": "ciguatera",
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-406cb59892ca",
+    "ja": "バラハタ",
+    "taxon": "Variola louti",
+    "rank": "species_candidate",
+    "category": "魚類",
+    "region_priority": "沖縄",
+    "exposure": "食品由来",
+    "learning_note": "シガテラ関連魚。魚の種類と食品安全の判断を区別する。",
+    "source_urls": [
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/poison/index.html"
+    ],
+    "existing_parent": "ciguatera",
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-dab067c362bb",
+    "ja": "バラフエダイ",
+    "taxon": "Lutjanus bohar",
+    "rank": "species_candidate",
+    "category": "魚類",
+    "region_priority": "沖縄",
+    "exposure": "食品由来",
+    "learning_note": "シガテラ関連魚として掲載。地域限定の分布資料を追加する。",
+    "source_urls": [
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/poison/index.html"
+    ],
+    "existing_parent": "ciguatera",
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-73fd74cc8399",
+    "ja": "アブラソコムツの食品安全",
+    "taxon": "Lepidocybium flavobrunneum",
+    "rank": "species_candidate",
+    "category": "魚類",
+    "region_priority": "日本",
+    "exposure": "食品由来",
+    "learning_note": "厚労省の異常脂質関連魚。毒生物とは分けて食品安全教材とする。学名は追加確認。",
+    "source_urls": [
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/poison/index.html"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-83d1a1a404a2",
+    "ja": "バラムツの食品安全",
+    "taxon": "Ruvettus pretiosus",
+    "rank": "species_candidate",
+    "category": "魚類",
+    "region_priority": "日本",
+    "exposure": "食品由来",
+    "learning_note": "厚労省の異常脂質関連魚。毒生物とは分けて食品安全教材とする。学名は追加確認。",
+    "source_urls": [
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/poison/index.html"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-5366b7122cbf",
+    "ja": "アブラボウズの食品安全",
+    "taxon": "Erilepis zonifer",
+    "rank": "species_candidate",
+    "category": "魚類",
+    "region_priority": "日本",
+    "exposure": "食品由来",
+    "learning_note": "厚労省の異常脂質関連魚。毒生物とは分けて食品安全教材とする。学名は追加確認。",
+    "source_urls": [
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/poison/index.html"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-e118ec6ca149",
+    "ja": "インドコブラ",
+    "taxon": "Naja naja",
+    "rank": "species",
+    "category": "爬虫類",
+    "region_priority": "アジア",
+    "exposure": "咬傷",
+    "learning_note": "インドの公衆衛生上重要な毒ヘビの一種。地域によって問題となる種が異なる。",
+    "source_urls": [
+      "https://www.who.int/news-room/questions-and-answers/item/snakebite-envenoming"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-d3c4c6c2c842",
+    "ja": "ラッセルクサリヘビ",
+    "taxon": "Daboia russelii",
+    "rank": "species",
+    "category": "爬虫類",
+    "region_priority": "アジア",
+    "exposure": "咬傷",
+    "learning_note": "南アジアに分布するクサリヘビ科の教材。",
+    "source_urls": [
+      "https://www.who.int/news-room/questions-and-answers/item/snakebite-envenoming",
+      "https://academic.oup.com/view-large/522540122"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-af06f6fb5f87",
+    "ja": "インドアマガサヘビ",
+    "taxon": "Bungarus caeruleus",
+    "rank": "species",
+    "category": "爬虫類",
+    "region_priority": "アジア",
+    "exposure": "咬傷",
+    "learning_note": "南アジアのコブラ科。インドの重要な毒ヘビの一種。",
+    "source_urls": [
+      "https://www.who.int/news-room/questions-and-answers/item/snakebite-envenoming",
+      "https://academic.oup.com/view-large/522540122"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-e26a3cdb6dfa",
+    "ja": "ノコギリヘビ",
+    "taxon": "Echis carinatus",
+    "rank": "species",
+    "category": "爬虫類",
+    "region_priority": "アジア",
+    "exposure": "咬傷",
+    "learning_note": "南アジアのクサリヘビ科。地域差の学習対象。",
+    "source_urls": [
+      "https://www.who.int/news-room/questions-and-answers/item/snakebite-envenoming",
+      "https://academic.oup.com/view-large/522540122"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-803a1249eb68",
+    "ja": "オビアマガサヘビ",
+    "taxon": "Bungarus fasciatus",
+    "rank": "species",
+    "category": "爬虫類",
+    "region_priority": "アジア",
+    "exposure": "咬傷",
+    "learning_note": "南アジアのコブラ科。近縁種との分類比較に使う。",
+    "source_urls": [
+      "https://academic.oup.com/view-large/522540122"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-eb05d3f834fa",
+    "ja": "セイロンマムシ類（Hypnale hypnale）",
+    "taxon": "Hypnale hypnale",
+    "rank": "species",
+    "category": "爬虫類",
+    "region_priority": "アジア",
+    "exposure": "咬傷",
+    "learning_note": "南アジアのクサリヘビ科。資料上インドとスリランカで扱われる。",
+    "source_urls": [
+      "https://academic.oup.com/view-large/522540122"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-e0b86ff23c18",
+    "ja": "Hypnale nepa",
+    "taxon": "Hypnale nepa",
+    "rank": "species",
+    "category": "爬虫類",
+    "region_priority": "アジア",
+    "exposure": "咬傷",
+    "learning_note": "スリランカのクサリヘビ科の比較教材。和名要確認。",
+    "source_urls": [
+      "https://academic.oup.com/view-large/522540122"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-c8a6066da060",
+    "ja": "Hypnale zara",
+    "taxon": "Hypnale zara",
+    "rank": "species",
+    "category": "爬虫類",
+    "region_priority": "アジア",
+    "exposure": "咬傷",
+    "learning_note": "スリランカのクサリヘビ科の比較教材。和名要確認。",
+    "source_urls": [
+      "https://academic.oup.com/view-large/522540122"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-dcfc3fc62df3",
+    "ja": "キングコブラ類",
+    "taxon": "Ophiophagus",
+    "rank": "genus",
+    "category": "爬虫類",
+    "region_priority": "アジア",
+    "exposure": "咬傷",
+    "learning_note": "ヘビを主な食物とする。近年の分類改訂を考慮し属単位で仮登録。",
+    "source_urls": [
+      "https://nationalzoo.si.edu/animals/king-cobra"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-2876705552a2",
+    "ja": "コモドオオトカゲ",
+    "taxon": "Varanus komodoensis",
+    "rank": "species",
+    "category": "爬虫類",
+    "region_priority": "アジア",
+    "exposure": "咬傷",
+    "learning_note": "現生最大のトカゲ。毒だけでなく動物との距離の重要性を学ぶ。",
+    "source_urls": [
+      "https://nationalzoo.si.edu/animals/komodo-dragon"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-faf28f367208",
+    "ja": "ピグミースローロリス",
+    "taxon": "Xanthonycticebus pygmaeus",
+    "rank": "species_candidate",
+    "category": "哺乳類",
+    "region_priority": "アジア",
+    "exposure": "咬傷",
+    "learning_note": "毒を持つ霊長類の教材。属名の分類更新を確認する。",
+    "source_urls": [
+      "https://nationalzoo.si.edu/animals/pygmy-slow-loris"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-61dc1944bf95",
+    "ja": "ナイリクタイパン",
+    "taxon": "Oxyuranus microlepidotus",
+    "rank": "species",
+    "category": "爬虫類",
+    "region_priority": "オセアニア",
+    "exposure": "咬傷",
+    "learning_note": "オーストラリア内陸部の生態を学ぶ。",
+    "source_urls": [
+      "https://australian.museum/learn/animals/reptiles/inland-taipan/"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-4e38ddbad75f",
+    "ja": "イースタンブラウンスネーク",
+    "taxon": "Pseudonaja textilis",
+    "rank": "species",
+    "category": "爬虫類",
+    "region_priority": "オセアニア",
+    "exposure": "咬傷",
+    "learning_note": "オーストラリアの環境に適応するコブラ科。",
+    "source_urls": [
+      "https://australian.museum/learn/animals/reptiles/eastern-brown-snake/"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-e5ebffd298c4",
+    "ja": "沿岸タイパン",
+    "taxon": "Oxyuranus scutellatus",
+    "rank": "species",
+    "category": "爬虫類",
+    "region_priority": "オセアニア",
+    "exposure": "咬傷",
+    "learning_note": "オーストラリアのタイパン類比較教材。",
+    "source_urls": [
+      "https://www.detsi.qld.gov.au/our-department/news-media/down-to-earth/meet-queenslands-most-dangerous-animals"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-6f3d50def575",
+    "ja": "キングブラウンスネーク",
+    "taxon": "Pseudechis australis",
+    "rank": "species",
+    "category": "爬虫類",
+    "region_priority": "オセアニア",
+    "exposure": "咬傷",
+    "learning_note": "別名マルガスネーク。ブラウンスネーク類との名前・分類の違い。",
+    "source_urls": [
+      "https://environment.qld.gov.au/wildlife/animals/living-with/snakes/frequent-questions",
+      "https://australian.museum/learn/animals/reptiles/eastern-brown-snake/"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-fa95f85f2765",
+    "ja": "シドニージョウゴグモ",
+    "taxon": "Atrax robustus",
+    "rank": "species",
+    "category": "節足動物",
+    "region_priority": "オセアニア",
+    "exposure": "咬傷",
+    "learning_note": "近年分類された近縁種と比較する。",
+    "source_urls": [
+      "https://australian.museum/learn/animals/spiders/sydney-funnel-web-spider/"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-38c4caa7b261",
+    "ja": "ミナミシドニージョウゴグモ（仮訳）",
+    "taxon": "Atrax montanus",
+    "rank": "species",
+    "category": "節足動物",
+    "region_priority": "オセアニア",
+    "exposure": "咬傷",
+    "learning_note": "2025年の分類研究を踏まえた近縁種教材。",
+    "source_urls": [
+      "https://australian.museum/learn/animals/spiders/southern-sydney-funnel-web-spider-atrax-montanus/"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-662f5ac7d4e2",
+    "ja": "イルカンジクラゲ類",
+    "taxon": "Irukandji jellyfish",
+    "rank": "group",
+    "category": "刺胞動物",
+    "region_priority": "オセアニア",
+    "exposure": "刺傷",
+    "learning_note": "北部豪州の海洋危険生物。単一種として扱わない。",
+    "source_urls": [
+      "https://www.qld.gov.au/emergency/safety/recreation/dangerous-marine"
+    ],
+    "existing_parent": "jelly",
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-af864e91bf14",
+    "ja": "カモノハシ",
+    "taxon": "Ornithorhynchus anatinus",
+    "rank": "species",
+    "category": "哺乳類",
+    "region_priority": "オセアニア",
+    "exposure": "刺傷",
+    "learning_note": "雄の毒を伴う構造を哺乳類の進化として学ぶ。",
+    "source_urls": [
+      "https://www.nhm.ac.uk/discover/what-does-snake-venom-do-to-you.html"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-976ee655eecd",
+    "ja": "刺す樹木（stinging tree）",
+    "taxon": "Dendrocnide",
+    "rank": "genus_candidate",
+    "category": "植物",
+    "region_priority": "オセアニア",
+    "exposure": "接触",
+    "learning_note": "豪州の森林における接触危害の教材。種別は追加資料が必要。",
+    "source_urls": [
+      "https://parks.qld.gov.au/before-you-visit/visit-with-care/be-wildlife-aware"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-eae73a02d96e",
+    "ja": "アカエイ類（豪州編）",
+    "taxon": "stingrays",
+    "rank": "group",
+    "category": "魚類",
+    "region_priority": "オセアニア",
+    "exposure": "刺傷",
+    "learning_note": "海底生物との接触を避ける海洋安全教材。",
+    "source_urls": [
+      "https://www.schn.health.nsw.gov.au/factsheets/marine-bites-stings"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-f6ff95ec9c29",
+    "ja": "ブラックマンバ",
+    "taxon": "Dendroaspis polylepis",
+    "rank": "species",
+    "category": "爬虫類",
+    "region_priority": "アフリカ",
+    "exposure": "咬傷",
+    "learning_note": "アフリカのコブラ科。生物の危険性と人との遭遇を区別する。",
+    "source_urls": [
+      "https://animaldiversity.org/accounts/Dendroaspis_polylepis/"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-cbd12c83ae4b",
+    "ja": "ガボンアダー",
+    "taxon": "Bitis gabonica",
+    "rank": "species",
+    "category": "爬虫類",
+    "region_priority": "アフリカ",
+    "exposure": "咬傷",
+    "learning_note": "森林の落ち葉に溶け込む模様を持つ。",
+    "source_urls": [
+      "https://nationalzoo.si.edu/animals/gaboon-viper"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-375f8167dff7",
+    "ja": "パフアダー",
+    "taxon": "Bitis arietans",
+    "rank": "species",
+    "category": "爬虫類",
+    "region_priority": "アフリカ",
+    "exposure": "咬傷",
+    "learning_note": "アフリカの広い地域で見られるクサリヘビ科。",
+    "source_urls": [
+      "https://nationalzoo.si.edu/animals/puff-adder"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-336ee82cf7cf",
+    "ja": "ガラガラヘビ類",
+    "taxon": "Crotalinae rattlesnakes",
+    "rank": "group",
+    "category": "爬虫類",
+    "region_priority": "北米",
+    "exposure": "咬傷",
+    "learning_note": "尾の警告音だけに頼らないことを学ぶ。",
+    "source_urls": [
+      "https://www.cdc.gov/niosh/outdoor-workers/about/venomous-snakes.html"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-2dd31228f90e",
+    "ja": "アメリカマムシ類（copperheads）",
+    "taxon": "Agkistrodon copperheads",
+    "rank": "group",
+    "category": "爬虫類",
+    "region_priority": "北米",
+    "exposure": "咬傷",
+    "learning_note": "森林や岩場などの環境で見られる。マムシとは別の分類。",
+    "source_urls": [
+      "https://www.cdc.gov/niosh/outdoor-workers/about/venomous-snakes.html"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-36667f0321d1",
+    "ja": "ヌママムシ類",
+    "taxon": "Agkistrodon cottonmouths",
+    "rank": "group",
+    "category": "爬虫類",
+    "region_priority": "北米",
+    "exposure": "咬傷",
+    "learning_note": "米国南東部の水辺に関連する教材。",
+    "source_urls": [
+      "https://www.cdc.gov/niosh/outdoor-workers/about/venomous-snakes.html"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-d41115dccf5c",
+    "ja": "サンゴヘビ類",
+    "taxon": "American coral snakes",
+    "rank": "group",
+    "category": "爬虫類",
+    "region_priority": "北米",
+    "exposure": "咬傷",
+    "learning_note": "似た模様の無毒種もいる。模様だけで安全判定しない。",
+    "source_urls": [
+      "https://www.cdc.gov/niosh/outdoor-workers/about/venomous-snakes.html"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-24841cfc21fc",
+    "ja": "クロゴケグモ類",
+    "taxon": "Latrodectus black widows",
+    "rank": "group",
+    "category": "節足動物",
+    "region_priority": "北米",
+    "exposure": "咬傷",
+    "learning_note": "北米のゴケグモ類。国内のセアカゴケグモと種を混同しない。",
+    "source_urls": [
+      "https://www.cdc.gov/niosh/outdoor-workers/about/venomous-spiders.html"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-77cb9538e959",
+    "ja": "ドクイトグモ",
+    "taxon": "Loxosceles reclusa",
+    "rank": "species_candidate",
+    "category": "節足動物",
+    "region_priority": "北米",
+    "exposure": "咬傷",
+    "learning_note": "北米のbrown recluse。種別の分布資料を追加する。",
+    "source_urls": [
+      "https://www.cdc.gov/niosh/outdoor-workers/about/venomous-spiders.html"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-825d5c8fb336",
+    "ja": "アメリカドクトカゲ",
+    "taxon": "Heloderma suspectum",
+    "rank": "species",
+    "category": "爬虫類",
+    "region_priority": "北米",
+    "exposure": "咬傷",
+    "learning_note": "毒を持つトカゲの比較教材。",
+    "source_urls": [
+      "https://nationalzoo.si.edu/animals/gila-monster"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-f6c364f7631d",
+    "ja": "ポイズンアイビー類",
+    "taxon": "Toxicodendron poison ivy",
+    "rank": "group",
+    "category": "植物",
+    "region_priority": "北米",
+    "exposure": "接触",
+    "learning_note": "接触性皮膚炎を起こす植物群。葉の枚数だけでは判定しない。",
+    "source_urls": [
+      "https://www.cdc.gov/niosh/outdoor-workers/about/poisonous-plants.html"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-c1a518ae2c07",
+    "ja": "ポイズンオーク類",
+    "taxon": "Toxicodendron poison oak",
+    "rank": "group",
+    "category": "植物",
+    "region_priority": "北米",
+    "exposure": "接触",
+    "learning_note": "地域による植物の姿の違いを学ぶ。",
+    "source_urls": [
+      "https://www.cdc.gov/niosh/outdoor-workers/about/poisonous-plants.html"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-d3584228c89f",
+    "ja": "ポイズンスマック",
+    "taxon": "Toxicodendron vernix",
+    "rank": "species_candidate",
+    "category": "植物",
+    "region_priority": "北米",
+    "exposure": "接触",
+    "learning_note": "小葉の形態が他のウルシ類と異なる。",
+    "source_urls": [
+      "https://www.cdc.gov/niosh/outdoor-workers/about/poisonous-plants.html"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-af2c49401ef2",
+    "ja": "タマゴテングタケ",
+    "taxon": "Amanita phalloides",
+    "rank": "species",
+    "category": "菌類",
+    "region_priority": "北米",
+    "exposure": "食品由来",
+    "learning_note": "北米でも誤食事故が確認される。採食判断には使わない。",
+    "source_urls": [
+      "https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/EHIB/Pages/EIS/Poisonous-Mushrooms.aspx"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-0b2f74792aa8",
+    "ja": "Western destroying angel",
+    "taxon": "Amanita ocreata",
+    "rank": "species",
+    "category": "菌類",
+    "region_priority": "北米",
+    "exposure": "食品由来",
+    "learning_note": "北米西部で食中毒の原因となる菌類。",
+    "source_urls": [
+      "https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/EHIB/Pages/EIS/Poisonous-Mushrooms.aspx"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-e82beac5983e",
+    "ja": "シャグマアミガサタケ類（false morels）",
+    "taxon": "false morels",
+    "rank": "group",
+    "category": "菌類",
+    "region_priority": "北米",
+    "exposure": "食品由来",
+    "learning_note": "名称の似た菌類を外見だけで食用判断しない。",
+    "source_urls": [
+      "https://www.fda.gov/food/outbreaks-foodborne-illness/investigation-illnesses-morel-mushrooms-may-2023"
+    ],
+    "existing_parent": "fungi",
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-639424745e22",
+    "ja": "ヤドクガエル類",
+    "taxon": "Dendrobatidae",
+    "rank": "family",
+    "category": "両生類",
+    "region_priority": "南米",
+    "exposure": "接触・誤食",
+    "learning_note": "毒を持つカエルの多様性を扱う。",
+    "source_urls": [
+      "https://nationalzoo.si.edu/animals/poison-frogs"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-e37e9a1a97d2",
+    "ja": "モウドクフキヤガエル",
+    "taxon": "Phyllobates terribilis",
+    "rank": "species_candidate",
+    "category": "両生類",
+    "region_priority": "南米",
+    "exposure": "接触・誤食",
+    "learning_note": "ヤドクガエル類の種別教材。学名の個別照合を追加する。",
+    "source_urls": [
+      "https://nationalzoo.si.edu/animals/poison-frogs"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-4807cdf47c68",
+    "ja": "ジャララカ",
+    "taxon": "Bothrops jararaca",
+    "rank": "species",
+    "category": "爬虫類",
+    "region_priority": "南米",
+    "exposure": "咬傷",
+    "learning_note": "毒の研究と医薬品開発の関係を学ぶ。",
+    "source_urls": [
+      "https://www.nhm.ac.uk/discover/what-does-snake-venom-do-to-you.html"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-8dd09feae26f",
+    "ja": "ヨーロッパクサリヘビ",
+    "taxon": "Vipera berus",
+    "rank": "species",
+    "category": "爬虫類",
+    "region_priority": "欧州",
+    "exposure": "咬傷",
+    "learning_note": "英国の在来毒ヘビ。地域によって種類が異なる。",
+    "source_urls": [
+      "https://www.nhm.ac.uk/discover/should-we-be-scared-of-british-snakes.html"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-197c13687e14",
+    "ja": "ジャイアントホグウィード",
+    "taxon": "Heracleum mantegazzianum",
+    "rank": "species_candidate",
+    "category": "植物",
+    "region_priority": "欧州",
+    "exposure": "接触",
+    "learning_note": "樹液と日光が関係する皮膚危害を学ぶ。",
+    "source_urls": [
+      "https://www.nidirect.gov.uk/news/be-aware-giant-hogweed-and-avoid-contact"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-45e84889ec88",
+    "ja": "イチイ類",
+    "taxon": "Taxus",
+    "rank": "genus",
+    "category": "植物",
+    "region_priority": "世界共通",
+    "exposure": "誤食",
+    "learning_note": "有毒植物として園芸・生活安全の教材にする。",
+    "source_urls": [
+      "https://www.poison.org/articles/plant"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-197c4e86f926",
+    "ja": "セイヨウハシリドコロ",
+    "taxon": "Atropa belladonna",
+    "rank": "species",
+    "category": "植物",
+    "region_priority": "世界共通",
+    "exposure": "誤食",
+    "learning_note": "有毒なナス科植物。園芸植物の安全管理教材。",
+    "source_urls": [
+      "https://www.schn.health.nsw.gov.au/factsheets/poisonous-or-harmful-plants-and-children"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-ea20d9b57375",
+    "ja": "トウゴマ",
+    "taxon": "Ricinus communis",
+    "rank": "species",
+    "category": "植物",
+    "region_priority": "世界共通",
+    "exposure": "誤食",
+    "learning_note": "有毒植物の誤食防止。毒の利用方法や量は扱わない。",
+    "source_urls": [
+      "https://www.schn.health.nsw.gov.au/factsheets/poisonous-or-harmful-plants-and-children"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  },
+  {
+    "id": "world-32f03cc87bbe",
+    "ja": "トウアズキ",
+    "taxon": "Abrus precatorius",
+    "rank": "species",
+    "category": "植物",
+    "region_priority": "世界共通",
+    "exposure": "誤食",
+    "learning_note": "有毒植物の誤食防止。毒の利用方法や量は扱わない。",
+    "source_urls": [
+      "https://www.poison.org/articles/plant"
+    ],
+    "existing_parent": null,
+    "review_status": "candidate",
+    "distribution_status": "地域別詳細未審査",
+    "medical_status": "専門家監修未実施",
+    "publish_allowed": false
+  }
+]

@@ -1,0 +1,63 @@
+{
+  "version": "QL007",
+  "questions": 863,
+  "new": 331,
+  "levels": {
+    "1": 129,
+    "2": 239,
+    "3": 277,
+    "4": 218
+  },
+  "new_levels": {
+    "1": 19,
+    "2": 93,
+    "3": 123,
+    "4": 96
+  },
+  "types": {
+    "single": 387,
+    "true_false": 7,
+    "multi": 130,
+    "match": 26,
+    "compare": 100,
+    "case": 9,
+    "evidence": 201,
+    "order": 3
+  },
+  "new_types": {
+    "single": 112,
+    "multi": 99,
+    "evidence": 84,
+    "true_false": 1,
+    "match": 11,
+    "compare": 19,
+    "case": 5
+  },
+  "new_topics": 100,
+  "old_min": 3,
+  "min": 7,
+  "old_under4": 7,
+  "under4": 0,
+  "old_under5": 54,
+  "under5": 0,
+  "priority_topics": {
+    "anemone": 9,
+    "anemone2": 8,
+    "hydroid": 9,
+    "iramo": 9,
+    "kerosene": 11,
+    "pesticide": 9,
+    "worm": 10
+  },
+  "dictionary": 50,
+  "models": 28,
+  "concept_groups_in_new": 331,
+  "answer_slot_distribution": {
+    "0": 44,
+    "1": 53,
+    "2": 48,
+    "3": 75
+  },
+  "warning_questions": 0,
+  "rejected": 0
+}

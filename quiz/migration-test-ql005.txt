@@ -1,0 +1,1 @@
+PASS QL004 fallback: 初級 ヒントなし正解 1/108 (one seeded prior record, mock localStorage; independent browser check)

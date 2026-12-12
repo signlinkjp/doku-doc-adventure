@@ -1,0 +1,17 @@
+{
+  "question_count": 473,
+  "normalized_identical_stem_groups": [],
+  "same_topic_same_answer_pairs_not_already_grouped": [
+    {
+      "primary_topic": "d17_centipede",
+      "id_a": "QL2-0097",
+      "id_b": "QL2-0121",
+      "same_correct_text": true,
+      "stem_similarity": 0.258,
+      "stem_a": "ムカデはどの生物群？",
+      "stem_b": "ムカデ・スズメバチ・ゴケグモに共通する上位分類は？",
+      "disposition": "manual_review_required; matching answer alone is not semantic equivalence"
+    }
+  ],
+  "note": "クサウラベニタケの2教材IDを照合時のみ同一扱い。出題や保存のIDは変更しない。全意味重複の証明ではない。"
+}

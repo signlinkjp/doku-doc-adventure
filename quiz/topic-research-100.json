@@ -1,0 +1,5948 @@
+[
+  {
+    "id": "habu",
+    "name": "ハブ",
+    "internal_description": "沖縄の一部の島に生息する毒ヘビ。むやみに近寄らず、安全な距離を保つ。",
+    "internal_source": "internal_snake",
+    "dictionary_ids": [
+      "venom"
+    ],
+    "new_question_ids": [
+      "QL3-0037",
+      "QL3-0042"
+    ],
+    "new_public_reference_ids": [
+      "ql3_habu"
+    ],
+    "new_fact_notes": [
+      "県の資料にはサキシマハブも挙げられる。追加教材は別途情報を精査する。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [],
+    "ql004_reference_ids": [],
+    "ql004_fact_notes": [],
+    "d27c_habitat": {
+      "habitats": [
+        "forest",
+        "grass"
+      ],
+      "label": "林縁の草むら・水辺",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "internal_or_prior_only",
+    "ql005_question_ids": [
+      "QL5-0041",
+      "QL5-0042",
+      "QL5-0059"
+    ],
+    "ql005_reference_ids": [
+      "ql3_habu"
+    ],
+    "ql005_fact_notes": [
+      "30÷40＝75%。これは候補画像の確認割合であり、全ハブを見つけた割合とは異なる。",
+      "35÷50＝70%。前もって確認した正例を分母とする再現率である。",
+      "身体中心線の形は姿勢の比較に使える。ただし実際の移動速度や種類をこの模型からは判定できない。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0001",
+      "QL7-0002",
+      "QL7-0003"
+    ],
+    "ql007_reference_ids": [
+      "ql3_habu"
+    ],
+    "ql007_fact_notes": [
+      "沖縄県の注意資料は、やぶや草むらに注意し、むやみに近づかないよう案内している。",
+      "草むらへの注意、島ごとの分布の違い、咬傷時の受診が資料の要点。体色は個体で異なる。",
+      "観察時間帯が異なるため、目撃数の差だけで生息数を断定できない。"
+    ]
+  },
+  {
+    "id": "fungi",
+    "name": "毒キノコが疑われる誤食",
+    "internal_description": "外見だけで食用かどうかを判断しない。知らないキノコは食べない。地域固有種の教材は今後追加。",
+    "internal_source": "internal_mush",
+    "dictionary_ids": [],
+    "new_question_ids": [
+      "QL3-0039"
+    ],
+    "new_public_reference_ids": [
+      "ql3_natural"
+    ],
+    "new_fact_notes": [
+      "食品衛生の分類は便宜上の区分で、生物学ではキノコは菌類。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0021"
+    ],
+    "ql004_reference_ids": [
+      "ql4_mush"
+    ],
+    "ql004_fact_notes": [
+      "中毒が疑われるときは医療につなぐ。重い症状では救急要請を優先する。"
+    ],
+    "d27c_habitat": null,
+    "d27c_class": "exhibit",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0004",
+      "QL7-0005",
+      "QL7-0006"
+    ],
+    "ql007_reference_ids": [],
+    "ql007_fact_notes": [
+      "外見やにおいだけで食用と判断しない。知らないキノコは食べない。",
+      "においや味だけでは区別できない。味見自体が危険なので行わない。",
+      "色は同定の手がかりの一つで、似た種類が多いため色だけでは確定できない。"
+    ]
+  },
+  {
+    "id": "jelly",
+    "name": "ハブクラゲ",
+    "internal_description": "沖縄の海に生息する危険なクラゲ。遊泳時は遊泳区域や現地の注意情報を確認する。",
+    "internal_source": "internal_sea",
+    "dictionary_ids": [
+      "cnidaria"
+    ],
+    "new_question_ids": [
+      "QL3-0038",
+      "QL3-0041",
+      "QL3-0072"
+    ],
+    "new_public_reference_ids": [
+      "ql3_okinawasea",
+      "ql3_sea"
+    ],
+    "new_fact_notes": [
+      "被害件数は人の海への出入りにも左右される。生物の出現数とは区別する。",
+      "沖縄県はネットの設置状況を事前に確認し、設置区域内で泳ぐよう案内している。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [],
+    "ql004_reference_ids": [],
+    "ql004_fact_notes": [],
+    "d27c_habitat": {
+      "habitats": [
+        "shallow_water",
+        "sandy_bottom"
+      ],
+      "label": "浅い海・砂浜近く",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "internal_or_prior_only",
+    "ql005_question_ids": [
+      "QL5-0038"
+    ],
+    "ql005_reference_ids": [
+      "ql4_sea"
+    ],
+    "ql005_fact_notes": [
+      "異なる機関が一つの事故を報告する可能性がある。個人情報に配慮して照合し、件数の重複を避ける。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0007",
+      "QL7-0008",
+      "QL7-0009"
+    ],
+    "ql007_reference_ids": [],
+    "ql007_fact_notes": [
+      "触手に触れると刺胞で刺されるおそれがある。近づかず刺激しない。",
+      "刺胞動物は刺胞を持ち、クラゲやイソギンチャク、サンゴなどを含む。背骨はない。",
+      "別の調査の数値を比べるには、期間・方法・対象が揃っているかを確認する。"
+    ]
+  },
+  {
+    "id": "star",
+    "name": "オニヒトデ",
+    "internal_description": "サンゴ礁に生息する棘のあるヒトデ。直接触らず観察する。",
+    "internal_source": "internal_sea",
+    "dictionary_ids": [
+      "spine"
+    ],
+    "new_question_ids": [
+      "QL3-0040",
+      "QL3-0043"
+    ],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0094",
+      "QL4-0096",
+      "QL4-0113",
+      "QL4-0118"
+    ],
+    "ql004_reference_ids": [
+      "ql4_coast"
+    ],
+    "ql004_fact_notes": [
+      "2÷5=40%。これは区画単位の確認割合であり、個体数やサンゴ被度とは異なる。",
+      "判読不能は欠測であり不在ではない。測定範囲を明記する。",
+      "この標本は塊状で、表面に凹凸がある。サンゴ礁の環境を学ぶ形状資料。",
+      "視点を変えても個体数は増えない。標本IDで重複計数を防ぐ。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "reef",
+        "reef_garden"
+      ],
+      "label": "サンゴ礁の礁池〜礁斜面",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [
+      "QL5-0039",
+      "QL5-0040",
+      "QL5-0051",
+      "QL5-0052",
+      "QL5-0053",
+      "QL5-0067",
+      "QL5-0068",
+      "QL5-0069",
+      "QL5-0070",
+      "QL5-0071",
+      "QL5-0072"
+    ],
+    "ql005_reference_ids": [
+      "ql4_coralasset",
+      "ql4_sea",
+      "ql5_coral",
+      "ql5_reef"
+    ],
+    "ql005_fact_notes": [
+      "対策区は12ポイント増加、比較区は8ポイント増加し、差は4ポイント。これだけで対策の因果効果が確定するわけではない。",
+      "サンゴが覆う面積は20＋180＝200㎡。400㎡に対し50%。",
+      "模型の表面形状は確認できるが、成長速度や環境・年齢は別の観測が必要。",
+      "正規化された模型の単位は実物のcmとは限らない。標本の実寸または校正情報が必要。",
+      "簡略化で小さな凹凸が失われることがある。観察に用いたモデルの解像度を記録する。",
+      "環境省の保全資料はオニヒトデによるサンゴ食害を説明する。",
+      "サンゴの減少には複数の要因がある。食害と白化を区別し、根拠を明記する。",
+      "赤土による影響はオニヒトデの食害と別の経路で生じる。保全調査では環境負荷も確認する。",
+      "サンゴは受精による有性生殖と分裂による無性生殖を行う。",
+      "環境省資料はプラヌラ幼生を説明している。他の名称は別の生物の生活史に用いられる。",
+      "造礁サンゴにはイシサンゴ目、アオサンゴ目、クダサンゴ目、アナサンゴモドキ目が含まれる。ヒトデは棘皮動物である。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0010",
+      "QL7-0011",
+      "QL7-0012"
+    ],
+    "ql007_reference_ids": [],
+    "ql007_fact_notes": [
+      "棘のある生物なので、直接触らず安全な距離で観察する。",
+      "サンゴ礁にすみ、棘を持ち、サンゴを食べる。植物プランクトンだけが餌ではない。",
+      "オニヒトデは棘皮動物、イモガイは軟体動物、ハブクラゲは刺胞動物。"
+    ]
+  },
+  {
+    "id": "octo",
+    "name": "ヒョウモンダコの仲間",
+    "internal_description": "咬傷が危険なタコの仲間。潮だまりや岩礁では手を入れずに観察する。",
+    "internal_source": "internal_sea",
+    "dictionary_ids": [
+      "ttx"
+    ],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0095",
+      "QL4-0103"
+    ],
+    "ql004_reference_ids": [
+      "ql4_kushimoto",
+      "ql4_sea"
+    ],
+    "ql004_fact_notes": [
+      "仲間という分類には複数種が含まれうるため、種数は同定済み資料と分ける。",
+      "環境省の串本資料は黒潮の影響と熱帯性生物の出現を関連付けている。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "reef",
+        "reef_garden",
+        "sandy_bottom"
+      ],
+      "label": "サンゴ礁の隙間・砂底",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0015",
+      "QL6-0016"
+    ],
+    "ql006_reference_ids": [
+      "ql6_octo",
+      "ql6_octoaqua"
+    ],
+    "ql006_fact_notes": [
+      "体色と青い模様の見え方が変化する。外見で安全を判定したり刺激したりしない。",
+      "近縁種で模様の現れ方が異なるため、模様だけで同定しない。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0013",
+      "QL7-0014",
+      "QL7-0015"
+    ],
+    "ql007_reference_ids": [],
+    "ql007_fact_notes": [
+      "咬傷が危険なタコの仲間。触らずに離れる。",
+      "タコの仲間で軟体動物。咬傷が危険で、体色が変化する。巻貝ではない。",
+      "両者は軟体動物だが、タコは殻を持たず、イモガイは殻を持つ巻貝。"
+    ]
+  },
+  {
+    "id": "cleaner",
+    "name": "家庭内の有害物質誤飲",
+    "internal_description": "家庭用品は元の容器で保管し、子どもの手が届かないよう管理する。",
+    "internal_source": "internal_home",
+    "dictionary_ids": [],
+    "new_question_ids": [
+      "QL3-0046"
+    ],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0014"
+    ],
+    "ql004_reference_ids": [
+      "ql4_home"
+    ],
+    "ql004_fact_notes": [
+      "誤認・誤飲を防ぐため、食品と分けて適切に保管する。"
+    ],
+    "d27c_habitat": null,
+    "d27c_class": "exhibit",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [
+      "QL5-0048"
+    ],
+    "ql005_reference_ids": [
+      "ql4_homecare"
+    ],
+    "ql005_fact_notes": [
+      "同じ販売名でも製品仕様が変わることがある。事故時点の情報を保持する。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0016",
+      "QL7-0017",
+      "QL7-0018"
+    ],
+    "ql007_reference_ids": [],
+    "ql007_fact_notes": [
+      "元の容器と表示を保ち、食品と分けて子どもの手の届かない場所に保管する。",
+      "食品との区別、届かない場所、元の容器と表示が基本。移し替えは誤認を招く。",
+      "確認できる情報で照合し、確認できない項目は不明として残す。"
+    ]
+  },
+  {
+    "id": "hime",
+    "name": "ヒメハブ",
+    "internal_description": "沖縄県内の一部に分布する毒ヘビ。安全な距離を保つ。",
+    "internal_source": "internal_okSnake",
+    "dictionary_ids": [
+      "venom"
+    ],
+    "new_question_ids": [
+      "QL3-0037"
+    ],
+    "new_public_reference_ids": [
+      "ql3_habu"
+    ],
+    "new_fact_notes": [
+      "県の資料にはサキシマハブも挙げられる。追加教材は別途情報を精査する。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0023"
+    ],
+    "ql004_reference_ids": [],
+    "ql004_fact_notes": [],
+    "d27c_habitat": {
+      "habitats": [
+        "forest",
+        "grass"
+      ],
+      "label": "林床の落ち葉・草むら",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "internal_or_prior_only",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0007",
+      "QL6-0008",
+      "QL6-0009"
+    ],
+    "ql006_reference_ids": [
+      "ql6_amami",
+      "ql6_mamushi"
+    ],
+    "ql006_fact_notes": [
+      "ヒメハブは主にカエルを食べると説明されている。",
+      "夜行性で湿潤な環境を好み、太く短い体型が記載されている。花粉食ではない。",
+      "地方名が同じでも分類上同じ種とは限らない。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0019",
+      "QL7-0020",
+      "QL7-0021"
+    ],
+    "ql007_reference_ids": [
+      "ql6_amami"
+    ],
+    "ql007_fact_notes": [
+      "ヒメハブは比較的太く短い体型とされる。",
+      "ヒメハブとハブは別の種で、体型や分布が異なる。",
+      "地方名は地域で異なるため、種名や学名と照合して記録する。"
+    ]
+  },
+  {
+    "id": "taiwan",
+    "name": "タイワンハブ",
+    "internal_description": "沖縄本島北部に定着した外来種。近づかない。",
+    "internal_source": "internal_okSnake",
+    "dictionary_ids": [
+      "venom"
+    ],
+    "new_question_ids": [
+      "QL3-0032",
+      "QL3-0033",
+      "QL3-0037"
+    ],
+    "new_public_reference_ids": [
+      "ql3_habu",
+      "ql3_taiwan"
+    ],
+    "new_fact_notes": [
+      "交雑は遺伝的な影響をもたらしうる。捕食と競合は別の生態学的関係。",
+      "競合と捕食は別の種間関係で、資料は複数の影響を区別している。",
+      "県の資料にはサキシマハブも挙げられる。追加教材は別途情報を精査する。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [],
+    "ql004_reference_ids": [],
+    "ql004_fact_notes": [],
+    "d27c_habitat": {
+      "habitats": [
+        "forest",
+        "grass"
+      ],
+      "label": "林縁の草むら",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "internal_or_prior_only",
+    "ql005_question_ids": [
+      "QL5-0017",
+      "QL5-0018",
+      "QL5-0019"
+    ],
+    "ql005_reference_ids": [
+      "ql3_taiwan"
+    ],
+    "ql005_fact_notes": [
+      "夜行性と日没に関連した活動の季節変化が記録される。これは接近して観察するための案内ではない。",
+      "国立環境研究所資料は鳥類・哺乳類・カエル類などを食物として挙げる。",
+      "局所的な対策の効果と地域全体の個体群への効果は別の評価対象である。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0022",
+      "QL7-0023",
+      "QL7-0024"
+    ],
+    "ql007_reference_ids": [
+      "ql3_taiwan"
+    ],
+    "ql007_fact_notes": [
+      "人為的に持ち込まれた後に定着したため、外来生物として扱われる。",
+      "分布、交雑、捕食などが在来生態系への影響として調べられる。体色の人気は関係しない。",
+      "同じ個体の再捕獲や複数報告がありうるため、報告と個体を区別する。"
+    ]
+  },
+  {
+    "id": "stone",
+    "name": "オニダルマオコゼ",
+    "internal_description": "岩などに似た魚。海底の生物に触れない。",
+    "internal_source": "internal_sea",
+    "dictionary_ids": [
+      "spine"
+    ],
+    "new_question_ids": [
+      "QL3-0044",
+      "QL3-0073"
+    ],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0102"
+    ],
+    "ql004_reference_ids": [
+      "ql4_kushimoto"
+    ],
+    "ql004_fact_notes": [
+      "両者は魚類で脊椎動物に含まれる。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "sandy_bottom",
+        "reef"
+      ],
+      "label": "砂底に潜む",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [
+      "QL5-0065",
+      "QL5-0066"
+    ],
+    "ql005_reference_ids": [
+      "ql5_stone"
+    ],
+    "ql005_fact_notes": [
+      "水族館の図鑑は岩のような外見を記載する。隠蔽的な外見を学ぶ例であり、海底の物体を安全と判定しない。",
+      "同じ対象を使用して背景を変えるため、背景が認識に与える影響を調べられる。実物の捕獲や接触は不要。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0025",
+      "QL7-0026",
+      "QL7-0027"
+    ],
+    "ql007_reference_ids": [],
+    "ql007_fact_notes": [
+      "オニダルマオコゼは岩に似た姿で海底にいる。不用意に手足を置かない。",
+      "体表の突起、背景への似方、棘が形態の記録項目。最高速度はこの観察では測れない。",
+      "両者とも棘を持つ魚類で、触れると負傷することがある。"
+    ]
+  },
+  {
+    "id": "lion",
+    "name": "ミノカサゴの仲間",
+    "internal_description": "棘を持つ魚。距離を保って観察する。",
+    "internal_source": "internal_sea",
+    "dictionary_ids": [
+      "spine"
+    ],
+    "new_question_ids": [
+      "QL3-0044",
+      "QL3-0074"
+    ],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0102"
+    ],
+    "ql004_reference_ids": [
+      "ql4_kushimoto"
+    ],
+    "ql004_fact_notes": [
+      "両者は魚類で脊椎動物に含まれる。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "reef",
+        "reef_garden"
+      ],
+      "label": "サンゴ礁の岩陰",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0017",
+      "QL6-0044"
+    ],
+    "ql006_reference_ids": [
+      "ql6_lion",
+      "ql6_lion2"
+    ],
+    "ql006_fact_notes": [
+      "胸びれ・尾びれ・体側模様は資料で比較される特徴。採水容器の容量は魚の形態ではない。",
+      "上方の視点では横方向の広がりを比較できる。模型で毒や生体の速度は判断できない。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0028",
+      "QL7-0029",
+      "QL7-0030"
+    ],
+    "ql007_reference_ids": [],
+    "ql007_fact_notes": [
+      "棘を持つ魚で、触れると負傷するおそれがある。",
+      "岩礁にすみ、棘を持ち、大きな胸びれがある。淡水専用ではない。",
+      "模様の見え方は個体差や照明、成長で変わりうるため、条件を確認する。"
+    ]
+  },
+  {
+    "id": "catfish",
+    "name": "ゴンズイ",
+    "internal_description": "棘による負傷に注意。触らない。",
+    "internal_source": "internal_sea",
+    "dictionary_ids": [
+      "spine"
+    ],
+    "new_question_ids": [
+      "QL3-0075"
+    ],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0003"
+    ],
+    "ql004_reference_ids": [
+      "ql4_sea"
+    ],
+    "ql004_fact_notes": [
+      "ゴンズイは海にすむ魚で、棘による負傷が知られる。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "sandy_bottom",
+        "reef"
+      ],
+      "label": "砂底・岩陰",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [
+      "QL5-0061",
+      "QL5-0062"
+    ],
+    "ql005_reference_ids": [
+      "ql5_gonzui"
+    ],
+    "ql005_fact_notes": [
+      "幼魚は球状の群れを形成することで知られている。",
+      "群れ数と個体数の観察単位は違う。未計測の個体数は不明とする。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0031",
+      "QL7-0032",
+      "QL7-0033"
+    ],
+    "ql007_reference_ids": [],
+    "ql007_fact_notes": [
+      "棘による負傷が起こりうる。無理に触らず、症状に応じて医療機関へ相談する。",
+      "ゴンズイは魚類で、棘による負傷に注意し、幼魚は群れをつくる。",
+      "見つからなかったことと、そこにいないことは異なる。観察条件を残す。"
+    ]
+  },
+  {
+    "id": "urchin",
+    "name": "ガンガゼ",
+    "internal_description": "長い棘を持つウニ。足元に注意する。",
+    "internal_source": "internal_sea",
+    "dictionary_ids": [
+      "spine"
+    ],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0104"
+    ],
+    "ql004_reference_ids": [
+      "ql4_chiba"
+    ],
+    "ql004_fact_notes": [
+      "地域の注意情報は存在するが、個体密度や全国分布を示すものではない。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "reef",
+        "reef_garden"
+      ],
+      "label": "サンゴ礁の岩の隙間",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [
+      "QL5-0063",
+      "QL5-0064"
+    ],
+    "ql005_reference_ids": [
+      "ql5_urchin"
+    ],
+    "ql005_fact_notes": [
+      "ガンガゼの長い棘はもろいことが記載される。実際には接触しない。",
+      "殻径と棘の長さは異なる測定量である。測定項目を統一してから比較する。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0034",
+      "QL7-0035",
+      "QL7-0036"
+    ],
+    "ql007_reference_ids": [],
+    "ql007_fact_notes": [
+      "ガンガゼは岩礁などの浅い海にすむウニ。",
+      "長く鋭い棘を持ち、折れやすい。素手で触れず、壊して確認しない。",
+      "ガンガゼは長く鋭い棘、ラッパウニはラッパ状の腺嚢叉棘が特徴。"
+    ]
+  },
+  {
+    "id": "cone",
+    "name": "イモガイの仲間",
+    "internal_description": "生きた貝に触れたり持ち帰ったりしない。",
+    "internal_source": "internal_sea",
+    "dictionary_ids": [
+      "conotoxin"
+    ],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0004",
+      "QL4-0095"
+    ],
+    "ql004_reference_ids": [
+      "ql4_sea"
+    ],
+    "ql004_fact_notes": [
+      "アンボイナはイモガイ類の巻貝。外見で安全と判断しない。",
+      "仲間という分類には複数種が含まれうるため、種数は同定済み資料と分ける。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "reef",
+        "sandy_bottom",
+        "shallow_water"
+      ],
+      "label": "礁池の砂底〜転石",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [
+      "QL5-0049"
+    ],
+    "ql005_reference_ids": [
+      "ql4_sea"
+    ],
+    "ql005_fact_notes": [
+      "コノトキシン類は多様なペプチドを含むイモガイの毒の成分群として説明される。"
+    ],
+    "ql006_question_ids": [
+      "QL6-0046"
+    ],
+    "ql006_reference_ids": [
+      "ql4_kushimoto"
+    ],
+    "ql006_fact_notes": [
+      "殻の形と表面構造は模型上の観察対象。毒の有無は形状だけでは判定できない。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0037",
+      "QL7-0038",
+      "QL7-0039"
+    ],
+    "ql007_reference_ids": [],
+    "ql007_fact_notes": [
+      "生きた貝に触れたり持ち帰ったりしない。",
+      "イモガイは軟体動物の巻貝で、コノトキシン類が関係する。",
+      "殻の形は手がかりになるが、種の同定には専門資料との照合が必要。"
+    ]
+  },
+  {
+    "id": "seasnake",
+    "name": "ウミヘビの仲間",
+    "internal_description": "海にすむヘビ。近づいたり捕まえたりしない。",
+    "internal_source": "internal_sea",
+    "dictionary_ids": [
+      "venom"
+    ],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0103"
+    ],
+    "ql004_reference_ids": [
+      "ql4_kushimoto"
+    ],
+    "ql004_fact_notes": [
+      "環境省の串本資料は黒潮の影響と熱帯性生物の出現を関連付けている。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "reef",
+        "sandy_bottom",
+        "shallow_water"
+      ],
+      "label": "礁池・砂底",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0018",
+      "QL6-0019",
+      "QL6-0045"
+    ],
+    "ql006_reference_ids": [
+      "ql6_krait"
+    ],
+    "ql006_fact_notes": [
+      "陸に上がって湿った隙間などで産卵するとされる。",
+      "海中と陸上の両方が生活史に関係する。花粉媒介は該当しない。",
+      "静止模型は外形を示すが、運動の時間変化は別の観察記録が必要。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0040",
+      "QL7-0041",
+      "QL7-0042"
+    ],
+    "ql007_reference_ids": [],
+    "ql007_fact_notes": [
+      "海にすむヘビで、近づいたり捕まえたりしない。",
+      "海中で採餌し、陸上の湿った場所で産卵する。空気呼吸もする。",
+      "目撃数は観察した時間と範囲で変わるため、条件を揃えて比べる。"
+    ]
+  },
+  {
+    "id": "anemone",
+    "name": "ウンバチイソギンチャク",
+    "internal_description": "岩場などでは生物に直接触れない。",
+    "internal_source": "internal_sea",
+    "dictionary_ids": [
+      "cnidaria"
+    ],
+    "new_question_ids": [
+      "QL3-0084"
+    ],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0005"
+    ],
+    "ql004_reference_ids": [
+      "ql4_coast"
+    ],
+    "ql004_fact_notes": [
+      "イソギンチャクは刺胞動物であり、植物ではない。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "reef",
+        "reef_garden",
+        "shallow_water"
+      ],
+      "label": "礁池の岩に固着",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0043",
+      "QL7-0044",
+      "QL7-0045",
+      "QL7-0046",
+      "QL7-0047",
+      "QL7-0048"
+    ],
+    "ql007_reference_ids": [],
+    "ql007_fact_notes": [
+      "イソギンチャクは刺胞を持つ。触らずに観察する。",
+      "触手の刺胞で刺されることがあるため、直接触れない。",
+      "岩場などで生物に直接触れないよう案内される浅い海の生物。",
+      "イソギンチャク類は刺胞動物で触手を持ち、岩などに付着する。殻は持たない。",
+      "イソギンチャクもサンゴも刺胞動物の仲間。",
+      "触手に触れた場合はこすらず、症状が強い場合は医療機関へ相談する。"
+    ]
+  },
+  {
+    "id": "physalia",
+    "name": "カツオノエボシ",
+    "internal_description": "漂着した個体にも触れない。",
+    "internal_source": "internal_sea",
+    "dictionary_ids": [
+      "cnidaria"
+    ],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0049"
+    ],
+    "ql004_reference_ids": [
+      "ql4_sea"
+    ],
+    "ql004_fact_notes": [
+      "漂着記録には日時・場所・根拠が必要で、見た目で安全を決めない。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "sand",
+        "shallow_water",
+        "dune"
+      ],
+      "label": "打ち上げられた砂浜・汀線",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0049"
+    ],
+    "ql006_reference_ids": [
+      "ql6_physalia",
+      "ql6_velella"
+    ],
+    "ql006_fact_notes": [
+      "カツオノエボシは長い触手が下がり、カツオノカンムリには帆状の板がある。どちらも触れない。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0049",
+      "QL7-0050",
+      "QL7-0051"
+    ],
+    "ql007_reference_ids": [
+      "ql6_physalia"
+    ],
+    "ql007_fact_notes": [
+      "漂着した個体でも刺胞が残っていることがあり、触らない。",
+      "浮き袋で浮き、長い触手を持ち、刺胞で刺す。背骨はない。",
+      "どちらも海面を漂う刺胞動物で、触れないよう注意する。"
+    ]
+  },
+  {
+    "id": "velella",
+    "name": "カツオノカンムリ",
+    "internal_description": "海岸で見かけても触れない。",
+    "internal_source": "internal_sea",
+    "dictionary_ids": [],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0049"
+    ],
+    "ql004_reference_ids": [
+      "ql4_sea"
+    ],
+    "ql004_fact_notes": [
+      "漂着記録には日時・場所・根拠が必要で、見た目で安全を決めない。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "sand",
+        "dune"
+      ],
+      "label": "砂浜の打ち上げ帯",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0001",
+      "QL6-0002",
+      "QL6-0003"
+    ],
+    "ql006_reference_ids": [
+      "ql6_velella"
+    ],
+    "ql006_fact_notes": [
+      "円盤状の体の上に帆に似た板がある。",
+      "浮袋と帆に似た構造を持ち、通常は沖合で漂う。砂底に潜る生活とは異なる。",
+      "風による移動があるため、漂着数と沖合の個体数は必ずしも比例しない。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0052",
+      "QL7-0053",
+      "QL7-0054"
+    ],
+    "ql007_reference_ids": [
+      "ql6_velella"
+    ],
+    "ql007_fact_notes": [
+      "海面に浮いて、風や海流によって移動する。",
+      "海岸で見かけても触らない。持ち帰りや食用もしない。",
+      "漂着は風の影響を受けるため、風向と風速を記録する。"
+    ]
+  },
+  {
+    "id": "coconut",
+    "name": "ヤシガニの自然毒",
+    "internal_description": "沖縄県内で自然毒による食中毒事例がある。自分で安全性を判断しない。",
+    "internal_source": "internal_food",
+    "dictionary_ids": [],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0012",
+      "QL4-0013"
+    ],
+    "ql004_reference_ids": [
+      "ql4_coconut"
+    ],
+    "ql004_fact_notes": [
+      "ヤシガニは甲殻類で、沖縄県は食中毒に注意を促している。",
+      "沖縄県は色や生息地に関する俗説を裏付ける科学的証拠がないとしている。"
+    ],
+    "d27c_habitat": null,
+    "d27c_class": "exhibit",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0050"
+    ],
+    "ql006_reference_ids": [
+      "ql4_coconut"
+    ],
+    "ql006_fact_notes": [
+      "県は毒素を自ら生成する報告はないとし、摂食に伴う蓄積を推定している。個体の安全性は判定できない。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0055",
+      "QL7-0056",
+      "QL7-0057"
+    ],
+    "ql007_reference_ids": [
+      "ql4_coconut"
+    ],
+    "ql007_fact_notes": [
+      "沖縄で自然毒による食中毒事例があり、個体の安全性は自分で判断できない。",
+      "ヤシガニは甲殻類で、食中毒事例があり、毒の蓄積が考えられている。",
+      "科学的な裏付けがない説は、事実と区別して扱う。"
+    ]
+  },
+  {
+    "id": "alocasia",
+    "name": "クワズイモ",
+    "internal_description": "沖縄でも見られる有毒植物。食用と確実に判断できない植物は食べない。",
+    "internal_source": "internal_plant",
+    "dictionary_ids": [
+      "oxalate"
+    ],
+    "new_question_ids": [
+      "QL3-0019",
+      "QL3-0020"
+    ],
+    "new_public_reference_ids": [
+      "ql3_kuwa"
+    ],
+    "new_fact_notes": [
+      "クワズイモはサトイモ科に分類される。",
+      "資料に示される分布は暖帯から亜熱帯。観賞用の栽培地は別情報として扱う。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0050"
+    ],
+    "ql004_reference_ids": [],
+    "ql004_fact_notes": [],
+    "d27c_habitat": {
+      "habitats": [
+        "riverbank",
+        "forest"
+      ],
+      "label": "湿った林床・沢沿い",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "internal_or_prior_only",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0058",
+      "QL7-0059",
+      "QL7-0060"
+    ],
+    "ql007_reference_ids": [
+      "ql3_kuwa"
+    ],
+    "ql007_fact_notes": [
+      "不溶性シュウ酸カルシウムの針状結晶が口や粘膜を刺激する。",
+      "サトイモ科の植物で観葉植物として栽培され、食用と混同しないよう注意する。",
+      "食用と確実に判断できない植物は食べない。見た目の類似だけでは不十分。"
+    ]
+  },
+  {
+    "id": "flower",
+    "name": "スイセン類",
+    "internal_description": "花壇で見かける植物にも有毒なものがある。食用植物とは区別する。",
+    "internal_source": "internal_plant",
+    "dictionary_ids": [
+      "lycorine"
+    ],
+    "new_question_ids": [
+      "QL3-0054",
+      "QL3-0055"
+    ],
+    "new_public_reference_ids": [
+      "ql3_suisen"
+    ],
+    "new_fact_notes": [
+      "スイセンはヒガンバナ科の植物。",
+      "資料では野生状態の生育と自生を区別している。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [],
+    "ql004_reference_ids": [],
+    "ql004_fact_notes": [],
+    "d27c_habitat": {
+      "habitats": [
+        "garden",
+        "grass"
+      ],
+      "label": "庭・畑の植栽",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "internal_or_prior_only",
+    "ql005_question_ids": [
+      "QL5-0010",
+      "QL5-0011"
+    ],
+    "ql005_reference_ids": [
+      "ql3_suisen"
+    ],
+    "ql005_fact_notes": [
+      "ニホンスイセンは冬に、ラッパスイセンなどは春に開花するものが多い。品種差や地域差もある。",
+      "開花時期には差があり、花がないことだけで別種と判断できない。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0061",
+      "QL7-0062",
+      "QL7-0063"
+    ],
+    "ql007_reference_ids": [
+      "ql3_suisen"
+    ],
+    "ql007_fact_notes": [
+      "観賞用と食用の栽培場所を分け、表示を保つ。",
+      "栽培場所の区別、表示、疑わしいものは食べないことが基本。",
+      "開花前は似た植物があり、成長段階や花期の情報が必要。"
+    ]
+  },
+  {
+    "id": "veratrum",
+    "name": "バイケイソウ類",
+    "internal_description": "山菜採りでは食用と確実に判断できない植物を採らない。",
+    "internal_source": "internal_plant",
+    "dictionary_ids": [
+      "veratrum"
+    ],
+    "new_question_ids": [
+      "QL3-0060"
+    ],
+    "new_public_reference_ids": [
+      "ql3_veratrum"
+    ],
+    "new_fact_notes": [
+      "低山から高山帯までの林内や湿った草原が挙げられる。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0051"
+    ],
+    "ql004_reference_ids": [
+      "ql4_plant"
+    ],
+    "ql004_fact_notes": [
+      "有毒植物を山菜と誤認する事故がある。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "grass",
+        "wetland"
+      ],
+      "label": "山地の湿った草地",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [
+      "QL5-0031"
+    ],
+    "ql005_reference_ids": [
+      "ql3_veratrum"
+    ],
+    "ql005_fact_notes": [
+      "新芽と開花株では外観が違う。事故予防教材では成長段階の違いを明記し、外見だけで安全と判断しない。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0064",
+      "QL7-0065",
+      "QL7-0066"
+    ],
+    "ql007_reference_ids": [
+      "ql3_veratrum"
+    ],
+    "ql007_fact_notes": [
+      "食用と確実に判断できない野草は採らない。",
+      "アルカロイドを含み、林内や湿った草原に生え、新芽の時期の誤認が問題になる。",
+      "成長段階で外観が変わるため、段階と葉の形を揃えて比べる。"
+    ]
+  },
+  {
+    "id": "gloriosa",
+    "name": "グロリオサ",
+    "internal_description": "園芸植物。食用と混同しないよう保管・栽培場所を分ける。",
+    "internal_source": "internal_plant",
+    "dictionary_ids": [
+      "colchicine"
+    ],
+    "new_question_ids": [
+      "QL3-0024",
+      "QL3-0025"
+    ],
+    "new_public_reference_ids": [
+      "ql3_glori"
+    ],
+    "new_fact_notes": [
+      "厚労省資料にはヤマノイモとの誤認事例が記載される。外見での食用判定は避ける。",
+      "資料はアフリカ原産の園芸植物として紹介している。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0052"
+    ],
+    "ql004_reference_ids": [],
+    "ql004_fact_notes": [],
+    "d27c_habitat": {
+      "habitats": [
+        "garden"
+      ],
+      "label": "庭の植栽（つる性）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "internal_or_prior_only",
+    "ql005_question_ids": [
+      "QL5-0008",
+      "QL5-0009"
+    ],
+    "ql005_reference_ids": [
+      "ql3_glori",
+      "ql4_colchicum"
+    ],
+    "ql005_fact_notes": [
+      "葉先が伸びて巻きひげになる形態が特徴の一つとして記載される。実物の食用可否を判断する特徴ではない。",
+      "同じ成分群に関係していても成長の仕方は異なる。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0067",
+      "QL7-0068",
+      "QL7-0069",
+      "QL7-0327"
+    ],
+    "ql007_reference_ids": [
+      "ql3_datura",
+      "ql3_glori",
+      "ql4_colchicum"
+    ],
+    "ql007_fact_notes": [
+      "グロリオサの地下器官がヤマノイモと誤認された事例がある。",
+      "つる性でコルヒチンを含み、観賞用に栽培される。",
+      "観賞用と食用の区画・表示を分け、混同を防ぐ。",
+      "グロリオサはヤマノイモ、イヌサフランはギョウジャニンニク、ハシリドコロはフキノトウとの誤認例がある。"
+    ]
+  },
+  {
+    "id": "colchicum",
+    "name": "イヌサフラン",
+    "internal_description": "観賞用植物。食用と確実に判断できないものは口にしない。",
+    "internal_source": "internal_plant",
+    "dictionary_ids": [
+      "colchicine"
+    ],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0001",
+      "QL4-0002"
+    ],
+    "ql004_reference_ids": [
+      "ql4_colchicum"
+    ],
+    "ql004_fact_notes": [
+      "イヌサフランは多年生の球根植物として記載されている。",
+      "厚労省資料では秋に開花し翌春に葉が出る。観察だけで食用判定はしない。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "garden"
+      ],
+      "label": "庭の植栽",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0070",
+      "QL7-0071",
+      "QL7-0072"
+    ],
+    "ql007_reference_ids": [
+      "ql4_colchicum"
+    ],
+    "ql007_fact_notes": [
+      "秋に花をつけ、翌春に葉が出る球根植物。",
+      "球根性の多年草でコルヒチンを含み、食用の山菜との誤認例がある。",
+      "イヌサフランは球根性の草本、グロリオサはつる性。"
+    ]
+  },
+  {
+    "id": "snowflake",
+    "name": "スノーフレーク",
+    "internal_description": "園芸植物。花壇と家庭菜園は区別する。",
+    "internal_source": "internal_natural",
+    "dictionary_ids": [
+      "lycorine"
+    ],
+    "new_question_ids": [
+      "QL3-0023"
+    ],
+    "new_public_reference_ids": [
+      "ql3_snow"
+    ],
+    "new_fact_notes": [
+      "厚労省資料ではヨーロッパ中南部原産と説明される。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0053"
+    ],
+    "ql004_reference_ids": [
+      "ql4_snowflake"
+    ],
+    "ql004_fact_notes": [
+      "厚労省資料ではヒガンバナ科とされる。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "garden"
+      ],
+      "label": "庭の植栽（球根）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [
+      "QL5-0030"
+    ],
+    "ql005_reference_ids": [
+      "ql3_suisen",
+      "ql4_snowflake"
+    ],
+    "ql005_fact_notes": [
+      "両者はヒガンバナ科だが属が異なる。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0073",
+      "QL7-0074",
+      "QL7-0075"
+    ],
+    "ql007_reference_ids": [
+      "ql3_snow"
+    ],
+    "ql007_fact_notes": [
+      "スノーフレークはスズランズイセンとも呼ばれる。",
+      "ヒガンバナ科でヨーロッパ中南部原産、リコリンなどのアルカロイドを含む。",
+      "名前が似ているが別の植物で、食用ではない。"
+    ]
+  },
+  {
+    "id": "mush2",
+    "name": "ツキヨタケ",
+    "internal_description": "毒キノコ。外見だけで食用かどうか判断しない。",
+    "internal_source": "internal_natural",
+    "dictionary_ids": [
+      "illudin"
+    ],
+    "new_question_ids": [
+      "QL3-0001",
+      "QL3-0077"
+    ],
+    "new_public_reference_ids": [
+      "ql3_tsuki"
+    ],
+    "new_fact_notes": [
+      "ツキヨタケには発光する性質があるが、発光は食用や毒成分の判定基準ではない。",
+      "木質基質と樹種は異なる情報。一般模型は樹種を証明しない。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0115"
+    ],
+    "ql004_reference_ids": [],
+    "ql004_fact_notes": [
+      "風化した樹皮と木質を表す形状である。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "deadwood",
+        "forest"
+      ],
+      "label": "ブナ林の倒木・枯れ木",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "internal_or_prior_only",
+    "ql005_question_ids": [
+      "QL5-0001",
+      "QL5-0002",
+      "QL5-0055",
+      "QL5-0060"
+    ],
+    "ql005_reference_ids": [
+      "ql3_tsuki",
+      "ql4_logasset"
+    ],
+    "ql005_fact_notes": [
+      "側方に柄が付く例が多い一方、中央に付くものも報告される。形態の変異を残す必要がある。",
+      "発光の研究結果と毒性の研究は別の論点である。後の資料で発光物質が見直されている。",
+      "模型の端面と側面は形状として区別できる。物性や時刻には追加資料が必要。",
+      "同じ範囲に対する独立した記録があれば観察者間の一致を評価できる。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0076",
+      "QL7-0077",
+      "QL7-0078",
+      "QL7-0322"
+    ],
+    "ql007_reference_ids": [
+      "ql3_dokutsuru",
+      "ql3_kaki",
+      "ql3_tsuki"
+    ],
+    "ql007_fact_notes": [
+      "ツキヨタケは広葉樹の倒木などに発生する。",
+      "傘状で側方に柄が付く例があり、発光する性質が知られる。",
+      "発光は特徴の一つだが、同定は形態と専門資料で確認する。",
+      "ツキヨタケはイルジン類、カキシメジはウスタリン酸、ドクツルタケはアマトキシン類。"
+    ]
+  },
+  {
+    "id": "mush3",
+    "name": "クサウラベニタケ",
+    "internal_description": "毒キノコ。外見だけで食用かどうか判断しない。",
+    "internal_source": "internal_natural",
+    "dictionary_ids": [],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0031",
+      "QL4-0032"
+    ],
+    "ql004_reference_ids": [
+      "ql4_entoloma"
+    ],
+    "ql004_fact_notes": [
+      "資料は夏から秋を発生時期としている。季節だけで食用判定はしない。",
+      "同じ分類でも成長によって形態が変わるため、段階を記録する。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "広葉樹林の林床",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0051"
+    ],
+    "ql006_reference_ids": [
+      "entoloma"
+    ],
+    "ql006_fact_notes": [
+      "資料には色や湿潤時の外見、柄の中空・中実に変異が記される。食用の判断には使えない。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0079",
+      "QL7-0080",
+      "QL7-0081"
+    ],
+    "ql007_reference_ids": [
+      "entoloma"
+    ],
+    "ql007_fact_notes": [
+      "食用キノコとの混同による中毒が報告されている。",
+      "消化器症状を起こし、傘の色や湿潤時の見え方に幅がある。",
+      "似た症状は他の原因でも起こるため、食事内容や同定資料と合わせる。"
+    ]
+  },
+  {
+    "id": "flowerurchin",
+    "name": "ラッパウニ",
+    "internal_description": "沖縄の海の危険生物。海底の生物に触れない。",
+    "internal_source": "internal_sea",
+    "dictionary_ids": [],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0104"
+    ],
+    "ql004_reference_ids": [
+      "ql4_chiba"
+    ],
+    "ql004_fact_notes": [
+      "地域の注意情報は存在するが、個体密度や全国分布を示すものではない。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "reef",
+        "reef_garden"
+      ],
+      "label": "サンゴ礁の岩の隙間",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0004",
+      "QL6-0005",
+      "QL6-0006"
+    ],
+    "ql006_reference_ids": [
+      "ql5_urchin",
+      "ql6_flowerurchin",
+      "ql6_velella"
+    ],
+    "ql006_fact_notes": [
+      "美ら海生き物図鑑はラッパ状の腺嚢叉棘を記載している。",
+      "叉棘、長い棘、殻の寸法は区別して記録する。魚の鰭条はウニの形態項目ではない。",
+      "ラッパウニは叉棘、ガンガゼは長い棘、カツオノカンムリは帆状の板。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0082",
+      "QL7-0083",
+      "QL7-0084"
+    ],
+    "ql007_reference_ids": [
+      "ql6_flowerurchin"
+    ],
+    "ql007_fact_notes": [
+      "ラッパ状の腺嚢叉棘を持つため、触れると負傷するおそれがある。",
+      "どちらも海にすむ棘皮動物で、棘や叉棘を持つ。",
+      "叉棘と長棘は異なる構造であり、区別して記録する必要がある。"
+    ]
+  },
+  {
+    "id": "anemone2",
+    "name": "フサウンバチイソギンチャク",
+    "internal_description": "岩場の生物には直接触れない。",
+    "internal_source": "internal_sea",
+    "dictionary_ids": [
+      "cnidaria"
+    ],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0006",
+      "QL4-0109"
+    ],
+    "ql004_reference_ids": [
+      "ql4_fusa"
+    ],
+    "ql004_fact_notes": [
+      "両者には刺胞球があると研究報告に記載されている。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "reef",
+        "reef_garden"
+      ],
+      "label": "サンゴ礁の岩に固着",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0085",
+      "QL7-0086",
+      "QL7-0087",
+      "QL7-0088",
+      "QL7-0089"
+    ],
+    "ql007_reference_ids": [
+      "ql4_fusa"
+    ],
+    "ql007_fact_notes": [
+      "イソギンチャクは刺胞を持つため、触らずに観察する。",
+      "触手の刺胞で刺されることがあるため、直接触れない。",
+      "付着場所、触手の形、周囲の環境を記録する。味は観察項目ではない。",
+      "両者ともイソギンチャク類の刺胞動物。",
+      "単色の外形模型から刺胞球の情報は得られないため、資料の記載として分けて示す。"
+    ]
+  },
+  {
+    "id": "medicine",
+    "name": "医薬品の誤飲",
+    "internal_description": "医薬品は安全に管理し、他人の薬を使わない。",
+    "internal_source": "internal_home",
+    "dictionary_ids": [],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0015",
+      "QL4-0093"
+    ],
+    "ql004_reference_ids": [
+      "ql4_child"
+    ],
+    "ql004_fact_notes": [
+      "件数と発生率は異なり、母集団や把握方法を考慮する必要がある。"
+    ],
+    "d27c_habitat": null,
+    "d27c_class": "exhibit",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [
+      "QL5-0045"
+    ],
+    "ql005_reference_ids": [
+      "ql4_homecare"
+    ],
+    "ql005_fact_notes": [
+      "件数は減ったが割合は20÷200から15÷100へ増加。相談割合は人口当たり発生率ではない。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0090",
+      "QL7-0091",
+      "QL7-0092"
+    ],
+    "ql007_reference_ids": [],
+    "ql007_fact_notes": [
+      "表示を保ち、子どもの手の届かない場所で管理する。",
+      "薬の名前、量、時刻などが相談に役立つ。人気は関係しない。",
+      "同じ商品名でも規格が異なるため、容量や規格を区別して記録する。"
+    ]
+  },
+  {
+    "id": "onioko",
+    "name": "オニカサゴの仲間",
+    "internal_description": "岩礁などで暮らす魚。棘に注意する。",
+    "internal_source": "internal_marine8",
+    "dictionary_ids": [],
+    "new_question_ids": [
+      "QL3-0076"
+    ],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0007"
+    ],
+    "ql004_reference_ids": [
+      "ql4_coast"
+    ],
+    "ql004_fact_notes": [
+      "オニカサゴ類は魚類。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "sandy_bottom",
+        "reef"
+      ],
+      "label": "砂底・岩礁の陰",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0058"
+    ],
+    "ql006_reference_ids": [
+      "ql6_lion2",
+      "ql6_onioko"
+    ],
+    "ql006_fact_notes": [
+      "二名法の第1語が属名なので、掲載された学名では異なる属である。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0093",
+      "QL7-0094",
+      "QL7-0095"
+    ],
+    "ql007_reference_ids": [],
+    "ql007_fact_notes": [
+      "棘を持つ魚で、触れると負傷するおそれがある。",
+      "魚類で岩礁にすみ、棘を持つ。淡水専用ではない。",
+      "名前の類似だけで同じ魚と判断せず、分類を確認して記録する。"
+    ]
+  },
+  {
+    "id": "smallstone",
+    "name": "ヒメオニオコゼ",
+    "internal_description": "砂地などで見つかる魚。海底に不用意に手足を置かない。",
+    "internal_source": "internal_marine8",
+    "dictionary_ids": [],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0008",
+      "QL4-0112"
+    ],
+    "ql004_reference_ids": [
+      "ql4_smallstone"
+    ],
+    "ql004_fact_notes": [
+      "緯度経度の欠測は観察がなかったという意味ではない。地図化の対象を明示する。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "sandy_bottom"
+      ],
+      "label": "砂底",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0059"
+    ],
+    "ql006_reference_ids": [
+      "ql4_smallstone"
+    ],
+    "ql006_fact_notes": [
+      "データの行と観測記録の単位は異なる。観測IDの意味を確認してから集計する。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0096",
+      "QL7-0097",
+      "QL7-0098"
+    ],
+    "ql007_reference_ids": [
+      "ql4_smallstone"
+    ],
+    "ql007_fact_notes": [
+      "ヒメオニオコゼは砂地などで見つかる魚。",
+      "砂地には似た姿の生物がいるため、手足を置く前に確認し、触らず位置を記録する。",
+      "種まで確認できない場合は、確認できた分類の段階で記録する。"
+    ]
+  },
+  {
+    "id": "firecoral",
+    "name": "ミレポラサンゴ",
+    "internal_description": "接触で刺激を生じることがある刺胞動物。",
+    "internal_source": "internal_marine8",
+    "dictionary_ids": [],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0096",
+      "QL4-0114"
+    ],
+    "ql004_reference_ids": [
+      "ql4_coast"
+    ],
+    "ql004_fact_notes": [
+      "判読不能は欠測であり不在ではない。測定範囲を明記する。",
+      "この素材は一般の塊状サンゴ標本として扱う。ミレポラサンゴを再現するモデルではない。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "reef",
+        "reef_garden"
+      ],
+      "label": "サンゴ礁の浅所（枝状群体）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [
+      "QL5-0054"
+    ],
+    "ql005_reference_ids": [
+      "ql4_coralasset",
+      "ql4_sea"
+    ],
+    "ql005_fact_notes": [
+      "外形標本だけでは生きた組織の状態を評価できない。実地や生体記録が必要。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0099",
+      "QL7-0100",
+      "QL7-0101"
+    ],
+    "ql007_reference_ids": [],
+    "ql007_fact_notes": [
+      "接触で刺激を生じることがある刺胞動物。触らずに観察する。",
+      "刺胞動物のサンゴの仲間で、接触で刺激を受けることがある。",
+      "成長の比較には、撮影条件を揃える必要がある。"
+    ]
+  },
+  {
+    "id": "worm",
+    "name": "ウミケムシの仲間",
+    "internal_description": "海底の石などの周囲にいる。素手で触れない。",
+    "internal_source": "internal_marine8",
+    "dictionary_ids": [],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0105",
+      "QL4-0106"
+    ],
+    "ql004_reference_ids": [
+      "ql4_chiba",
+      "ql4_worm"
+    ],
+    "ql004_fact_notes": [
+      "シロガヤは刺胞動物、ウミケムシは環形動物。",
+      "静岡県の資料は石の下で見かけることが多いと記載する。実際の生物には触れない。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "sandy_bottom"
+      ],
+      "label": "砂泥底",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0036"
+    ],
+    "ql006_reference_ids": [
+      "ql4_worm"
+    ],
+    "ql006_fact_notes": [
+      "体に長い剛毛をもつと説明されている。触らずに観察する。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0102",
+      "QL7-0103",
+      "QL7-0104",
+      "QL7-0105",
+      "QL7-0106",
+      "QL7-0107",
+      "QL7-0328"
+    ],
+    "ql007_reference_ids": [
+      "ql4_chiba",
+      "ql4_worm"
+    ],
+    "ql007_fact_notes": [
+      "長い剛毛に触れると負傷することがあるため、素手で触らない。",
+      "ウミケムシは環形動物で、長い剛毛と体節を持つ。",
+      "環形動物で長い剛毛を持ち、石の下などで見つかる。",
+      "ウミケムシもゴカイも環形動物の仲間。",
+      "生息環境を比べるには、石の大きさや潮位などの条件を記録する。",
+      "剛毛による負傷は、無理に触らず症状に応じて医療機関へ相談する。",
+      "ウミケムシは環形動物、シロガヤは刺胞動物、ガンガゼは棘皮動物。"
+    ]
+  },
+  {
+    "id": "hydroid",
+    "name": "シロガヤの仲間",
+    "internal_description": "岩礁などの付着生物。接触を避ける。",
+    "internal_source": "internal_marine8",
+    "dictionary_ids": [],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0009",
+      "QL4-0105"
+    ],
+    "ql004_reference_ids": [
+      "ql4_chiba"
+    ],
+    "ql004_fact_notes": [
+      "シロガヤは刺胞動物、ウミケムシは環形動物。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "reef",
+        "reef_garden"
+      ],
+      "label": "サンゴ礁の岩面",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0108",
+      "QL7-0109",
+      "QL7-0110",
+      "QL7-0111",
+      "QL7-0112",
+      "QL7-0113"
+    ],
+    "ql007_reference_ids": [
+      "ql4_chiba"
+    ],
+    "ql007_fact_notes": [
+      "シロガヤの仲間は刺胞動物で、接触を避ける。",
+      "植物のように見えるが刺胞動物の群体。",
+      "刺胞動物なので、接触で刺激を受けることがある。",
+      "刺胞動物で群体を作り、岩礁などに付着する。",
+      "シロガヤは付着する刺胞動物、ウミケムシは剛毛を持つ環形動物。",
+      "見た目が植物のようでも刺胞動物の場合があるため、分類を確認する。"
+    ]
+  },
+  {
+    "id": "iramo",
+    "name": "イラモ",
+    "internal_description": "岩礁の刺胞動物。見た目だけで安全と判断しない。",
+    "internal_source": "internal_marine8",
+    "dictionary_ids": [],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0010",
+      "QL4-0111"
+    ],
+    "ql004_reference_ids": [
+      "ql4_iramo"
+    ],
+    "ql004_fact_notes": [
+      "台帳では同じ学名に異なる保存方法の標本がある。種数と標本記録数は別である。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "reef",
+        "sandy_bottom"
+      ],
+      "label": "礁池の砂底〜岩礁",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0114",
+      "QL7-0115",
+      "QL7-0116",
+      "QL7-0117",
+      "QL7-0118",
+      "QL7-0119"
+    ],
+    "ql007_reference_ids": [
+      "ql4_iramo"
+    ],
+    "ql007_fact_notes": [
+      "見た目だけでは安全と判断できないため、直接触らない。",
+      "イラモは岩礁の刺胞動物で、岩に付着する。",
+      "刺胞動物であり、接触で刺激を受けるおそれがある。",
+      "刺胞動物で岩に付着し、見た目だけで安全とは判断できない。",
+      "両者とも岩などに付着する刺胞動物。",
+      "見た目だけの記録は種を確定できないため、同定を保留する。"
+    ]
+  },
+  {
+    "id": "lyngbya",
+    "name": "リングビア（有毒藻類）",
+    "internal_description": "沖縄で発生が報告された有害な藻状の群体。",
+    "internal_source": "internal_marine8",
+    "dictionary_ids": [],
+    "new_question_ids": [
+      "QL3-0071"
+    ],
+    "new_public_reference_ids": [
+      "ql3_sea"
+    ],
+    "new_fact_notes": [
+      "県は有毒藻類として過去の大量発生を紹介している。現時点の発生を示す問題ではない。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0022"
+    ],
+    "ql004_reference_ids": [
+      "ql4_sea"
+    ],
+    "ql004_fact_notes": [
+      "県の海の危険生物ページでは有毒藻類として紹介される。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "rock_pool",
+        "shallow_water",
+        "sand"
+      ],
+      "label": "潮だまり・浅瀬の岩面",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [
+      "QL5-0037"
+    ],
+    "ql005_reference_ids": [
+      "ql4_sea"
+    ],
+    "ql005_fact_notes": [
+      "過去の発生の事実と現時点の発生状況は異なる。最新の地域情報を確認する。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0120",
+      "QL7-0121",
+      "QL7-0122"
+    ],
+    "ql007_reference_ids": [],
+    "ql007_fact_notes": [
+      "リングビアは有毒藻類として紹介される群体。",
+      "沖縄の海で記録され、過去の大量発生が紹介される有害な藻類。",
+      "過去の記録は、いつ起きたかを示して現在の状況と区別する。"
+    ]
+  },
+  {
+    "id": "hanabusa",
+    "name": "ハナブサイソギンチャク",
+    "internal_description": "浅い海の砂底などで見られる。触らずに観察する。",
+    "internal_source": "internal_marine8",
+    "dictionary_ids": [],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0011",
+      "QL4-0110"
+    ],
+    "ql004_reference_ids": [
+      "ql4_hanabusa"
+    ],
+    "ql004_fact_notes": [
+      "同水族館の資料はActinodendron arboreumを学名としている。学名は資料の版と合わせて管理する。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "sandy_bottom",
+        "reef",
+        "shallow_water"
+      ],
+      "label": "砂底に埋没",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0020",
+      "QL6-0021"
+    ],
+    "ql006_reference_ids": [
+      "ql4_hanabusa"
+    ],
+    "ql006_fact_notes": [
+      "多数の腕に枝分かれした触手がある。",
+      "浅いサンゴ礁の砂地に生息し、砂に退避する行動を持つ。観察のために刺激しない。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0123",
+      "QL7-0124",
+      "QL7-0125"
+    ],
+    "ql007_reference_ids": [
+      "ql4_hanabusa"
+    ],
+    "ql007_fact_notes": [
+      "浅いサンゴ礁の砂地などにすむ。",
+      "刺胞動物で枝分かれした触手を持ち、砂に退避する行動がある。",
+      "引っ込む行動は生態の一つ。観察条件と時刻を残す。"
+    ]
+  },
+  {
+    "id": "aconite",
+    "name": "トリカブト類",
+    "internal_description": "食用と確認できない野草は採らない。",
+    "internal_source": "internal_plant8",
+    "dictionary_ids": [
+      "aconitine"
+    ],
+    "new_question_ids": [
+      "QL3-0053"
+    ],
+    "new_public_reference_ids": [
+      "ql3_torikabuto"
+    ],
+    "new_fact_notes": [
+      "山地の樹陰や高地の草原などに生育するとされる。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0054"
+    ],
+    "ql004_reference_ids": [
+      "ql4_plant"
+    ],
+    "ql004_fact_notes": [
+      "厚労省の誤食事例にはニリンソウとの取り違えが含まれる。食用の見分け方の問題ではない。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "forest",
+        "grass"
+      ],
+      "label": "山地の林縁・草原",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [
+      "QL5-0012"
+    ],
+    "ql005_reference_ids": [
+      "ql3_torikabuto"
+    ],
+    "ql005_fact_notes": [
+      "属レベルの同定と種レベルの同定は別である。資料は種分類の難しさを指摘している。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0126",
+      "QL7-0127",
+      "QL7-0128",
+      "QL7-0323"
+    ],
+    "ql007_reference_ids": [
+      "ql3_dokuzeri",
+      "ql3_torikabuto",
+      "ql5_digitalis"
+    ],
+    "ql007_fact_notes": [
+      "有毒植物なので、採ったり食べたりしない。",
+      "アコニチン系アルカロイドを含み、山地の樹陰などに生え、山菜との誤認例がある。",
+      "根だけでは同定が難しく、専門家の確認が必要。",
+      "トリカブトはアコニチン系、ドクゼリはシクトキシン類、ジギタリスは強心配糖体。"
+    ]
+  },
+  {
+    "id": "datura",
+    "name": "チョウセンアサガオ類",
+    "internal_description": "園芸植物は食用の作物と区別する。",
+    "internal_source": "internal_plant8",
+    "dictionary_ids": [
+      "tropane"
+    ],
+    "new_question_ids": [
+      "QL3-0031",
+      "QL3-0063"
+    ],
+    "new_public_reference_ids": [
+      "ql3_datura",
+      "ql3_maffchem"
+    ],
+    "new_fact_notes": [
+      "いずれもナス科の教材だがジャガイモと他二者の成分群は異なる。",
+      "厚労省は種子とゴマの取り違えを記載する。外見で食用判断しない。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0055"
+    ],
+    "ql004_reference_ids": [],
+    "ql004_fact_notes": [],
+    "d27c_habitat": {
+      "habitats": [
+        "garden",
+        "street"
+      ],
+      "label": "庭・空地の雑草",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "internal_or_prior_only",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0129",
+      "QL7-0130",
+      "QL7-0131"
+    ],
+    "ql007_reference_ids": [
+      "ql3_datura"
+    ],
+    "ql007_fact_notes": [
+      "チョウセンアサガオ類は大きな漏斗形の花をつける。",
+      "トロパンアルカロイドを含み、種子の誤認例がある。",
+      "同属の種は似るため、確認できた分類の段階で記録する。"
+    ]
+  },
+  {
+    "id": "lycoris",
+    "name": "ヒガンバナ",
+    "internal_description": "観賞用の植物。食用の植物と混同しない。",
+    "internal_source": "internal_plant8",
+    "dictionary_ids": [
+      "lycorine"
+    ],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0088"
+    ],
+    "ql004_reference_ids": [
+      "ql4_plant"
+    ],
+    "ql004_fact_notes": [
+      "厚労省の事例集ではニラ、ノビルなどとの取り違えが挙がる。実物の安全判定には用いない。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "garden",
+        "riverbank"
+      ],
+      "label": "土手・あぜ道",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0035"
+    ],
+    "ql006_reference_ids": [
+      "plant",
+      "ql3_suisen",
+      "ql5_scopolia"
+    ],
+    "ql006_fact_notes": [
+      "ヒガンバナ、ハシリドコロ、クワズイモの誤認例に対応する。食用判定の手順ではない。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0132",
+      "QL7-0133",
+      "QL7-0134"
+    ],
+    "ql007_reference_ids": [
+      "plant"
+    ],
+    "ql007_fact_notes": [
+      "ヒガンバナは有毒植物で、食用としない。",
+      "ヒガンバナ科でリコリンなどを含み、ニラやノビルとの誤認例がある。",
+      "花のない時期は似た植物があるため、葉の特徴と成長段階を確認する。"
+    ]
+  },
+  {
+    "id": "pokeweed",
+    "name": "ヨウシュヤマゴボウ",
+    "internal_description": "野生植物を食用と決めつけない。",
+    "internal_source": "internal_plant8",
+    "dictionary_ids": [
+      "phytolacca"
+    ],
+    "new_question_ids": [
+      "QL3-0058",
+      "QL3-0059"
+    ],
+    "new_public_reference_ids": [
+      "ql3_poke"
+    ],
+    "new_fact_notes": [
+      "北アメリカ原産で日本には帰化している。",
+      "食品名ヤマゴボウに使われるモリアザミなどとは別の植物であり、名称だけで判断しない。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0056"
+    ],
+    "ql004_reference_ids": [],
+    "ql004_fact_notes": [],
+    "d27c_habitat": {
+      "habitats": [
+        "street",
+        "garden"
+      ],
+      "label": "空き地・道ばた",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "internal_or_prior_only",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0135",
+      "QL7-0136",
+      "QL7-0137"
+    ],
+    "ql007_reference_ids": [
+      "ql3_poke"
+    ],
+    "ql007_fact_notes": [
+      "有毒植物であり、実を食べない。",
+      "北アメリカ原産でフィトラッカサポニン類を含み、食品のヤマゴボウとは別の植物。",
+      "名前が似ていても、食品のヤマゴボウの原料は別の植物。"
+    ]
+  },
+  {
+    "id": "waterhemlock",
+    "name": "ドクゼリ",
+    "internal_description": "水辺の野草を外見だけで判断しない。",
+    "internal_source": "internal_plant8",
+    "dictionary_ids": [
+      "cicutoxin"
+    ],
+    "new_question_ids": [
+      "QL3-0026",
+      "QL3-0027",
+      "QL3-0080",
+      "QL3-0081"
+    ],
+    "new_public_reference_ids": [
+      "ql3_dokuzeri"
+    ],
+    "new_fact_notes": [
+      "ドクゼリはセリ科。科名で個々の植物の食用可否は決まらない。",
+      "厚労省資料は多年草と記載する。生活史は毒性と別の性質。",
+      "ドクゼリは湿地や小川などの資料と関連する。架空地形の例であり実在地の案内ではない。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0057"
+    ],
+    "ql004_reference_ids": [
+      "ql4_dokuzeri"
+    ],
+    "ql004_fact_notes": [
+      "厚労省資料ではセリ科の植物として扱う。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "wetland",
+        "riverbank"
+      ],
+      "label": "湿地・水辺",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [
+      "QL5-0050"
+    ],
+    "ql005_reference_ids": [
+      "ql3_conium",
+      "ql4_dokuzeri"
+    ],
+    "ql005_fact_notes": [
+      "厚労省のドクゼリ資料ではシクトキシン類をポリイン化合物としている。ドクニンジンのアルカロイドとは別群。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0138",
+      "QL7-0139",
+      "QL7-0140",
+      "QL7-0330"
+    ],
+    "ql007_reference_ids": [
+      "ql3_dokuzeri",
+      "ql3_kuwa",
+      "ql3_suisen"
+    ],
+    "ql007_fact_notes": [
+      "ドクゼリは湿地や水辺に生える。",
+      "セリ科でシクトキシン類を含み、水辺に生える。食用のセリとは別。",
+      "似ているという記録だけでは種を確定できないため、同定を保留する。",
+      "ドクゼリはセリ科、スイセンはヒガンバナ科、クワズイモはサトイモ科。"
+    ]
+  },
+  {
+    "id": "omphalotus",
+    "name": "カキシメジ",
+    "internal_description": "野生キノコの食用判断には専門知識が必要。",
+    "internal_source": "internal_natural8",
+    "dictionary_ids": [
+      "ustalic"
+    ],
+    "new_question_ids": [
+      "QL3-0005",
+      "QL3-0079"
+    ],
+    "new_public_reference_ids": [
+      "ql3_kaki"
+    ],
+    "new_fact_notes": [
+      "厚労省資料では広葉樹を含む雑木林の地上に生えるとされる。",
+      "カキシメジの資料は雑木林の地上を発生場所とする。樹種を模型から確定しない。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0058"
+    ],
+    "ql004_reference_ids": [],
+    "ql004_fact_notes": [],
+    "d27c_habitat": {
+      "habitats": [
+        "forest",
+        "deadwood"
+      ],
+      "label": "広葉樹林の切株・根元",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "internal_or_prior_only",
+    "ql005_question_ids": [
+      "QL5-0003"
+    ],
+    "ql005_reference_ids": [
+      "ql3_kaki",
+      "ql3_tsuki"
+    ],
+    "ql005_fact_notes": [
+      "厚労省の資料では別の属として記載されている。分類体系や学名の改訂には留意する。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0141",
+      "QL7-0142",
+      "QL7-0143"
+    ],
+    "ql007_reference_ids": [
+      "ql3_kaki"
+    ],
+    "ql007_fact_notes": [
+      "カキシメジは雑木林の地表などに発生する。",
+      "菌類で雑木林の地表に発生し、食用キノコとの混同に注意する。",
+      "両者とも毒キノコで、食用キノコとの混同が問題になる。"
+    ]
+  },
+  {
+    "id": "amanita",
+    "name": "ドクツルタケ",
+    "internal_description": "野生キノコには重い中毒を起こすものもある。",
+    "internal_source": "internal_natural8",
+    "dictionary_ids": [
+      "amatoxin"
+    ],
+    "new_question_ids": [
+      "QL3-0015"
+    ],
+    "new_public_reference_ids": [
+      "ql3_dokutsuru",
+      "ql3_shiro"
+    ],
+    "new_fact_notes": [
+      "いずれも森林の地上に生えることが記載される。環境だけで種は識別できない。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0059"
+    ],
+    "ql004_reference_ids": [
+      "ql4_natural"
+    ],
+    "ql004_fact_notes": [
+      "厚労省の自然毒リスクプロファイルではキノコの項目。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "林床（外生菌根）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0144",
+      "QL7-0145",
+      "QL7-0146"
+    ],
+    "ql007_reference_ids": [
+      "ql3_dokutsuru"
+    ],
+    "ql007_fact_notes": [
+      "白い外見は安全性の証拠にはならない。",
+      "アマトキシン類を含み、重い臓器障害を起こしうる毒キノコ。",
+      "症状が出るまでの時間は重要な情報。食事と症状の時刻を残す。"
+    ]
+  },
+  {
+    "id": "kaentake",
+    "name": "カエンタケ",
+    "internal_description": "見慣れないキノコに触れたり食べたりしない。",
+    "internal_source": "internal_natural8",
+    "dictionary_ids": [
+      "trichothecene"
+    ],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0030",
+      "QL4-0090"
+    ],
+    "ql004_reference_ids": [
+      "ql4_entoloma",
+      "ql4_kaen"
+    ],
+    "ql004_fact_notes": [
+      "カエンタケは菌類の毒キノコ。",
+      "カエンタケではトリコテセン類、クサウラベニタケではムスカリンなどの記載があり、別の資料が必要。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "ナラ類の枯れ木・根元",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [
+      "QL5-0007"
+    ],
+    "ql005_reference_ids": [
+      "ql3_tsuki",
+      "ql4_kaen"
+    ],
+    "ql005_fact_notes": [
+      "厚労省資料はカエンタケを指状・棒状、ツキヨタケを傘状と記載する。これは学習用の比較で、外見による食用判定はしない。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0147",
+      "QL7-0148",
+      "QL7-0149"
+    ],
+    "ql007_reference_ids": [
+      "ql4_kaen"
+    ],
+    "ql007_fact_notes": [
+      "カエンタケは棒状の子実体を持つ。",
+      "環状トリコテセン類を含む毒キノコで、触れたり食べたりしない。",
+      "接触による症状に注意し、接触の事実と症状を記録して医療相談する。"
+    ]
+  },
+  {
+    "id": "puffer",
+    "name": "フグの自然毒",
+    "internal_description": "自己判断による調理や食用判断をしない。",
+    "internal_source": "internal_natural8",
+    "dictionary_ids": [
+      "ttx"
+    ],
+    "new_question_ids": [
+      "QL3-0067"
+    ],
+    "new_public_reference_ids": [
+      "ql3_natural",
+      "ql3_palytoxin"
+    ],
+    "new_fact_notes": [
+      "厚労省のリスク分類はフグ毒とパリトキシン様毒を別項目にしている。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [],
+    "ql004_reference_ids": [],
+    "ql004_fact_notes": [],
+    "d27c_habitat": null,
+    "d27c_class": "exhibit",
+    "ql004_status": "internal_or_prior_only",
+    "ql005_question_ids": [
+      "QL5-0024"
+    ],
+    "ql005_reference_ids": [
+      "ql5_puffer"
+    ],
+    "ql005_fact_notes": [
+      "厚労省は種類不明・親種を鑑別できない雑種を排除するよう記載する。素人による処理はしない。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0150",
+      "QL7-0151",
+      "QL7-0152"
+    ],
+    "ql007_reference_ids": [
+      "ql5_puffer"
+    ],
+    "ql007_fact_notes": [
+      "フグの処理には資格が必要で、自己判断の調理は危険。",
+      "種類や部位で毒性が異なり、テトロドトキシンは加熱だけでは失われない。",
+      "フグは部位で毒性が異なるため、部位を独立して記録する。"
+    ]
+  },
+  {
+    "id": "shellfood",
+    "name": "二枚貝の貝毒",
+    "internal_description": "採捕規制や食品安全情報を守る。",
+    "internal_source": "internal_natural8",
+    "dictionary_ids": [
+      "stx",
+      "oa",
+      "domoic",
+      "brevetoxin",
+      "azaspiracid"
+    ],
+    "new_question_ids": [
+      "QL3-0045",
+      "QL3-0068",
+      "QL3-0069"
+    ],
+    "new_public_reference_ids": [
+      "ql3_shellmonitor",
+      "ql3_shellparalytic"
+    ],
+    "new_fact_notes": [
+      "公的資料ではプランクトンの出現監視と対象貝類の毒性測定を組み合わせている。",
+      "プランクトンの観測と貝の検査は異なる測定対象。架空記録で安全性は判断しない。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0060"
+    ],
+    "ql004_reference_ids": [
+      "ql4_natural"
+    ],
+    "ql004_fact_notes": [
+      "貝毒は魚介類の自然毒として扱われる。"
+    ],
+    "d27c_habitat": null,
+    "d27c_class": "exhibit",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [
+      "QL5-0043",
+      "QL5-0044"
+    ],
+    "ql005_reference_ids": [
+      "ql3_shellmonitor"
+    ],
+    "ql005_fact_notes": [
+      "検体割合は2÷20。地点割合を算出するには該当検体の地点情報が必要。実在の安全基準を示す数値ではない。",
+      "混合検体から各個体の値を復元できるとは限らない。個体差には個別の情報が必要。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0153",
+      "QL7-0154",
+      "QL7-0155"
+    ],
+    "ql007_reference_ids": [
+      "ql3_shellmonitor"
+    ],
+    "ql007_fact_notes": [
+      "貝毒は出荷前の検査や海域の監視で管理される。",
+      "有毒プランクトン由来の毒が貝に蓄積し、加熱だけでは失われない。",
+      "海域や採取日、方法が違うと単純比較できないため、条件を揃える。"
+    ]
+  },
+  {
+    "id": "ciguatera",
+    "name": "シガテラ食中毒",
+    "internal_description": "地域の魚介類に関する安全情報を守る。",
+    "internal_source": "internal_natural8",
+    "dictionary_ids": [
+      "ctx"
+    ],
+    "new_question_ids": [
+      "QL3-0045"
+    ],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0061",
+      "QL4-0089"
+    ],
+    "ql004_reference_ids": [
+      "ql4_ciguatera",
+      "ql4_natural"
+    ],
+    "ql004_fact_notes": [
+      "シガテラは魚介類の自然毒による食中毒として扱う。",
+      "温度感覚の異常が報告されている。ただし症状だけで原因を確定しない。"
+    ],
+    "d27c_habitat": null,
+    "d27c_class": "exhibit",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [
+      "QL5-0025",
+      "QL5-0026"
+    ],
+    "ql005_reference_ids": [
+      "ql5_ciguatera"
+    ],
+    "ql005_fact_notes": [
+      "厚労省資料は複数の魚類群を原因魚として挙げる。魚の個体を安全と判定するためには使えない。",
+      "公的資料の一覧には対象範囲があり、新しい記録は根拠を確認して更新する必要がある。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0156",
+      "QL7-0157",
+      "QL7-0158",
+      "QL7-0326"
+    ],
+    "ql007_reference_ids": [
+      "ql3_dokusa",
+      "ql3_russula",
+      "ql5_ciguatera"
+    ],
+    "ql007_fact_notes": [
+      "地域の注意情報を確認し、原因となる魚を避ける。",
+      "食物連鎖で蓄積し、複数の魚の科が関係する。加熱だけでは失われない。",
+      "毒の報告は海域で異なるため、魚種と海域を分けて記録する。",
+      "シガテラは温度感覚の異常、ドクササコは手足の末端の痛み、ニセクロハツは筋組織の障害。"
+    ]
+  },
+  {
+    "id": "potato",
+    "name": "ジャガイモの自然毒",
+    "internal_description": "発芽や緑化などに注意し、公的な食品安全情報を守る。",
+    "internal_source": "internal_plant8",
+    "dictionary_ids": [
+      "glycoalkaloid"
+    ],
+    "new_question_ids": [
+      "QL3-0030",
+      "QL3-0031"
+    ],
+    "new_public_reference_ids": [
+      "ql3_maffchem",
+      "ql3_potatoqa"
+    ],
+    "new_fact_notes": [
+      "葉緑素による緑化と毒素濃度は区別する必要がある。",
+      "いずれもナス科の教材だがジャガイモと他二者の成分群は異なる。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0062"
+    ],
+    "ql004_reference_ids": [
+      "ql4_natural"
+    ],
+    "ql004_fact_notes": [
+      "ジャガイモは植物性食品であり、自然毒の資料に掲載される。"
+    ],
+    "d27c_habitat": null,
+    "d27c_class": "exhibit",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0159",
+      "QL7-0160",
+      "QL7-0161"
+    ],
+    "ql007_reference_ids": [
+      "ql3_potatoqa"
+    ],
+    "ql007_fact_notes": [
+      "発芽や緑化した部分は食べないよう注意する。",
+      "ソラニン・チャコニン類が関係し、緑色は目安で、加熱だけでは完全に無毒化しない。",
+      "緑色は光に当たった目安で、毒の濃度を直接示すものではない。"
+    ]
+  },
+  {
+    "id": "gourd",
+    "name": "ユウガオの自然毒",
+    "internal_description": "食用でも食品安全上の注意が必要な場合がある。",
+    "internal_source": "internal_plant8",
+    "dictionary_ids": [
+      "cucurbitacin"
+    ],
+    "new_question_ids": [
+      "QL3-0064",
+      "QL3-0065"
+    ],
+    "new_public_reference_ids": [
+      "ql3_gourd"
+    ],
+    "new_fact_notes": [
+      "公的資料ではつる性の一年草。",
+      "ユウガオとヒョウタンは同一種の品種の関係と資料に記載される。個別の安全性は外見で判定しない。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [],
+    "ql004_reference_ids": [],
+    "ql004_fact_notes": [],
+    "d27c_habitat": null,
+    "d27c_class": "exhibit",
+    "ql004_status": "internal_or_prior_only",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0052"
+    ],
+    "ql006_reference_ids": [
+      "ql3_gourd"
+    ],
+    "ql006_fact_notes": [
+      "白い雌花・雄花をつけるつる性の植物と記載される。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0162",
+      "QL7-0163",
+      "QL7-0164"
+    ],
+    "ql007_reference_ids": [
+      "ql3_gourd"
+    ],
+    "ql007_fact_notes": [
+      "苦味の強いウリ科植物はククルビタシン類のリスクがあり、食べない。",
+      "つる性の一年草で、ククルビタシン類が関係し、雌花と雄花がある。",
+      "苦味は危険のサインとして扱い、食べずに判断を記録する。"
+    ]
+  },
+  {
+    "id": "bleach",
+    "name": "漂白剤の事故",
+    "internal_description": "製品表示に従い安全に保管する。",
+    "internal_source": "internal_home8",
+    "dictionary_ids": [
+      "hypochlorite"
+    ],
+    "new_question_ids": [
+      "QL3-0046"
+    ],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0017",
+      "QL4-0092"
+    ],
+    "ql004_reference_ids": [
+      "ql4_home",
+      "ql4_homecare"
+    ],
+    "ql004_fact_notes": [
+      "表示は誤飲の予防に役立つ。",
+      "成分や物性によってリスクが異なる。実際の事故では自己判断せず専門家へ相談する。"
+    ],
+    "d27c_habitat": null,
+    "d27c_class": "exhibit",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [
+      "QL5-0047"
+    ],
+    "ql005_reference_ids": [
+      "ql4_homecare"
+    ],
+    "ql005_fact_notes": [
+      "報告しやすさが変わると件数も変わり得る。複数資料を比較して評価する。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0165",
+      "QL7-0166",
+      "QL7-0167"
+    ],
+    "ql007_reference_ids": [
+      "ql4_home"
+    ],
+    "ql007_fact_notes": [
+      "酸性の洗剤と混ぜると有害なガスが発生するおそれがあり、混ぜない。",
+      "表示、換気、混ぜないことが基本。移し替えは誤認を招く。",
+      "どの製品を混ぜたかで発生するガスが変わるため、組み合わせを記録する。"
+    ]
+  },
+  {
+    "id": "kerosene",
+    "name": "灯油の誤飲",
+    "internal_description": "飲料容器と区別し、専用容器で管理する。",
+    "internal_source": "internal_home8",
+    "dictionary_ids": [],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0018",
+      "QL4-0091"
+    ],
+    "ql004_reference_ids": [
+      "ql4_home",
+      "ql4_homecare"
+    ],
+    "ql004_fact_notes": [
+      "灯油は専用容器で管理し食品用容器を使わない。",
+      "灯油・除光液などは吐いたものが気管に入る危険がある。実際の事故では専門家の指示を受ける。"
+    ],
+    "d27c_habitat": null,
+    "d27c_class": "exhibit",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0168",
+      "QL7-0169",
+      "QL7-0170",
+      "QL7-0171",
+      "QL7-0172",
+      "QL7-0173",
+      "QL7-0174",
+      "QL7-0331"
+    ],
+    "ql007_reference_ids": [
+      "official_transfer",
+      "ql4_home",
+      "ql4_homecare"
+    ],
+    "ql007_fact_notes": [
+      "灯油は専用容器で保管し、飲料容器と区別する。",
+      "飲料容器に入れると中身を誤認し、誤飲につながる。",
+      "灯油は火気を避け、子どもの手の届かない場所で管理する。",
+      "専用容器、届かない場所、吐かせない対応が基本。小分けの飲料容器は危険。",
+      "灯油や除光液は、吐かせると気管に入る危険があるとされる。",
+      "灯油の誤飲では無理に吐かせず、容器を持って相談する。",
+      "物質を特定するため、製品名や容器、量、時刻を確認して記録する。",
+      "灯油は誤飲で気管から肺の障害、塩素系漂白剤は酸性との混合、移し替えは取り違えが問題になる。"
+    ]
+  },
+  {
+    "id": "remover",
+    "name": "除光液の事故",
+    "internal_description": "使い終わったら容器を閉じ、安全な場所に片付ける。",
+    "internal_source": "internal_home8",
+    "dictionary_ids": [],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0019",
+      "QL4-0091",
+      "QL4-0092"
+    ],
+    "ql004_reference_ids": [
+      "ql4_homecare"
+    ],
+    "ql004_fact_notes": [
+      "灯油・除光液などは吐いたものが気管に入る危険がある。実際の事故では専門家の指示を受ける。",
+      "成分や物性によってリスクが異なる。実際の事故では自己判断せず専門家へ相談する。"
+    ],
+    "d27c_habitat": null,
+    "d27c_class": "exhibit",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0043"
+    ],
+    "ql006_reference_ids": [
+      "home"
+    ],
+    "ql006_fact_notes": [
+      "どの経路で接触したかは、事故記録の重要な独立項目である。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0175",
+      "QL7-0176",
+      "QL7-0177"
+    ],
+    "ql007_reference_ids": [
+      "ql4_home"
+    ],
+    "ql007_fact_notes": [
+      "使い終えたらふたを閉め、安全な場所へ片付ける。",
+      "表示、換気、届かない場所が基本。飲料容器への移し替えは誤認を招く。",
+      "製品名、量、時刻、曝露経路は、どちらの事故記録でも必要な情報。"
+    ]
+  },
+  {
+    "id": "pesticide",
+    "name": "家庭用殺虫剤の事故",
+    "internal_description": "表示に従って使用し、安全に保管する。",
+    "internal_source": "internal_home8",
+    "dictionary_ids": [],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0020",
+      "QL4-0091"
+    ],
+    "ql004_reference_ids": [
+      "ql4_homecare"
+    ],
+    "ql004_fact_notes": [
+      "灯油・除光液などは吐いたものが気管に入る危険がある。実際の事故では専門家の指示を受ける。"
+    ],
+    "d27c_habitat": null,
+    "d27c_class": "exhibit",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0041"
+    ],
+    "ql006_reference_ids": [
+      "home"
+    ],
+    "ql006_fact_notes": [
+      "製品分類だけでは成分を確定できない。確認できない情報は不明として扱う。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0178",
+      "QL7-0179",
+      "QL7-0180",
+      "QL7-0181",
+      "QL7-0182",
+      "QL7-0183"
+    ],
+    "ql007_reference_ids": [
+      "ql4_home"
+    ],
+    "ql007_fact_notes": [
+      "用途や使用条件は製品ごとに異なるため、表示を読んで従う。",
+      "表示を保ち、子どもの手の届かない場所に保管する。",
+      "表示の用途、換気、子どもやペットを離すことが基本。飲食物のそばは避ける。",
+      "元の容器と表示、届かない場所、食品との区別が基本。移し替えは誤認を招く。",
+      "製品を特定できる容器や表示を持って相談する。無理に吐かせない。",
+      "製品分類だけでは成分を確定できないため、未確認として残す。"
+    ]
+  },
+  {
+    "id": "transfer",
+    "name": "飲料容器への移し替え事故",
+    "internal_description": "家庭用品を飲食物の容器に移し替えない。",
+    "internal_source": "internal_transfer8",
+    "dictionary_ids": [],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0016"
+    ],
+    "ql004_reference_ids": [
+      "ql4_home"
+    ],
+    "ql004_fact_notes": [
+      "元容器を使うことで飲み物と間違えるリスクを減らせる。"
+    ],
+    "d27c_habitat": null,
+    "d27c_class": "exhibit",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [
+      "QL5-0046"
+    ],
+    "ql005_reference_ids": [
+      "ql4_home"
+    ],
+    "ql005_fact_notes": [
+      "配布数は活動量であり、事故防止の成果を直接示さない。行動や事故の変化も調べる。"
+    ],
+    "ql006_question_ids": [
+      "QL6-0042"
+    ],
+    "ql006_reference_ids": [
+      "home",
+      "official_transfer"
+    ],
+    "ql006_fact_notes": [
+      "45÷60=75%。未回答を含む全世帯の割合とは区別する。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0184",
+      "QL7-0185",
+      "QL7-0186"
+    ],
+    "ql007_reference_ids": [
+      "ql4_home"
+    ],
+    "ql007_fact_notes": [
+      "飲料容器に入れると中身を誤認しやすく、誤飲につながる。",
+      "元の容器、表示、食品との区別が基本。飲料容器への移し替えは危険。",
+      "自己申告と観察は誤差の種類が違うため、別の指標として扱う。"
+    ]
+  },
+  {
+    "id": "jp_mamushi",
+    "name": "マムシ",
+    "internal_description": "毒を持つヘビ。野外では近づかず、咬傷は緊急に医療へつなぐ。",
+    "internal_source": "internal_jp_snake",
+    "dictionary_ids": [
+      "venom"
+    ],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0025"
+    ],
+    "ql004_reference_ids": [
+      "ql4_riverdanger"
+    ],
+    "ql004_fact_notes": [
+      "体色や斑紋には個体差があるため、写真一枚で安全性や種を断定しない。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "forest",
+        "grass",
+        "riverbank",
+        "wetland"
+      ],
+      "label": "草むら・水辺",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0010",
+      "QL6-0011",
+      "QL6-0012"
+    ],
+    "ql006_reference_ids": [
+      "ql4_yama",
+      "ql6_mamushi"
+    ],
+    "ql006_fact_notes": [
+      "マムシは卵胎生と記載され、子ヘビを産む。",
+      "マムシは子を産み、ヤマカガシは土中などに産卵する。",
+      "小型脊椎動物を幅広く食べる。植物の種子を主な餌とする記載ではない。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0187",
+      "QL7-0188",
+      "QL7-0189",
+      "QL7-0329"
+    ],
+    "ql007_reference_ids": [
+      "ql4_yama",
+      "ql6_amami",
+      "ql6_mamushi"
+    ],
+    "ql007_fact_notes": [
+      "マムシは水辺や草むらなどで見られるため、足元に注意する。",
+      "爬虫類で、卵胎生により子ヘビを産み、小型動物を食べる。",
+      "咬傷の状況は対応に役立つため、時刻・場所・行動を記録する。",
+      "マムシは子ヘビを産み、ヤマカガシは土に産卵し、ヒメハブは太く短い体型。"
+    ]
+  },
+  {
+    "id": "jp_yamakagashi",
+    "name": "ヤマカガシ",
+    "internal_description": "咬傷による中毒が危険なヘビ。野生個体に触れない。",
+    "internal_source": "internal_jp_snake",
+    "dictionary_ids": [
+      "venom"
+    ],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0024",
+      "QL4-0025"
+    ],
+    "ql004_reference_ids": [
+      "ql4_riverdanger",
+      "ql4_yama"
+    ],
+    "ql004_fact_notes": [
+      "国交省の河川・水辺図鑑は水田や河川周辺を生息環境としている。",
+      "体色や斑紋には個体差があるため、写真一枚で安全性や種を断定しない。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "riverbank",
+        "wetland",
+        "grass"
+      ],
+      "label": "水辺・湿地",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0013",
+      "QL6-0014"
+    ],
+    "ql006_reference_ids": [
+      "ql4_yama"
+    ],
+    "ql006_fact_notes": [
+      "主として昼行性と記載される。",
+      "カエルや小魚を食べ、土中に卵を産む。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0190",
+      "QL7-0191",
+      "QL7-0192"
+    ],
+    "ql007_reference_ids": [
+      "ql4_yama"
+    ],
+    "ql007_fact_notes": [
+      "ヤマカガシは咬傷による中毒が危険なヘビ。",
+      "昼行性で、カエルや小魚を食べ、土中に産卵する。",
+      "体色や斑紋には変異があるため、記録して専門資料と照合する。"
+    ]
+  },
+  {
+    "id": "jp_flyagaric",
+    "name": "ベニテングタケ",
+    "internal_description": "毒成分を持つキノコ。外見で食用と判断しない。",
+    "internal_source": "internal_jp_fly",
+    "dictionary_ids": [
+      "ibotenic"
+    ],
+    "new_question_ids": [
+      "QL3-0017"
+    ],
+    "new_public_reference_ids": [
+      "ql3_beni"
+    ],
+    "new_fact_notes": [
+      "資料では針葉樹のマツや広葉樹のシラカバが挙げられている。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0063"
+    ],
+    "ql004_reference_ids": [],
+    "ql004_fact_notes": [],
+    "d27c_habitat": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "林床（カバノキ科など）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "internal_or_prior_only",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0193",
+      "QL7-0194",
+      "QL7-0195"
+    ],
+    "ql007_reference_ids": [
+      "ql3_beni"
+    ],
+    "ql007_fact_notes": [
+      "イボテン酸とムシモールが関係する。",
+      "赤い傘と白い斑点が特徴で、マツやシラカバの林に発生する。",
+      "色の派手さと毒性の強さを結びつける根拠はないため、説として区別する。"
+    ]
+  },
+  {
+    "id": "jp_scopolia",
+    "name": "ハシリドコロ",
+    "internal_description": "有毒植物。山菜と混同しない。",
+    "internal_source": "internal_jp_scop",
+    "dictionary_ids": [
+      "tropane"
+    ],
+    "new_question_ids": [
+      "QL3-0031"
+    ],
+    "new_public_reference_ids": [
+      "ql3_maffchem"
+    ],
+    "new_fact_notes": [
+      "いずれもナス科の教材だがジャガイモと他二者の成分群は異なる。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0064"
+    ],
+    "ql004_reference_ids": [
+      "ql4_natural"
+    ],
+    "ql004_fact_notes": [
+      "ハシリドコロは高等植物の項目に収録される。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "林内の湿った斜面",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [
+      "QL5-0013",
+      "QL5-0014"
+    ],
+    "ql005_reference_ids": [
+      "ql3_datura",
+      "ql5_scopolia"
+    ],
+    "ql005_fact_notes": [
+      "ハシリドコロは多年草で肥大した根茎を持つ。食用判断には利用しない。",
+      "根茎は地下に伸びる茎であり、根や種子と区別する。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0196",
+      "QL7-0197",
+      "QL7-0198"
+    ],
+    "ql007_reference_ids": [
+      "ql3_datura"
+    ],
+    "ql007_fact_notes": [
+      "ハシリドコロはフキノトウと誤認された例がある。",
+      "トロパンアルカロイドを含み、根茎を持ち、山菜との誤認例がある。",
+      "根茎だけでは同定が難しいため、特徴を記録して専門家に確認する。"
+    ]
+  },
+  {
+    "id": "ok_canetoad",
+    "name": "オオヒキガエル（八重山の外来種教材）",
+    "internal_description": "耳腺の分泌物に毒性がある。ペットの誤食にも注意する。八重山の外来種対策を学ぶ仮想展示。",
+    "internal_source": "internal_d16_ok_canetoad",
+    "dictionary_ids": [
+      "bufadienolides"
+    ],
+    "new_question_ids": [
+      "QL3-0034"
+    ],
+    "new_public_reference_ids": [
+      "ql3_toad"
+    ],
+    "new_fact_notes": [
+      "国立環境研究所は在来捕食者への影響を懸念している。影響の程度は個別に検証する。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [],
+    "ql004_reference_ids": [],
+    "ql004_fact_notes": [],
+    "d27c_habitat": {
+      "habitats": [
+        "grass",
+        "wetland",
+        "riverbank"
+      ],
+      "label": "草地・水辺",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "internal_or_prior_only",
+    "ql005_question_ids": [
+      "QL5-0020",
+      "QL5-0034",
+      "QL5-0035",
+      "QL5-0036",
+      "QL5-0058"
+    ],
+    "ql005_reference_ids": [
+      "ql3_toad"
+    ],
+    "ql005_fact_notes": [
+      "国内の複数の島群に移入記録があり、地域ごとに時期や状況を整理する。",
+      "DBでは同じ対象の学名とシノニムとして併記している。",
+      "水中に紐状の卵塊が産まれる。観察のために野生の卵を採集・接触しない。",
+      "繁殖には降雨や気温が関わり、地域差があると記載されている。",
+      "無尾目の生活史には幼生から成体への変態が含まれる。模型は種を確定するものではない。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0199",
+      "QL7-0200",
+      "QL7-0201"
+    ],
+    "ql007_reference_ids": [
+      "ql3_toad"
+    ],
+    "ql007_fact_notes": [
+      "耳腺の分泌物に毒性があり、触れない。",
+      "外来種で耳腺に毒があり、ペットの誤食にも注意する。",
+      "捕獲数は努力量で変わるため、時間や人数を記録して比べる。"
+    ]
+  },
+  {
+    "id": "jp_pantherina",
+    "name": "テングタケ",
+    "internal_description": "イボテン酸やムシモールなどを含む毒キノコ。",
+    "internal_source": "internal_d16_jp_pantherina",
+    "dictionary_ids": [
+      "ibotenic"
+    ],
+    "new_question_ids": [
+      "QL3-0016"
+    ],
+    "new_public_reference_ids": [
+      "ql3_tengu"
+    ],
+    "new_fact_notes": [
+      "資料では広葉樹林の地上と説明する。類似種とは区別する。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0065"
+    ],
+    "ql004_reference_ids": [],
+    "ql004_fact_notes": [],
+    "d27c_habitat": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "林床",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "internal_or_prior_only",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0032",
+      "QL6-0033"
+    ],
+    "ql006_reference_ids": [
+      "ql3_tengu"
+    ],
+    "ql006_fact_notes": [
+      "傘、柄、つばなどが形態観察の項目。花弁は植物の構造である。",
+      "資料はイボテン酸をNMDA、ムシモールをGABA受容体のアゴニストとして説明する。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0202",
+      "QL7-0203",
+      "QL7-0204"
+    ],
+    "ql007_reference_ids": [
+      "ql3_tengu"
+    ],
+    "ql007_fact_notes": [
+      "イボテン酸やムシモールなどを含む。",
+      "広葉樹林に発生し、傘・柄・つばが形態の観察項目になる。",
+      "資料に書かれた内容と、そこから導いた推定は分けて記録する。"
+    ]
+  },
+  {
+    "id": "jp_hypholoma",
+    "name": "ニガクリタケ",
+    "internal_description": "食用キノコとの混同による中毒が報告されている。",
+    "internal_source": "internal_d16_jp_hypholoma",
+    "dictionary_ids": [
+      "fasciculol"
+    ],
+    "new_question_ids": [
+      "QL3-0002",
+      "QL3-0082"
+    ],
+    "new_public_reference_ids": [
+      "ql3_nigakuri"
+    ],
+    "new_fact_notes": [
+      "クリタケなどとの取り違えに注意が必要。外観による食用判定は行わない。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0066",
+      "QL4-0117"
+    ],
+    "ql004_reference_ids": [
+      "ql4_natural"
+    ],
+    "ql004_fact_notes": [
+      "厚労省はキノコの資料として掲載している。",
+      "モデル座標は現地の日照条件を示さない。実地の観察条件が別途必要。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "deadwood",
+        "forest"
+      ],
+      "label": "倒木・切株に束生",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [
+      "QL5-0006",
+      "QL5-0056"
+    ],
+    "ql005_reference_ids": [
+      "ql3_dokutsuru",
+      "ql3_nigakuri",
+      "ql4_logasset"
+    ],
+    "ql005_fact_notes": [
+      "両者は別の属である。中毒症状が類似する報告があっても分類上の同一性を意味しない。",
+      "曲面を平面へ投影した面積は実際の表面積とは異なる。密度を求める際は面積の定義が重要。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0205",
+      "QL7-0206",
+      "QL7-0207"
+    ],
+    "ql007_reference_ids": [
+      "ql3_nigakuri"
+    ],
+    "ql007_fact_notes": [
+      "ニガクリタケはクリタケとの誤認例が挙げられる。",
+      "菌類でクリタケ属に分類され、食用キノコとの混同が問題になる。",
+      "味は個人差があり同定の根拠にならないため、形態と資料で確認する。"
+    ]
+  },
+  {
+    "id": "jp_pleurocybella",
+    "name": "スギヒラタケ",
+    "internal_description": "食後の急性脳症が報告されている。原因毒の全容は未解明。",
+    "internal_source": "internal_d16_jp_pleurocybella",
+    "dictionary_ids": [
+      "pleurocybella_unknown"
+    ],
+    "new_question_ids": [
+      "QL3-0078"
+    ],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0029",
+      "QL4-0097",
+      "QL4-0116"
+    ],
+    "ql004_reference_ids": [
+      "ql4_pleuro"
+    ],
+    "ql004_fact_notes": [
+      "スギヒラタケはキノコ、すなわち菌類である。",
+      "症例報告は重要だが、原因物質の確定には別の根拠が必要。",
+      "倒木の形状は環境の理解に役立つが、樹種や実際の発生条件は別資料で確認する。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "deadwood"
+      ],
+      "label": "スギの枯れ木",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [
+      "QL5-0057"
+    ],
+    "ql005_reference_ids": [
+      "ql4_logasset"
+    ],
+    "ql005_fact_notes": [
+      "外形模型に内部の構造が保存されているとは限らない。内部の評価は別の観測が必要。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0208",
+      "QL7-0209",
+      "QL7-0210"
+    ],
+    "ql007_reference_ids": [
+      "ql4_pleuro"
+    ],
+    "ql007_fact_notes": [
+      "スギやマツなどの倒木や古株に発生する。",
+      "かつて食用とされたが健康被害が報告され、原因毒の全容は未解明。",
+      "症例の存在だけでは原因成分を確定できないため、別の根拠が必要。"
+    ]
+  },
+  {
+    "id": "jp_dokusasako",
+    "name": "ドクササコ",
+    "internal_description": "アクロメリン酸などが報告され、手足の強い痛みを伴う中毒がある。",
+    "internal_source": "internal_d16_jp_dokusasako",
+    "dictionary_ids": [
+      "acromelic"
+    ],
+    "new_question_ids": [
+      "QL3-0003",
+      "QL3-0004"
+    ],
+    "new_public_reference_ids": [
+      "ql3_dokusa"
+    ],
+    "new_fact_notes": [
+      "厚労省資料では秋に発生するとされる。季節は種同定の決め手ではない。",
+      "ドクササコでは末端紅痛症の報告がある。症状だけで原因の診断はできない。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0067"
+    ],
+    "ql004_reference_ids": [
+      "ql4_natural"
+    ],
+    "ql004_fact_notes": [
+      "ドクササコは毒キノコ。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "forest",
+        "grass"
+      ],
+      "label": "竹林・雑木林の落ち葉",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [
+      "QL5-0004"
+    ],
+    "ql005_reference_ids": [
+      "ql3_dokusa"
+    ],
+    "ql005_fact_notes": [
+      "形態の類似による候補検索と種同定は別の作業である。食用判定には使わない。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0211",
+      "QL7-0212",
+      "QL7-0213"
+    ],
+    "ql007_reference_ids": [
+      "ql3_dokusa"
+    ],
+    "ql007_fact_notes": [
+      "手足の末端の痛みや発赤を伴う中毒が知られる。",
+      "秋に広葉樹林や竹やぶの地上に発生し、アクロメリン酸が関係する。",
+      "発生環境を比べるには、植生や基質などの条件を記録する。"
+    ]
+  },
+  {
+    "id": "jp_digitalis",
+    "name": "ジギタリス",
+    "internal_description": "強心配糖体を含む有毒植物。",
+    "internal_source": "internal_d16_jp_digitalis",
+    "dictionary_ids": [
+      "cardiacglycosides"
+    ],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0026",
+      "QL4-0100"
+    ],
+    "ql004_reference_ids": [
+      "ql4_digitalis"
+    ],
+    "ql004_fact_notes": [
+      "ジギタリスは鐘のような花をつける。外見は安全性の判断基準ではない。",
+      "成分群には性質が異なる個別化合物が含まれる。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "garden"
+      ],
+      "label": "庭の植栽",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [
+      "QL5-0015",
+      "QL5-0016"
+    ],
+    "ql005_reference_ids": [
+      "ql5_digitalis"
+    ],
+    "ql005_fact_notes": [
+      "厚労省概要版は茎に鐘状の花が総状につくことを記載する。",
+      "資料は二年生または多年生の草本としている。"
+    ],
+    "ql006_question_ids": [
+      "QL6-0048"
+    ],
+    "ql006_reference_ids": [
+      "ql5_digitalis"
+    ],
+    "ql006_fact_notes": [
+      "模型では形と配置を観察できるが、成分の濃度は測定できない。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0214",
+      "QL7-0215",
+      "QL7-0216"
+    ],
+    "ql007_reference_ids": [
+      "ql4_digitalis"
+    ],
+    "ql007_fact_notes": [
+      "ジギタリスは鐘状の花をつける。",
+      "強心配糖体を含み、二年草または多年草で、観賞用に栽培される。",
+      "強心配糖体を含む植物は、食用植物と区別して管理する。"
+    ]
+  },
+  {
+    "id": "jp_oleander",
+    "name": "キョウチクトウ",
+    "internal_description": "強心配糖体を含む観賞植物。",
+    "internal_source": "internal_d16_jp_oleander",
+    "dictionary_ids": [
+      "cardiacglycosides"
+    ],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0027"
+    ],
+    "ql004_reference_ids": [
+      "ql4_digitalis"
+    ],
+    "ql004_fact_notes": [
+      "キョウチクトウは強心配糖体を含む観賞植物として記載される。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "garden",
+        "street"
+      ],
+      "label": "庭木・街路樹",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0025",
+      "QL6-0054"
+    ],
+    "ql006_reference_ids": [
+      "ql6_oleander"
+    ],
+    "ql006_fact_notes": [
+      "常緑樹木であり、草本や藻類とは異なる。",
+      "自治体資料ではキョウチクトウ科の木本として紹介される。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0217",
+      "QL7-0218",
+      "QL7-0219"
+    ],
+    "ql007_reference_ids": [
+      "ql4_digitalis"
+    ],
+    "ql007_fact_notes": [
+      "キョウチクトウは強心配糖体を含む観賞植物。",
+      "常緑の木本で観賞用に栽培され、強心配糖体を含む。",
+      "有毒植物の枝葉は食品と分け、口に入らないよう管理する。"
+    ]
+  },
+  {
+    "id": "jp_lilyvalley",
+    "name": "スズラン",
+    "internal_description": "強心配糖体を含む有毒植物。",
+    "internal_source": "internal_d16_jp_lilyvalley",
+    "dictionary_ids": [
+      "cardiacglycosides"
+    ],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0028"
+    ],
+    "ql004_reference_ids": [
+      "ql4_digitalis"
+    ],
+    "ql004_fact_notes": [
+      "厚労省資料は観賞用植物を食用植物から隔離して栽培するよう注意している。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "garden"
+      ],
+      "label": "庭の植栽",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0047",
+      "QL6-0053"
+    ],
+    "ql006_reference_ids": [
+      "plant",
+      "ql6_lily"
+    ],
+    "ql006_fact_notes": [
+      "葉と花は異なる器官で、それぞれの形態情報を残す。種や食用可否の判断には使わない。",
+      "資料は多年草で、白い花と赤い球状の液果を説明している。食用にはしない。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0220",
+      "QL7-0221",
+      "QL7-0222"
+    ],
+    "ql007_reference_ids": [
+      "ql6_lily"
+    ],
+    "ql007_fact_notes": [
+      "スズランは白い鐘形の花をつける。",
+      "強心配糖体を含む多年草で、観賞用に栽培される。",
+      "観賞用の有毒植物は、食用植物と区画・表示を分けて管理する。"
+    ]
+  },
+  {
+    "id": "ok_parrotfish",
+    "name": "アオブダイの自然毒",
+    "internal_description": "パリトキシン様毒による食中毒の原因魚として報告されている。",
+    "internal_source": "internal_d16_ok_parrotfish",
+    "dictionary_ids": [
+      "palytoxinlike"
+    ],
+    "new_question_ids": [
+      "QL3-0066"
+    ],
+    "new_public_reference_ids": [
+      "ql3_palytoxin"
+    ],
+    "new_fact_notes": [
+      "共通する中毒分類があっても魚類の分類は異なる。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0068"
+    ],
+    "ql004_reference_ids": [
+      "ql4_natural"
+    ],
+    "ql004_fact_notes": [
+      "アオブダイは魚類の自然毒教材。"
+    ],
+    "d27c_habitat": null,
+    "d27c_class": "exhibit",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0055"
+    ],
+    "ql006_reference_ids": [
+      "ql3_palytoxin"
+    ],
+    "ql006_fact_notes": [
+      "アオブダイはブダイ科、ハコフグはハコフグ科として記載される。食品安全上の同じ項目に載っていても分類は異なる。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0313",
+      "QL7-0314",
+      "QL7-0315"
+    ],
+    "ql007_reference_ids": [
+      "ql3_palytoxin"
+    ],
+    "ql007_fact_notes": [
+      "パリトキシン様毒による食中毒の原因魚として報告されている。",
+      "魚類でブダイ科に分類され、パリトキシン様毒が関係する。",
+      "魚種と科は別の情報なので、分けて記録する。"
+    ]
+  },
+  {
+    "id": "ok_boxfish",
+    "name": "ハコフグの自然毒",
+    "internal_description": "パリトキシン様毒による食中毒の報告がある。",
+    "internal_source": "internal_d16_ok_boxfish",
+    "dictionary_ids": [
+      "palytoxinlike"
+    ],
+    "new_question_ids": [
+      "QL3-0066",
+      "QL3-0067"
+    ],
+    "new_public_reference_ids": [
+      "ql3_natural",
+      "ql3_palytoxin"
+    ],
+    "new_fact_notes": [
+      "共通する中毒分類があっても魚類の分類は異なる。",
+      "厚労省のリスク分類はフグ毒とパリトキシン様毒を別項目にしている。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0069"
+    ],
+    "ql004_reference_ids": [],
+    "ql004_fact_notes": [],
+    "d27c_habitat": null,
+    "d27c_class": "exhibit",
+    "ql004_status": "internal_or_prior_only",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0056"
+    ],
+    "ql006_reference_ids": [
+      "ql3_palytoxin"
+    ],
+    "ql006_fact_notes": [
+      "横紋筋融解症は筋組織の障害に関する病態名であり、原因物質の名前ではない。症状から自己診断はできない。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0316",
+      "QL7-0317",
+      "QL7-0318"
+    ],
+    "ql007_reference_ids": [
+      "ql3_palytoxin"
+    ],
+    "ql007_fact_notes": [
+      "パリトキシン様毒による食中毒の報告がある。",
+      "魚類でハコフグ科に分類され、パリトキシン様毒が関係する。",
+      "魚の分類と食べた部位を確認して記録する。"
+    ]
+  },
+  {
+    "id": "jp_neptunea",
+    "name": "エゾバイ科巻貝の自然毒",
+    "internal_description": "一部のエゾバイ科巻貝では唾液腺毒テトラミンが問題となる。仮想食品展示。",
+    "internal_source": "internal_d16_jp_neptunea",
+    "dictionary_ids": [
+      "tetramine"
+    ],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0042",
+      "QL4-0045",
+      "QL4-0046"
+    ],
+    "ql004_reference_ids": [
+      "ql4_kinshibai",
+      "ql4_neptunea"
+    ],
+    "ql004_fact_notes": [
+      "巻貝の食品安全資料には異なる自然毒の項目がある。",
+      "テトラミンは食品安全資料が扱う成分名。",
+      "エゾボラ属には寒海性が多い一方で暖流海域の例もある。"
+    ],
+    "d27c_habitat": null,
+    "d27c_class": "exhibit",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0319",
+      "QL7-0320",
+      "QL7-0321"
+    ],
+    "ql007_reference_ids": [
+      "ql4_neptunea"
+    ],
+    "ql007_fact_notes": [
+      "一部のエゾバイ科巻貝では唾液腺のテトラミンが問題となる。",
+      "巻貝で唾液腺のテトラミンが問題となる。魚類ではない。",
+      "加熱で唾液腺の成分が煮汁へ移ることがあるため、煮汁の扱いも記録する。"
+    ]
+  },
+  {
+    "id": "d17_entoloma",
+    "name": "クサウラベニタケ",
+    "internal_description": "食用キノコと混同されることがあり、消化器症状を起こす。 仮想学習展示。",
+    "internal_source": "internal_d17_d17_entoloma",
+    "dictionary_ids": [],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0031",
+      "QL4-0032",
+      "QL4-0101"
+    ],
+    "ql004_reference_ids": [
+      "ql4_entoloma"
+    ],
+    "ql004_fact_notes": [
+      "資料は夏から秋を発生時期としている。季節だけで食用判定はしない。",
+      "同じ分類でも成長によって形態が変わるため、段階を記録する。",
+      "キノコの傘の裏側にある薄い板状の構造をひだと呼ぶ。外見だけで食用の判断はしない。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "林床",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0223",
+      "QL7-0224",
+      "QL7-0225"
+    ],
+    "ql007_reference_ids": [
+      "ql4_entoloma"
+    ],
+    "ql007_fact_notes": [
+      "成熟に伴うひだの色の変化が記録されている。",
+      "夏から秋に発生し、傘の色に幅があり、消化器症状を起こす。",
+      "症状と食事の時間関係を確認するため、時刻を記録する。"
+    ]
+  },
+  {
+    "id": "d17_verna",
+    "name": "シロタマゴテングタケ",
+    "internal_description": "重い中毒を起こすキノコ。白い外見は安全性を示さない。 仮想学習展示。",
+    "internal_source": "internal_d17_d17_verna",
+    "dictionary_ids": [
+      "amatoxin"
+    ],
+    "new_question_ids": [
+      "QL3-0015"
+    ],
+    "new_public_reference_ids": [
+      "ql3_dokutsuru",
+      "ql3_shiro"
+    ],
+    "new_fact_notes": [
+      "いずれも森林の地上に生えることが記載される。環境だけで種は識別できない。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0070"
+    ],
+    "ql004_reference_ids": [
+      "ql4_natural"
+    ],
+    "ql004_fact_notes": [
+      "自然毒資料ではキノコとして紹介される。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "林床（外生菌根）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0226",
+      "QL7-0227",
+      "QL7-0228"
+    ],
+    "ql007_reference_ids": [
+      "ql3_shiro"
+    ],
+    "ql007_fact_notes": [
+      "白い外見は安全性を示さず、重い中毒を起こすことがある。",
+      "アマトキシン類を含み、森林の地上に発生し、重い中毒を起こす。",
+      "白いテングタケ属には近縁種があり、写真だけでの同定は難しい。"
+    ]
+  },
+  {
+    "id": "d17_tamago",
+    "name": "タマゴタケモドキ",
+    "internal_description": "食用種との混同に注意が必要な毒キノコ。 仮想学習展示。",
+    "internal_source": "internal_d17_d17_tamago",
+    "dictionary_ids": [],
+    "new_question_ids": [
+      "QL3-0013",
+      "QL3-0014"
+    ],
+    "new_public_reference_ids": [
+      "ql3_shiro",
+      "ql3_tamago"
+    ],
+    "new_fact_notes": [
+      "資料の分類ではいずれもテングタケ属。属が同じでも種は区別する。",
+      "厚労省資料にはアマトキシン類などが記載されている。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0071"
+    ],
+    "ql004_reference_ids": [],
+    "ql004_fact_notes": [],
+    "d27c_habitat": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "林床",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "internal_or_prior_only",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0229",
+      "QL7-0230",
+      "QL7-0231"
+    ],
+    "ql007_reference_ids": [
+      "ql3_tamago"
+    ],
+    "ql007_fact_notes": [
+      "食用のタマゴタケとの混同に注意が必要な毒キノコ。",
+      "テングタケ属の有毒キノコで、アマトキシン類を含み、食用種との混同に注意する。",
+      "写真は特徴の学習に役立つが、食用の保証にはならない。"
+    ]
+  },
+  {
+    "id": "d17_boletus",
+    "name": "ドクヤマドリ",
+    "internal_description": "野生のイグチ類にも食中毒を起こす種類がある。 仮想学習展示。",
+    "internal_source": "internal_d17_d17_boletus",
+    "dictionary_ids": [],
+    "new_question_ids": [
+      "QL3-0008"
+    ],
+    "new_public_reference_ids": [
+      "ql3_boletus"
+    ],
+    "new_fact_notes": [
+      "厚労省資料は亜高山帯の針葉樹林を発生場所として挙げる。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0072"
+    ],
+    "ql004_reference_ids": [
+      "ql4_natural"
+    ],
+    "ql004_fact_notes": [
+      "ドクヤマドリはキノコである。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "林床（外生菌根）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [
+      "QL5-0033"
+    ],
+    "ql005_reference_ids": [
+      "ql3_boletus",
+      "ql3_tsuki"
+    ],
+    "ql005_fact_notes": [
+      "ドクヤマドリは林床、ツキヨタケは木質部に発生する記載がある。実地の食用判定には使わない。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0232",
+      "QL7-0233",
+      "QL7-0234"
+    ],
+    "ql007_reference_ids": [
+      "ql3_boletus"
+    ],
+    "ql007_fact_notes": [
+      "イグチ類にも食中毒を起こす種類がある。",
+      "イグチ類で亜高山帯の針葉樹林に発生し、食中毒を起こす。",
+      "色は手がかりの一つにすぎず、食用可否の判断には使わない。"
+    ]
+  },
+  {
+    "id": "d17_russula",
+    "name": "ニセクロハツ",
+    "internal_description": "重い中毒を起こすことがある。 仮想学習展示。",
+    "internal_source": "internal_d17_d17_russula",
+    "dictionary_ids": [
+      "russula_effect",
+      "cyclopropene"
+    ],
+    "new_question_ids": [
+      "QL3-0006",
+      "QL3-0007"
+    ],
+    "new_public_reference_ids": [
+      "ql3_russula"
+    ],
+    "new_fact_notes": [
+      "資料にはツブラジイのある地上と記される。樹木だけでキノコを同定できない。",
+      "筋組織の障害に関する検査指標は形態分類や食用判定の指標とは異なる。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0073"
+    ],
+    "ql004_reference_ids": [
+      "ql4_natural"
+    ],
+    "ql004_fact_notes": [
+      "厚労省は毒キノコとして掲載している。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "forest"
+      ],
+      "label": "林床（外生菌根）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [
+      "QL5-0005"
+    ],
+    "ql005_reference_ids": [
+      "ql3_russula"
+    ],
+    "ql005_fact_notes": [
+      "厚労省資料も旧報告の一部を近縁種と考えている。標本同定の変更は成分記録の解釈に関係する。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0235",
+      "QL7-0236",
+      "QL7-0237"
+    ],
+    "ql007_reference_ids": [
+      "ql3_russula"
+    ],
+    "ql007_fact_notes": [
+      "筋組織の障害を起こすことがある。",
+      "ツブラジイの林に発生し、シクロプロペンカルボン酸が関係し、重い中毒を起こす。",
+      "同定の変化をたどれるよう、当時の記録と再評価を併記する。"
+    ]
+  },
+  {
+    "id": "d17_scleroderma",
+    "name": "ニセショウロ",
+    "internal_description": "食用のショウロと混同されることがある毒キノコ。 仮想学習展示。",
+    "internal_source": "internal_d17_d17_scleroderma",
+    "dictionary_ids": [],
+    "new_question_ids": [
+      "QL3-0009",
+      "QL3-0083"
+    ],
+    "new_public_reference_ids": [
+      "ql3_sclero"
+    ],
+    "new_fact_notes": [
+      "資料では地上でまとまって発生するとされる。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0074"
+    ],
+    "ql004_reference_ids": [],
+    "ql004_fact_notes": [],
+    "d27c_habitat": {
+      "habitats": [
+        "forest",
+        "grass"
+      ],
+      "label": "林縁の裸地・砂地",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "internal_or_prior_only",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0238",
+      "QL7-0239",
+      "QL7-0240"
+    ],
+    "ql007_reference_ids": [
+      "ql3_sclero"
+    ],
+    "ql007_fact_notes": [
+      "食用のショウロと混同されることがある毒キノコ。",
+      "菌類で地表に発生し、食用キノコとの混同に注意する。",
+      "群生していても種が同じとは限らないため、個体ごとに記録する。"
+    ]
+  },
+  {
+    "id": "d17_tricholoma",
+    "name": "ネズミシメジ",
+    "internal_description": "食用のシメジ類に似た毒キノコ。 仮想学習展示。",
+    "internal_source": "internal_d17_d17_tricholoma",
+    "dictionary_ids": [],
+    "new_question_ids": [
+      "QL3-0010",
+      "QL3-0012"
+    ],
+    "new_public_reference_ids": [
+      "ql3_haiiro",
+      "ql3_nezumi"
+    ],
+    "new_fact_notes": [
+      "資料では針葉樹のある地上を発生場所としている。",
+      "成分の存在は因果関係の確定を意味しない。原因毒の不確実性を明示する。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0075"
+    ],
+    "ql004_reference_ids": [],
+    "ql004_fact_notes": [],
+    "d27c_habitat": {
+      "habitats": [
+        "forest",
+        "grass"
+      ],
+      "label": "林床・草地",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "internal_or_prior_only",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0241",
+      "QL7-0242",
+      "QL7-0243"
+    ],
+    "ql007_reference_ids": [
+      "ql3_nezumi"
+    ],
+    "ql007_fact_notes": [
+      "マツなどの針葉樹林の地表に発生する。",
+      "菌類で食用のシメジ類と混同され、針葉樹林の地表に発生する。",
+      "検出された成分と、原因毒の確定は別の段階として記録する。"
+    ]
+  },
+  {
+    "id": "d17_clitocybe",
+    "name": "ハイイロシメジ",
+    "internal_description": "食後に消化器症状が起こることがある。 仮想学習展示。",
+    "internal_source": "internal_d17_d17_clitocybe",
+    "dictionary_ids": [],
+    "new_question_ids": [
+      "QL3-0011",
+      "QL3-0012"
+    ],
+    "new_public_reference_ids": [
+      "ql3_haiiro",
+      "ql3_nezumi"
+    ],
+    "new_fact_notes": [
+      "落葉の多い地面に発生することがある。",
+      "成分の存在は因果関係の確定を意味しない。原因毒の不確実性を明示する。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0076"
+    ],
+    "ql004_reference_ids": [],
+    "ql004_fact_notes": [],
+    "d27c_habitat": {
+      "habitats": [
+        "forest",
+        "grass"
+      ],
+      "label": "林床・草地（菌輪）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "internal_or_prior_only",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0034"
+    ],
+    "ql006_reference_ids": [
+      "ql3_haiiro"
+    ],
+    "ql006_fact_notes": [
+      "1÷10=10%、5÷5=100%。記録対象内の割合であり、一般的な発症確率ではない。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0244",
+      "QL7-0245",
+      "QL7-0246"
+    ],
+    "ql007_reference_ids": [
+      "ql3_haiiro"
+    ],
+    "ql007_fact_notes": [
+      "食後に消化器症状が起こることがある。",
+      "落ち葉の多い地面に発生し、食後の消化器症状が報告される。",
+      "割合を出すには摂食者数が必要で、分母がない場合は出せない。"
+    ]
+  },
+  {
+    "id": "d17_psilocybe",
+    "name": "ヒカゲシビレタケ",
+    "internal_description": "神経・精神の働きに影響する毒性があり、野生のものを口にしない。 仮想学習展示。",
+    "internal_source": "internal_d17_d17_psilocybe",
+    "dictionary_ids": [],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0077",
+      "QL4-0108"
+    ],
+    "ql004_reference_ids": [
+      "ql4_psilocybe"
+    ],
+    "ql004_fact_notes": [
+      "法令上の規制と生物学・毒性の説明は別々に管理すべきである。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "deadwood",
+        "grass"
+      ],
+      "label": "腐朽した木片・草地",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0057"
+    ],
+    "ql006_reference_ids": [
+      "ql4_psilocybe"
+    ],
+    "ql006_fact_notes": [
+      "報告件数が0でも生物の不在や安全性、規制の変更は示さない。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0247",
+      "QL7-0248",
+      "QL7-0249"
+    ],
+    "ql007_reference_ids": [
+      "ql4_psilocybe"
+    ],
+    "ql007_fact_notes": [
+      "神経・精神の働きに影響する毒性がある。",
+      "野生のものを口にせず、法令の規制もあり、神経・精神に影響する。",
+      "0件はその集計の範囲での結果であり、全体の発生がないとは言えない。"
+    ]
+  },
+  {
+    "id": "d17_galerina",
+    "name": "ヒメアジロガサ",
+    "internal_description": "重い中毒に関連するキノコ。 仮想学習展示。",
+    "internal_source": "internal_d17_d17_galerina",
+    "dictionary_ids": [
+      "amatoxin"
+    ],
+    "new_question_ids": [
+      "QL3-0018"
+    ],
+    "new_public_reference_ids": [
+      "ql3_galerina"
+    ],
+    "new_fact_notes": [
+      "混在する異種のキノコがあるため、環境情報は個体の分類と別に保持する。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0078"
+    ],
+    "ql004_reference_ids": [],
+    "ql004_fact_notes": [],
+    "d27c_habitat": {
+      "habitats": [
+        "deadwood",
+        "forest"
+      ],
+      "label": "コケ・腐朽木",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "internal_or_prior_only",
+    "ql005_question_ids": [
+      "QL5-0032"
+    ],
+    "ql005_reference_ids": [
+      "ql3_dokutsuru",
+      "ql3_galerina"
+    ],
+    "ql005_fact_notes": [
+      "厚労省資料では前者をゲコガサタケ属、後者をテングタケ属としている。分類と毒の性質は独立して扱う。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0250",
+      "QL7-0251",
+      "QL7-0252"
+    ],
+    "ql007_reference_ids": [
+      "ql3_galerina"
+    ],
+    "ql007_fact_notes": [
+      "アマトキシン類を含む重い中毒に関連するキノコ。",
+      "ドクツルタケと同じアマトキシン類を含み、小型で混在することがある。",
+      "混在している場合、個体ごとの同定と場所を分けて記録する。"
+    ]
+  },
+  {
+    "id": "d17_hydrangea",
+    "name": "アジサイ",
+    "internal_description": "葉を食品の飾りに用いた際の中毒事例があり、原因成分は確定していない。 仮想学習展示。",
+    "internal_source": "internal_d17_d17_hydrangea",
+    "dictionary_ids": [
+      "hydrangea_unknown"
+    ],
+    "new_question_ids": [
+      "QL3-0047",
+      "QL3-0049",
+      "QL3-0050"
+    ],
+    "new_public_reference_ids": [
+      "ql3_ajisai",
+      "ql3_amacha"
+    ],
+    "new_fact_notes": [
+      "両者はアジサイ属に関連する。アマチャの栽培名と分類学上の名称には注意が必要。",
+      "アジサイの資料は落葉低木と記載している。",
+      "分類体系を明記するとアジサイ科。旧分類体系とは異なる場合がある。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [],
+    "ql004_reference_ids": [],
+    "ql004_fact_notes": [],
+    "d27c_habitat": {
+      "habitats": [
+        "garden"
+      ],
+      "label": "庭の植栽",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "internal_or_prior_only",
+    "ql005_question_ids": [
+      "QL5-0027",
+      "QL5-0028",
+      "QL5-0029"
+    ],
+    "ql005_reference_ids": [
+      "ql3_ajisai"
+    ],
+    "ql005_fact_notes": [
+      "資料ではガクアジサイから改良された園芸植物として説明している。",
+      "資料では葉の周囲が鋸歯状と説明される。種同定は葉の縁だけでは行わない。",
+      "分類体系による科の扱いの違いが資料にも併記されている。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0253",
+      "QL7-0254",
+      "QL7-0255"
+    ],
+    "ql007_reference_ids": [
+      "ql3_ajisai"
+    ],
+    "ql007_fact_notes": [
+      "アジサイの葉を食品の飾りに用いた中毒事例があり、食べない。",
+      "落葉低木でアジサイ科、原因成分が確定していない中毒事例がある。",
+      "原因が確定していない場合は、未確定と明記して出典を示す。"
+    ]
+  },
+  {
+    "id": "d17_amacha",
+    "name": "アマチャ",
+    "internal_description": "アマチャによる中毒事例があり、原因の詳細は不明。 仮想学習展示。",
+    "internal_source": "internal_d17_d17_amacha",
+    "dictionary_ids": [
+      "hydrangea_unknown"
+    ],
+    "new_question_ids": [
+      "QL3-0047",
+      "QL3-0048"
+    ],
+    "new_public_reference_ids": [
+      "ql3_ajisai",
+      "ql3_amacha"
+    ],
+    "new_fact_notes": [
+      "両者はアジサイ属に関連する。アマチャの栽培名と分類学上の名称には注意が必要。",
+      "一般に使われる名称の範囲と分類学上の名称が一致しないことがある。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0079"
+    ],
+    "ql004_reference_ids": [
+      "ql4_natural"
+    ],
+    "ql004_fact_notes": [
+      "アマチャは高等植物の自然毒資料に含まれる。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "garden"
+      ],
+      "label": "庭の植栽",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0256",
+      "QL7-0257",
+      "QL7-0258"
+    ],
+    "ql007_reference_ids": [
+      "ql4_natural"
+    ],
+    "ql007_fact_notes": [
+      "アマチャとアジサイは同じアジサイ属として扱われる。",
+      "高等植物でアジサイ属に含まれ、中毒事例が報告されている。",
+      "流通名と分類学上の名称を別の欄にして対応を記録する。"
+    ]
+  },
+  {
+    "id": "d17_gelsemium",
+    "name": "カロライナジャスミン",
+    "internal_description": "有毒な観賞植物であり、食用のジャスミンと同じではない。 仮想学習展示。",
+    "internal_source": "internal_d17_d17_gelsemium",
+    "dictionary_ids": [
+      "gelsemiumalk"
+    ],
+    "new_question_ids": [
+      "QL3-0028"
+    ],
+    "new_public_reference_ids": [
+      "ql3_gelse"
+    ],
+    "new_fact_notes": [
+      "資料ではつる性の常緑の低木と説明される。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0080"
+    ],
+    "ql004_reference_ids": [
+      "ql4_natural"
+    ],
+    "ql004_fact_notes": [
+      "カロライナジャスミンは有毒な観賞植物で、食用のジャスミンと同一ではない。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "garden"
+      ],
+      "label": "庭の植栽（つる性）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0028"
+    ],
+    "ql006_reference_ids": [
+      "ql3_gelse"
+    ],
+    "ql006_fact_notes": [
+      "厚労省資料ではインドールアルカロイドとされる。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0259",
+      "QL7-0260",
+      "QL7-0261"
+    ],
+    "ql007_reference_ids": [
+      "ql3_gelse"
+    ],
+    "ql007_fact_notes": [
+      "食用のジャスミンとは別の植物で、混同しない。",
+      "つる性の常緑低木でインドールアルカロイドを含み、観賞用に栽培される。",
+      "和名が似ていても別の植物があるため、学名で照合する。"
+    ]
+  },
+  {
+    "id": "d17_rhododendron",
+    "name": "シャクナゲ",
+    "internal_description": "グラヤノトキシン類を含む有毒植物。 仮想学習展示。",
+    "internal_source": "internal_d17_d17_rhododendron",
+    "dictionary_ids": [
+      "grayanotoxin"
+    ],
+    "new_question_ids": [
+      "QL3-0029"
+    ],
+    "new_public_reference_ids": [
+      "ql3_rhodo"
+    ],
+    "new_fact_notes": [
+      "厚労省資料は北海道から九州と記載する。個々の種の分布は異なる。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0081"
+    ],
+    "ql004_reference_ids": [
+      "ql4_natural"
+    ],
+    "ql004_fact_notes": [
+      "シャクナゲは高等植物の項目に掲載される。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "garden",
+        "forest"
+      ],
+      "label": "庭木・山地の林縁",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0029",
+      "QL6-0030"
+    ],
+    "ql006_reference_ids": [
+      "ql3_rhodo"
+    ],
+    "ql006_fact_notes": [
+      "ツツジ科ツツジ属の一群として説明される。",
+      "両者にグラヤノトキシン類が関連すると資料は記載する。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0262",
+      "QL7-0263",
+      "QL7-0264"
+    ],
+    "ql007_reference_ids": [
+      "ql3_rhodo"
+    ],
+    "ql007_fact_notes": [
+      "グラヤノトキシン類を含む有毒植物。",
+      "ツツジ属の一群で北海道から九州まで分布し、観賞用に栽培される。",
+      "共通する成分があっても植物は別であり、共通点と違いを分けて記録する。"
+    ]
+  },
+  {
+    "id": "d17_zephyranthes",
+    "name": "タマスダレ",
+    "internal_description": "ヒガンバナ科の有毒植物。食用植物と混同しない。 仮想学習展示。",
+    "internal_source": "internal_d17_d17_zephyranthes",
+    "dictionary_ids": [
+      "lycorine"
+    ],
+    "new_question_ids": [
+      "QL3-0056",
+      "QL3-0057"
+    ],
+    "new_public_reference_ids": [
+      "ql3_tamasudare"
+    ],
+    "new_fact_notes": [
+      "資料では南米ペルー原産とされる。",
+      "資料はニラやノビルと栽培場所を分けることを勧めている。外見からの食用判定はしない。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0082"
+    ],
+    "ql004_reference_ids": [],
+    "ql004_fact_notes": [],
+    "d27c_habitat": {
+      "habitats": [
+        "garden",
+        "grass"
+      ],
+      "label": "庭・道ばた",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "internal_or_prior_only",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0265",
+      "QL7-0266",
+      "QL7-0267"
+    ],
+    "ql007_reference_ids": [
+      "ql3_tamasudare"
+    ],
+    "ql007_fact_notes": [
+      "タマスダレはヒガンバナ科の植物。",
+      "南米ペルー原産で観賞用に栽培され、ニラやノビルとの誤認例がある。",
+      "葉だけでは似た植物があるため、花の時期や葉の特徴を確認する。"
+    ]
+  },
+  {
+    "id": "d17_brugmansia",
+    "name": "キダチチョウセンアサガオ",
+    "internal_description": "トロパンアルカロイドを含む有毒植物。 仮想学習展示。",
+    "internal_source": "internal_d17_d17_brugmansia",
+    "dictionary_ids": [
+      "tropane"
+    ],
+    "new_question_ids": [
+      "QL3-0062"
+    ],
+    "new_public_reference_ids": [
+      "ql3_brug"
+    ],
+    "new_fact_notes": [
+      "資料は中南米の熱帯高地原産と記載する。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0083"
+    ],
+    "ql004_reference_ids": [
+      "ql4_natural"
+    ],
+    "ql004_fact_notes": [
+      "厚労省ではチョウセンアサガオ類の植物として扱う。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "garden"
+      ],
+      "label": "庭の植栽（低木）",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0026",
+      "QL6-0027"
+    ],
+    "ql006_reference_ids": [
+      "ql3_brug",
+      "ql3_gelse",
+      "ql6_oleander"
+    ],
+    "ql006_fact_notes": [
+      "花が下に垂れる漏斗形が資料に記される。",
+      "キダチチョウセンアサガオ、キョウチクトウ、カロライナジャスミンの資料を区別する。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0268",
+      "QL7-0269",
+      "QL7-0270"
+    ],
+    "ql007_reference_ids": [
+      "ql3_brug"
+    ],
+    "ql007_fact_notes": [
+      "キダチチョウセンアサガオは下向きの漏斗形の花をつける。",
+      "中南米の熱帯高地原産でトロパンアルカロイドを含み、観賞用に栽培される。",
+      "属が異なるため、属名を確認して別の分類として記録する。"
+    ]
+  },
+  {
+    "id": "d17_arisaema",
+    "name": "テンナンショウ類",
+    "internal_description": "シュウ酸カルシウムの針状結晶などによる刺激性がある。 仮想学習展示。",
+    "internal_source": "internal_d17_d17_arisaema",
+    "dictionary_ids": [
+      "oxalate"
+    ],
+    "new_question_ids": [
+      "QL3-0021",
+      "QL3-0022"
+    ],
+    "new_public_reference_ids": [
+      "ql3_tennan"
+    ],
+    "new_fact_notes": [
+      "属として全国に広い分布がある。個々の種の分布は別途確認する。",
+      "分類の精度は根拠の粒度と一致させる。属の模型では特定種を証明できない。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0084"
+    ],
+    "ql004_reference_ids": [
+      "ql4_natural"
+    ],
+    "ql004_fact_notes": [
+      "テンナンショウ類は高等植物として掲載される。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "forest",
+        "grass"
+      ],
+      "label": "林床",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0271",
+      "QL7-0272",
+      "QL7-0273"
+    ],
+    "ql007_reference_ids": [
+      "ql3_tennan"
+    ],
+    "ql007_fact_notes": [
+      "シュウ酸カルシウムの針状結晶などによる刺激性がある。",
+      "サトイモ科で北海道から沖縄まで広く分布し、山菜との誤認に注意する。",
+      "種を特定できない模型は、属の一般模型と明記する。"
+    ]
+  },
+  {
+    "id": "d17_conium",
+    "name": "ドクニンジン",
+    "internal_description": "コニインなどを含む有毒植物。 仮想学習展示。",
+    "internal_source": "internal_d17_d17_conium",
+    "dictionary_ids": [
+      "coniine"
+    ],
+    "new_question_ids": [
+      "QL3-0061"
+    ],
+    "new_public_reference_ids": [
+      "ql3_conium"
+    ],
+    "new_fact_notes": [
+      "厚労省資料ではシャクの生育地との競合の可能性が指摘される。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0085"
+    ],
+    "ql004_reference_ids": [
+      "ql4_natural"
+    ],
+    "ql004_fact_notes": [
+      "ドクニンジンは高等植物の自然毒資料に含まれる。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "grass",
+        "riverbank",
+        "wetland"
+      ],
+      "label": "草地・水辺",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0274",
+      "QL7-0275",
+      "QL7-0276"
+    ],
+    "ql007_reference_ids": [
+      "ql3_conium"
+    ],
+    "ql007_fact_notes": [
+      "ドクニンジンはコニインなどを含む有毒植物。",
+      "セリ科で、食用野草のシャクとの競合が懸念され、山菜との誤認に注意する。",
+      "両者は別の植物で成分群も異なるため、情報を別々に記録する。"
+    ]
+  },
+  {
+    "id": "d17_symplocarpus",
+    "name": "ヒメザゼンソウ",
+    "internal_description": "有毒植物の一つで、山菜と混同しない。 仮想学習展示。",
+    "internal_source": "internal_d17_d17_symplocarpus",
+    "dictionary_ids": [],
+    "new_question_ids": [
+      "QL3-0051",
+      "QL3-0052"
+    ],
+    "new_public_reference_ids": [
+      "ql3_himezazen"
+    ],
+    "new_fact_notes": [
+      "資料ではサトイモ科ザゼンソウ属とされる。",
+      "湿地や湿った林縁が資料に示される。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [],
+    "ql004_reference_ids": [],
+    "ql004_fact_notes": [],
+    "d27c_habitat": {
+      "habitats": [
+        "wetland"
+      ],
+      "label": "湿原・湿地",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "internal_or_prior_only",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0031"
+    ],
+    "ql006_reference_ids": [
+      "ql3_himezazen"
+    ],
+    "ql006_fact_notes": [
+      "厚労省資料にはウルイとの誤認事例がある。外見だけで食用と判断しない。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0277",
+      "QL7-0278",
+      "QL7-0279"
+    ],
+    "ql007_reference_ids": [
+      "ql3_himezazen"
+    ],
+    "ql007_fact_notes": [
+      "ヒメザゼンソウはサトイモ科の植物。",
+      "湿った林縁に生えるサトイモ科の植物で、ウルイとの誤認例がある。",
+      "採取時の判断と最終的な分類を分けて記録する。"
+    ]
+  },
+  {
+    "id": "d17_runnerbean",
+    "name": "ベニバナインゲンの自然毒",
+    "internal_description": "不十分な調理によるレクチンの食中毒リスクがある。 仮想学習展示。",
+    "internal_source": "internal_d17_d17_runnerbean",
+    "dictionary_ids": [
+      "lectin"
+    ],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0033",
+      "QL4-0034",
+      "QL4-0035"
+    ],
+    "ql004_reference_ids": [
+      "ql4_bean",
+      "ql4_natural"
+    ],
+    "ql004_fact_notes": [
+      "白花豆として利用される豆類で、食品安全上の注意がある。",
+      "レクチンは糖と結合するタンパク質の総称。",
+      "食品ごとに毒成分の性質や安全管理が異なる。"
+    ],
+    "d27c_habitat": null,
+    "d27c_class": "exhibit",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0280",
+      "QL7-0281",
+      "QL7-0282"
+    ],
+    "ql007_reference_ids": [
+      "ql4_bean"
+    ],
+    "ql007_fact_notes": [
+      "不十分な調理によるレクチンの食中毒リスクがある。",
+      "豆類でレクチンが関係し、十分な加熱調理が重要。",
+      "加熱時間や調理方法がリスクに関係するため、条件を記録する。"
+    ]
+  },
+  {
+    "id": "d17_nagazuka",
+    "name": "ナガズカの自然毒",
+    "internal_description": "卵巣毒による食中毒が知られている。 仮想の食品安全展示。",
+    "internal_source": "internal_d17_d17_nagazuka",
+    "dictionary_ids": [
+      "ovarytoxin"
+    ],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0036",
+      "QL4-0037"
+    ],
+    "ql004_reference_ids": [
+      "ql4_nagazuka"
+    ],
+    "ql004_fact_notes": [
+      "ナガズカは魚類で、厚労省の卵巣毒資料に掲載される。",
+      "発生件数には食品の流通・利用なども影響し得る。件数だけで毒性の変化を断定できない。"
+    ],
+    "d27c_habitat": null,
+    "d27c_class": "exhibit",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0283",
+      "QL7-0284",
+      "QL7-0285"
+    ],
+    "ql007_reference_ids": [
+      "ql4_nagazuka"
+    ],
+    "ql007_fact_notes": [
+      "卵巣毒による食中毒が知られている。",
+      "魚類で卵巣毒が知られ、食品安全の教材として扱われる。",
+      "部位によってリスクが異なるため、部位を独立して記録する。"
+    ]
+  },
+  {
+    "id": "d17_carp",
+    "name": "コイの胆のう毒",
+    "internal_description": "胆のうの摂取による中毒が知られている。通常の食用魚全体を毒魚とみなさない。 仮想の食品安全展示。",
+    "internal_source": "internal_d17_d17_carp",
+    "dictionary_ids": [
+      "biletox"
+    ],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0038",
+      "QL4-0098"
+    ],
+    "ql004_reference_ids": [
+      "ql4_carp"
+    ],
+    "ql004_fact_notes": [
+      "コイは魚類で、コイ科魚類の食品安全資料がある。",
+      "伝承や利用歴は安全性や有効性の証明ではない。健康被害の資料を別に扱う。"
+    ],
+    "d27c_habitat": null,
+    "d27c_class": "exhibit",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0286",
+      "QL7-0287",
+      "QL7-0288",
+      "QL7-0324"
+    ],
+    "ql007_reference_ids": [
+      "ql3_eel",
+      "ql4_carp",
+      "ql4_ishinagi"
+    ],
+    "ql007_fact_notes": [
+      "胆のうの摂取による中毒が知られており、食べない。",
+      "胆のうの摂取による中毒が知られ、通常の食用とは区別する。",
+      "歴史的な利用と、安全性の根拠は分けて記載する。",
+      "コイは胆のう、ウナギ類は血清、イシナギは肝臓が関係する。"
+    ]
+  },
+  {
+    "id": "d17_eel",
+    "name": "ウナギ類の血清毒",
+    "internal_description": "血清に毒性がある。一般的な適切に調理された食品とは区別する。 仮想の食品安全展示。",
+    "internal_source": "internal_d17_d17_eel",
+    "dictionary_ids": [
+      "serumtox"
+    ],
+    "new_question_ids": [
+      "QL3-0070"
+    ],
+    "new_public_reference_ids": [
+      "ql3_eel"
+    ],
+    "new_fact_notes": [
+      "血清に関する毒性を一般の調理済み食品の危険と混同しない。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0086"
+    ],
+    "ql004_reference_ids": [
+      "ql4_natural"
+    ],
+    "ql004_fact_notes": [
+      "ウナギは魚類で、血清毒について食品安全資料がある。"
+    ],
+    "d27c_habitat": null,
+    "d27c_class": "exhibit",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0037",
+      "QL6-0038"
+    ],
+    "ql006_reference_ids": [
+      "ql3_eel",
+      "ql4_ishinagi",
+      "ql4_neptunea"
+    ],
+    "ql006_fact_notes": [
+      "血清毒はタンパク質と記載されている。",
+      "ウナギ類の血清毒はタンパク質、イシナギはビタミンA過剰、一部のエゾバイ科巻貝ではテトラミンが問題になる。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0289",
+      "QL7-0290",
+      "QL7-0291"
+    ],
+    "ql007_reference_ids": [
+      "ql3_eel"
+    ],
+    "ql007_fact_notes": [
+      "ウナギ類は血清に毒性があるとされる。",
+      "血清毒はタンパク質として分類され、通常の調理済み食品とは区別する。",
+      "部位と調理の情報を分けて、通常の食品利用と区別する。"
+    ]
+  },
+  {
+    "id": "d17_ishinagi",
+    "name": "イシナギのビタミンA過剰",
+    "internal_description": "肝臓の摂取に伴うビタミンA過剰による中毒が知られている。 仮想の食品安全展示。",
+    "internal_source": "internal_d17_d17_ishinagi",
+    "dictionary_ids": [
+      "vitamina"
+    ],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0039",
+      "QL4-0040"
+    ],
+    "ql004_reference_ids": [
+      "ql4_ishinagi"
+    ],
+    "ql004_fact_notes": [
+      "厚労省はイシナギのビタミンA過剰による中毒を紹介している。",
+      "栄養素であっても過剰摂取で健康被害が生じる場合がある。"
+    ],
+    "d27c_habitat": null,
+    "d27c_class": "exhibit",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0039",
+      "QL6-0040"
+    ],
+    "ql006_reference_ids": [
+      "ql4_ishinagi",
+      "ql6_ishinagi"
+    ],
+    "ql006_fact_notes": [
+      "資料では棘部と軟条部の境に深い切れ込みがあるとされる。外見で食用可否を判断しない。",
+      "社会的な利用目的の変化と食品としての流通は事故史の理解に関係する。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0292",
+      "QL7-0293",
+      "QL7-0294"
+    ],
+    "ql007_reference_ids": [
+      "ql4_ishinagi"
+    ],
+    "ql007_fact_notes": [
+      "肝臓の摂取に伴うビタミンA過剰が知られている。",
+      "魚類で肝臓の摂取に伴うビタミンA過剰が知られる。栄養素でも過剰は害になりうる。",
+      "事故史の理解には、利用目的や流通の変化を記録する。"
+    ]
+  },
+  {
+    "id": "d17_kinshibai",
+    "name": "キンシバイの自然毒",
+    "internal_description": "フグ毒による巻貝中毒の原因として知られる。 仮想の食品安全展示。",
+    "internal_source": "internal_d17_d17_kinshibai",
+    "dictionary_ids": [
+      "ttx"
+    ],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0041",
+      "QL4-0042"
+    ],
+    "ql004_reference_ids": [
+      "ql4_kinshibai",
+      "ql4_neptunea"
+    ],
+    "ql004_fact_notes": [
+      "キンシバイはムシロガイ科の巻貝である。",
+      "巻貝の食品安全資料には異なる自然毒の項目がある。"
+    ],
+    "d27c_habitat": null,
+    "d27c_class": "exhibit",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0295",
+      "QL7-0296",
+      "QL7-0297"
+    ],
+    "ql007_reference_ids": [
+      "ql4_kinshibai"
+    ],
+    "ql007_fact_notes": [
+      "フグ毒による巻貝中毒の原因として知られる。",
+      "巻貝でフグ毒が関係する報告があり、食中毒の教材として扱われる。",
+      "巻貝でもフグ毒が関係する例があるため、一律にテトラミンとしない。"
+    ]
+  },
+  {
+    "id": "d17_abalone",
+    "name": "アワビ類の光過敏症",
+    "internal_description": "一部の内臓に関連する光過敏症が知られている。 仮想の食品安全展示。",
+    "internal_source": "internal_d17_d17_abalone",
+    "dictionary_ids": [
+      "pyropheophorbide"
+    ],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0043",
+      "QL4-0044",
+      "QL4-0099"
+    ],
+    "ql004_reference_ids": [
+      "ql4_abalone"
+    ],
+    "ql004_fact_notes": [
+      "アワビはミミガイ科の巻貝。",
+      "光過敏症には光との関係がある。症状から自己診断しない。",
+      "厚労省詳細版では由来を推定として説明している。確度を明示する。"
+    ],
+    "d27c_habitat": null,
+    "d27c_class": "exhibit",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0298",
+      "QL7-0299",
+      "QL7-0300",
+      "QL7-0325"
+    ],
+    "ql007_reference_ids": [
+      "ql4_abalone",
+      "ql4_kinshibai",
+      "ql4_neptunea"
+    ],
+    "ql007_fact_notes": [
+      "光への曝露に伴う光過敏症が知られる。",
+      "巻貝で、内臓に関連する光過敏症が知られ、食品安全の教材になる。",
+      "推定は推定として示し、確認済みの事実と分けて記録する。",
+      "キンシバイはフグ毒、エゾバイ科はテトラミン、アワビ類は光過敏症。"
+    ]
+  },
+  {
+    "id": "d17_centipede",
+    "name": "ムカデ類",
+    "internal_description": "咬傷で毒による痛みや腫れが起こることがある。 仮想学習展示。",
+    "internal_source": "internal_d17_d17_centipede",
+    "dictionary_ids": [
+      "centipedevenom"
+    ],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0048",
+      "QL4-0107"
+    ],
+    "ql004_reference_ids": [
+      "ql4_centipede"
+    ],
+    "ql004_fact_notes": [
+      "ムカデ綱は唇脚綱とも呼ばれる。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "deadwood",
+        "rock"
+      ],
+      "label": "落ち葉・石の下",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0301",
+      "QL7-0302",
+      "QL7-0303"
+    ],
+    "ql007_reference_ids": [
+      "ql4_centipede"
+    ],
+    "ql007_fact_notes": [
+      "咬傷で痛みや腫れが起こることがあるため、素手でつかまない。",
+      "ムカデは節足動物の仲間で、昆虫ではない。",
+      "多くの体節と歩脚を持ち、咬傷で痛みや腫れが起こることがある。昆虫ではない。"
+    ]
+  },
+  {
+    "id": "d17_hornet",
+    "name": "スズメバチ類",
+    "internal_description": "刺傷による毒性と重いアレルギー反応に注意する。 仮想学習展示。",
+    "internal_source": "internal_d17_d17_hornet",
+    "dictionary_ids": [
+      "hornetvenom",
+      "anaphylaxis"
+    ],
+    "new_question_ids": [],
+    "new_public_reference_ids": [],
+    "new_fact_notes": [],
+    "status": "inherited_only_or_model_reasoning",
+    "ql004_question_ids": [
+      "QL4-0047"
+    ],
+    "ql004_reference_ids": [
+      "ql4_riverdanger"
+    ],
+    "ql004_fact_notes": [
+      "昆虫の歩脚は基本的に3対。"
+    ],
+    "d27c_habitat": {
+      "habitats": [
+        "forest",
+        "deadwood"
+      ],
+      "label": "樹洞・枯れ木",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "public_reference_attached",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0304",
+      "QL7-0305",
+      "QL7-0306"
+    ],
+    "ql007_reference_ids": [
+      "ql4_riverdanger"
+    ],
+    "ql007_fact_notes": [
+      "刺傷による毒性と重いアレルギー反応に注意する。",
+      "昆虫で脚は6本、刺傷による重いアレルギー反応に注意する。",
+      "毒の直接作用とアレルギー反応は別の仕組みで、両方が起こりうる。"
+    ]
+  },
+  {
+    "id": "d17_redback",
+    "name": "セアカゴケグモ（国内編）",
+    "internal_description": "毒を持つメスに触れず、外来生物情報を確認する。 仮想学習展示。",
+    "internal_source": "internal_d17_d17_redback",
+    "dictionary_ids": [
+      "latrotoxin"
+    ],
+    "new_question_ids": [
+      "QL3-0035",
+      "QL3-0036"
+    ],
+    "new_public_reference_ids": [
+      "ql3_niesred",
+      "ql3_spiders"
+    ],
+    "new_fact_notes": [
+      "両種はゴケグモ属の別種。分類の階層を混同しない。",
+      "推定と直接確認された事実を区別する。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [],
+    "ql004_reference_ids": [],
+    "ql004_fact_notes": [],
+    "d27c_habitat": {
+      "habitats": [
+        "street",
+        "garden",
+        "rock"
+      ],
+      "label": "石垣・物陰",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "internal_or_prior_only",
+    "ql005_question_ids": [
+      "QL5-0021",
+      "QL5-0022",
+      "QL5-0023"
+    ],
+    "ql005_reference_ids": [
+      "ql3_niesred"
+    ],
+    "ql005_fact_notes": [
+      "資料は穴や隙間に不規則な網を張ることを説明している。実際の網に接近しない。",
+      "国立環境研究所は成熟雌雄の体格や模様の違いを記載している。模型による安全判定はしない。",
+      "資料は標本等による情報と自治体アンケートの集計方法が異なることを説明している。"
+    ],
+    "ql006_question_ids": [],
+    "ql006_reference_ids": [],
+    "ql006_fact_notes": [],
+    "ql007_question_ids": [
+      "QL7-0307",
+      "QL7-0308",
+      "QL7-0309"
+    ],
+    "ql007_reference_ids": [
+      "ql3_niesred"
+    ],
+    "ql007_fact_notes": [
+      "毒を持つメスに触れず、外来生物情報を確認する。",
+      "クモの仲間で特定外来生物として注意され、雌の咬傷に注意する。",
+      "調査方法や証拠の種類が違うため、比較の前に確認する。"
+    ]
+  },
+  {
+    "id": "d17_brownwidow",
+    "name": "ハイイロゴケグモ",
+    "internal_description": "毒を持つメスの咬傷は医療相談が必要な場合がある。 仮想学習展示。",
+    "internal_source": "internal_d17_d17_brownwidow",
+    "dictionary_ids": [
+      "latrotoxin"
+    ],
+    "new_question_ids": [
+      "QL3-0035",
+      "QL3-0036"
+    ],
+    "new_public_reference_ids": [
+      "ql3_niesred",
+      "ql3_spiders"
+    ],
+    "new_fact_notes": [
+      "両種はゴケグモ属の別種。分類の階層を混同しない。",
+      "推定と直接確認された事実を区別する。"
+    ],
+    "status": "new_reference_attached",
+    "ql004_question_ids": [
+      "QL4-0087"
+    ],
+    "ql004_reference_ids": [],
+    "ql004_fact_notes": [],
+    "d27c_habitat": {
+      "habitats": [
+        "street",
+        "garden",
+        "rock"
+      ],
+      "label": "物陰・石垣",
+      "status": "reviewed",
+      "basis": "D27C: 公開されている生態・生育環境の一般記載による区分（専門家監修なし）"
+    },
+    "d27c_class": "wild",
+    "ql004_status": "internal_or_prior_only",
+    "ql005_question_ids": [],
+    "ql005_reference_ids": [],
+    "ql005_fact_notes": [],
+    "ql006_question_ids": [
+      "QL6-0022",
+      "QL6-0023",
+      "QL6-0024"
+    ],
+    "ql006_reference_ids": [
+      "ql6_brown"
+    ],
+    "ql006_fact_notes": [
+      "卵のうの表面に多数の突起があると記載される。現実の観察では接触しない。",
+      "体色や雌雄の差があり、昆虫食と説明される。",
+      "発見記録は確認された事実、侵入経路は推定として区別する。"
+    ],
+    "ql007_question_ids": [
+      "QL7-0310",
+      "QL7-0311",
+      "QL7-0312"
+    ],
+    "ql007_reference_ids": [
+      "ql6_brown"
+    ],
+    "ql007_fact_notes": [
+      "卵のうの表面に多数の突起があると記載される。",
+      "クモの仲間で体色に変異があり、主に昆虫を食べる。",
+      "卵のうの数と個体数は別の情報なので、項目を分けて記録する。"
+    ]
+  }
+]

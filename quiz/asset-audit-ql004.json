@@ -1,0 +1,24 @@
+[
+  {
+    "triangles": 5986,
+    "source_path": "assets-ql004/brain-coral-specimen.glb",
+    "sha256": "7acbff48fdfb41c72b647741e9de46620f00d2f8fb977a3506f5cb49a0dd47ea",
+    "license": "CC0 on source page; supplied file provenance not independently hash-matched to download",
+    "note": "実物スキャン由来の観察形状。簡略化・単色描画。種・安全性の断定不可。",
+    "source_triangles": 19500,
+    "id": "coral_scan",
+    "bytes": 1088336,
+    "source_url": "https://mint.gg/free-3d-models/brain-coral-specimen"
+  },
+  {
+    "triangles": 6000,
+    "source_path": "assets-ql004/dead_tree_trunk_1k.gltf.zip",
+    "sha256": "e3d282856f1edfde321ff7d6d956e27f627c85450e2fc61f36569b01f2af0330",
+    "license": "CC0 on source page; supplied file provenance not independently hash-matched to download",
+    "note": "実物スキャン由来の観察形状。簡略化・単色描画。種・安全性の断定不可。",
+    "source_triangles": 101802,
+    "id": "log_scan",
+    "bytes": 4788323,
+    "source_url": "https://polyhaven.com/a/dead_tree_trunk"
+  }
+]

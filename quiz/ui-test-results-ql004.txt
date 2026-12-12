@@ -1,0 +1,8 @@
+PASS level 1 all 108 questions seen
+PASS level 2 all 117 questions seen
+PASS level 3 all 97 questions seen
+PASS level 4 all 75 questions seen
+PASS dictionary 50 entries + search + answer links
+PASS topic and 3D filters
+PASS mock storage restore and all mastered
+PASS 480 answer operations; 397 unique; 8 types; 20 rotating 3D meshes; no JS errors

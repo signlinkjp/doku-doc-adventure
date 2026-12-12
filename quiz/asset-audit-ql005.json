@@ -1,0 +1,18 @@
+[
+  {
+    "model": "coral_scan",
+    "original_triangles": 19500,
+    "standard_triangles": 5986,
+    "detail_triangles": 19500,
+    "source_sha256": "7acbff48fdfb41c72b647741e9de46620f00d2f8fb977a3506f5cb49a0dd47ea",
+    "render": "untextured CPU geometry; no new external binary"
+  },
+  {
+    "model": "log_scan",
+    "original_triangles": 101802,
+    "standard_triangles": 6000,
+    "detail_triangles": 17999,
+    "source_sha256": "e3d282856f1edfde321ff7d6d956e27f627c85450e2fc61f36569b01f2af0330",
+    "render": "untextured CPU geometry; no new external binary"
+  }
+]

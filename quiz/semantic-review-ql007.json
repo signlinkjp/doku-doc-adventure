@@ -1,0 +1,21 @@
+{
+  "phase": "QL-007",
+  "accepted": 331,
+  "rejected_final": [],
+  "screening": {
+    "prompt_similarity": "difflib SequenceMatcher (NFKC, punctuation removed) >= 0.84 against all existing and accepted prompts",
+    "concept_group": "every QL-007 question has a unique concept_group, also unique against QL-006",
+    "option_duplicates": "identical option texts rejected",
+    "option_containment": "an option containing another option's full text (4+ chars) rejected",
+    "length_giveaway": "correct option only, ratio to longest distractor: >1.8 or <0.5 rejected; 1.35-1.8 flagged; all flags rewritten to 0",
+    "absolute_wording": "key-only 必ず/絶対/完全/のみ/だけ flagged; both cases rewritten",
+    "statistics": "no new percentages or counts introduced in QL-007 prompts or explanations",
+    "legacy_flags_not_modified": {
+      "hard": 15,
+      "warning": 53,
+      "note": "QL001/QL002/QL004/QL005 legacy questions show heuristic flags; they were left byte-for-byte unchanged as required."
+    }
+  },
+  "groups": "One concept_group per QL-007 question (331 distinct groups).",
+  "limitations": "Heuristic and lexical screening plus manual authoring review. Not an exhaustive semantic-equivalence proof and not a biological/medical review. All items are editorial candidates before expert supervision."
+}

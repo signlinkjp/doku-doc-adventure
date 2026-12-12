@@ -1,0 +1,442 @@
+TAP version 13
+# Subtest: 54 candidates unique IDs/taxa and not legacy IDs
+ok 1 - 54 candidates unique IDs/taxa and not legacy IDs
+  ---
+  duration_ms: 2.209719
+  type: 'test'
+  ...
+# Subtest: 100 legacy IDs preserved and parent refs resolve
+ok 2 - 100 legacy IDs preserved and parent refs resolve
+  ---
+  duration_ms: 0.245821
+  type: 'test'
+  ...
+# Subtest: 62 existing GLB entries hashed
+ok 3 - 62 existing GLB entries hashed
+  ---
+  duration_ms: 0.240233
+  type: 'test'
+  ...
+# Subtest: candidate gated world-5166ad088754
+ok 4 - candidate gated world-5166ad088754
+  ---
+  duration_ms: 0.174083
+  type: 'test'
+  ...
+# Subtest: candidate gated world-cf0ec87d800d
+ok 5 - candidate gated world-cf0ec87d800d
+  ---
+  duration_ms: 0.069656
+  type: 'test'
+  ...
+# Subtest: candidate gated world-036da2d25f59
+ok 6 - candidate gated world-036da2d25f59
+  ---
+  duration_ms: 0.061433
+  type: 'test'
+  ...
+# Subtest: candidate gated world-406cb59892ca
+ok 7 - candidate gated world-406cb59892ca
+  ---
+  duration_ms: 0.107071
+  type: 'test'
+  ...
+# Subtest: candidate gated world-dab067c362bb
+ok 8 - candidate gated world-dab067c362bb
+  ---
+  duration_ms: 0.052029
+  type: 'test'
+  ...
+# Subtest: candidate gated world-73fd74cc8399
+ok 9 - candidate gated world-73fd74cc8399
+  ---
+  duration_ms: 0.185991
+  type: 'test'
+  ...
+# Subtest: candidate gated world-83d1a1a404a2
+ok 10 - candidate gated world-83d1a1a404a2
+  ---
+  duration_ms: 0.447396
+  type: 'test'
+  ...
+# Subtest: candidate gated world-5366b7122cbf
+ok 11 - candidate gated world-5366b7122cbf
+  ---
+  duration_ms: 0.128324
+  type: 'test'
+  ...
+# Subtest: candidate gated world-e118ec6ca149
+ok 12 - candidate gated world-e118ec6ca149
+  ---
+  duration_ms: 0.078179
+  type: 'test'
+  ...
+# Subtest: candidate gated world-d3c4c6c2c842
+ok 13 - candidate gated world-d3c4c6c2c842
+  ---
+  duration_ms: 0.049455
+  type: 'test'
+  ...
+# Subtest: candidate gated world-af06f6fb5f87
+ok 14 - candidate gated world-af06f6fb5f87
+  ---
+  duration_ms: 0.034092
+  type: 'test'
+  ...
+# Subtest: candidate gated world-e26a3cdb6dfa
+ok 15 - candidate gated world-e26a3cdb6dfa
+  ---
+  duration_ms: 0.030677
+  type: 'test'
+  ...
+# Subtest: candidate gated world-803a1249eb68
+ok 16 - candidate gated world-803a1249eb68
+  ---
+  duration_ms: 0.149226
+  type: 'test'
+  ...
+# Subtest: candidate gated world-eb05d3f834fa
+ok 17 - candidate gated world-eb05d3f834fa
+  ---
+  duration_ms: 0.033781
+  type: 'test'
+  ...
+# Subtest: candidate gated world-e0b86ff23c18
+ok 18 - candidate gated world-e0b86ff23c18
+  ---
+  duration_ms: 0.875623
+  type: 'test'
+  ...
+# Subtest: candidate gated world-c8a6066da060
+ok 19 - candidate gated world-c8a6066da060
+  ---
+  duration_ms: 0.047973
+  type: 'test'
+  ...
+# Subtest: candidate gated world-dcfc3fc62df3
+ok 20 - candidate gated world-dcfc3fc62df3
+  ---
+  duration_ms: 0.033781
+  type: 'test'
+  ...
+# Subtest: candidate gated world-2876705552a2
+ok 21 - candidate gated world-2876705552a2
+  ---
+  duration_ms: 0.029445
+  type: 'test'
+  ...
+# Subtest: candidate gated world-faf28f367208
+ok 22 - candidate gated world-faf28f367208
+  ---
+  duration_ms: 0.028793
+  type: 'test'
+  ...
+# Subtest: candidate gated world-61dc1944bf95
+ok 23 - candidate gated world-61dc1944bf95
+  ---
+  duration_ms: 0.026741
+  type: 'test'
+  ...
+# Subtest: candidate gated world-4e38ddbad75f
+ok 24 - candidate gated world-4e38ddbad75f
+  ---
+  duration_ms: 0.027292
+  type: 'test'
+  ...
+# Subtest: candidate gated world-e5ebffd298c4
+ok 25 - candidate gated world-e5ebffd298c4
+  ---
+  duration_ms: 0.02656
+  type: 'test'
+  ...
+# Subtest: candidate gated world-6f3d50def575
+ok 26 - candidate gated world-6f3d50def575
+  ---
+  duration_ms: 0.02669
+  type: 'test'
+  ...
+# Subtest: candidate gated world-fa95f85f2765
+ok 27 - candidate gated world-fa95f85f2765
+  ---
+  duration_ms: 0.02641
+  type: 'test'
+  ...
+# Subtest: candidate gated world-38c4caa7b261
+ok 28 - candidate gated world-38c4caa7b261
+  ---
+  duration_ms: 0.02645
+  type: 'test'
+  ...
+# Subtest: candidate gated world-662f5ac7d4e2
+ok 29 - candidate gated world-662f5ac7d4e2
+  ---
+  duration_ms: 0.025679
+  type: 'test'
+  ...
+# Subtest: candidate gated world-af864e91bf14
+ok 30 - candidate gated world-af864e91bf14
+  ---
+  duration_ms: 0.028563
+  type: 'test'
+  ...
+# Subtest: candidate gated world-976ee655eecd
+ok 31 - candidate gated world-976ee655eecd
+  ---
+  duration_ms: 0.030516
+  type: 'test'
+  ...
+# Subtest: candidate gated world-eae73a02d96e
+ok 32 - candidate gated world-eae73a02d96e
+  ---
+  duration_ms: 0.029705
+  type: 'test'
+  ...
+# Subtest: candidate gated world-f6ff95ec9c29
+ok 33 - candidate gated world-f6ff95ec9c29
+  ---
+  duration_ms: 0.02658
+  type: 'test'
+  ...
+# Subtest: candidate gated world-cbd12c83ae4b
+ok 34 - candidate gated world-cbd12c83ae4b
+  ---
+  duration_ms: 0.031137
+  type: 'test'
+  ...
+# Subtest: candidate gated world-375f8167dff7
+ok 35 - candidate gated world-375f8167dff7
+  ---
+  duration_ms: 0.027202
+  type: 'test'
+  ...
+# Subtest: candidate gated world-336ee82cf7cf
+ok 36 - candidate gated world-336ee82cf7cf
+  ---
+  duration_ms: 0.02668
+  type: 'test'
+  ...
+# Subtest: candidate gated world-2dd31228f90e
+ok 37 - candidate gated world-2dd31228f90e
+  ---
+  duration_ms: 0.025369
+  type: 'test'
+  ...
+# Subtest: candidate gated world-36667f0321d1
+ok 38 - candidate gated world-36667f0321d1
+  ---
+  duration_ms: 0.027862
+  type: 'test'
+  ...
+# Subtest: candidate gated world-d41115dccf5c
+ok 39 - candidate gated world-d41115dccf5c
+  ---
+  duration_ms: 0.028352
+  type: 'test'
+  ...
+# Subtest: candidate gated world-24841cfc21fc
+ok 40 - candidate gated world-24841cfc21fc
+  ---
+  duration_ms: 0.065008
+  type: 'test'
+  ...
+# Subtest: candidate gated world-77cb9538e959
+ok 41 - candidate gated world-77cb9538e959
+  ---
+  duration_ms: 0.057267
+  type: 'test'
+  ...
+# Subtest: candidate gated world-825d5c8fb336
+ok 42 - candidate gated world-825d5c8fb336
+  ---
+  duration_ms: 0.029675
+  type: 'test'
+  ...
+# Subtest: candidate gated world-f6c364f7631d
+ok 43 - candidate gated world-f6c364f7631d
+  ---
+  duration_ms: 0.02668
+  type: 'test'
+  ...
+# Subtest: candidate gated world-c1a518ae2c07
+ok 44 - candidate gated world-c1a518ae2c07
+  ---
+  duration_ms: 0.028944
+  type: 'test'
+  ...
+# Subtest: candidate gated world-d3584228c89f
+ok 45 - candidate gated world-d3584228c89f
+  ---
+  duration_ms: 0.026811
+  type: 'test'
+  ...
+# Subtest: candidate gated world-af2c49401ef2
+ok 46 - candidate gated world-af2c49401ef2
+  ---
+  duration_ms: 0.02618
+  type: 'test'
+  ...
+# Subtest: candidate gated world-0b2f74792aa8
+ok 47 - candidate gated world-0b2f74792aa8
+  ---
+  duration_ms: 0.027261
+  type: 'test'
+  ...
+# Subtest: candidate gated world-e82beac5983e
+ok 48 - candidate gated world-e82beac5983e
+  ---
+  duration_ms: 0.02637
+  type: 'test'
+  ...
+# Subtest: candidate gated world-639424745e22
+ok 49 - candidate gated world-639424745e22
+  ---
+  duration_ms: 0.031398
+  type: 'test'
+  ...
+# Subtest: candidate gated world-e37e9a1a97d2
+ok 50 - candidate gated world-e37e9a1a97d2
+  ---
+  duration_ms: 0.028283
+  type: 'test'
+  ...
+# Subtest: candidate gated world-4807cdf47c68
+ok 51 - candidate gated world-4807cdf47c68
+  ---
+  duration_ms: 0.027091
+  type: 'test'
+  ...
+# Subtest: candidate gated world-8dd09feae26f
+ok 52 - candidate gated world-8dd09feae26f
+  ---
+  duration_ms: 0.027061
+  type: 'test'
+  ...
+# Subtest: candidate gated world-197c13687e14
+ok 53 - candidate gated world-197c13687e14
+  ---
+  duration_ms: 0.026409
+  type: 'test'
+  ...
+# Subtest: candidate gated world-45e84889ec88
+ok 54 - candidate gated world-45e84889ec88
+  ---
+  duration_ms: 0.046981
+  type: 'test'
+  ...
+# Subtest: candidate gated world-197c4e86f926
+ok 55 - candidate gated world-197c4e86f926
+  ---
+  duration_ms: 0.030446
+  type: 'test'
+  ...
+# Subtest: candidate gated world-ea20d9b57375
+ok 56 - candidate gated world-ea20d9b57375
+  ---
+  duration_ms: 0.030906
+  type: 'test'
+  ...
+# Subtest: candidate gated world-32f03cc87bbe
+ok 57 - candidate gated world-32f03cc87bbe
+  ---
+  duration_ms: 0.032149
+  type: 'test'
+  ...
+# Subtest: synthetic approved text-only entry passes
+ok 58 - synthetic approved text-only entry passes
+  ---
+  duration_ms: 0.065629
+  type: 'test'
+  ...
+# Subtest: missing review_status blocked
+ok 59 - missing review_status blocked
+  ---
+  duration_ms: 0.069454
+  type: 'test'
+  ...
+# Subtest: missing distribution_status blocked
+ok 60 - missing distribution_status blocked
+  ---
+  duration_ms: 0.039119
+  type: 'test'
+  ...
+# Subtest: missing medical_status blocked
+ok 61 - missing medical_status blocked
+  ---
+  duration_ms: 0.039079
+  type: 'test'
+  ...
+# Subtest: missing source_urls blocked
+ok 62 - missing source_urls blocked
+  ---
+  duration_ms: 0.04647
+  type: 'test'
+  ...
+# Subtest: missing canonical_taxon_id blocked
+ok 63 - missing canonical_taxon_id blocked
+  ---
+  duration_ms: 0.045128
+  type: 'test'
+  ...
+# Subtest: missing publish_allowed blocked
+ok 64 - missing publish_allowed blocked
+  ---
+  duration_ms: 0.034562
+  type: 'test'
+  ...
+# Subtest: unacquired asset blocked ヒメハブ
+ok 65 - unacquired asset blocked ヒメハブ
+  ---
+  duration_ms: 0.065819
+  type: 'test'
+  ...
+# Subtest: unacquired asset blocked ニホンマムシ別モデル
+ok 66 - unacquired asset blocked ニホンマムシ別モデル
+  ---
+  duration_ms: 0.036936
+  type: 'test'
+  ...
+# Subtest: unacquired asset blocked シマヘビ
+ok 67 - unacquired asset blocked シマヘビ
+  ---
+  duration_ms: 0.076796
+  type: 'test'
+  ...
+# Subtest: unacquired asset blocked シロマダラ
+ok 68 - unacquired asset blocked シロマダラ
+  ---
+  duration_ms: 0.038439
+  type: 'test'
+  ...
+# Subtest: unacquired asset blocked Prionastraea spectabilis 標本
+ok 69 - unacquired asset blocked Prionastraea spectabilis 標本
+  ---
+  duration_ms: 0.03269
+  type: 'test'
+  ...
+# Subtest: unacquired asset blocked Astraea (Fissicella) cellulosa 標本
+ok 70 - unacquired asset blocked Astraea (Fissicella) cellulosa 標本
+  ---
+  duration_ms: 0.031287
+  type: 'test'
+  ...
+# Subtest: unacquired asset blocked 苔岩セット
+ok 71 - unacquired asset blocked 苔岩セット
+  ---
+  duration_ms: 0.046781
+  type: 'test'
+  ...
+# Subtest: CC BY without credit blocked
+ok 72 - CC BY without credit blocked
+  ---
+  duration_ms: 0.102214
+  type: 'test'
+  ...
+1..72
+# tests 72
+# suites 0
+# pass 72
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 98.246784
