@@ -1,4 +1,8 @@
-# DOKU DOC ADVENTURE!! — iOS ビルド / 署名 / TestFlight 内部テスト送信
+# DOKU DOC ADVENTURE!! — iOS ビルド / 署名 / TestFlight 内部テスト送信（No.015-D27-C 版）
+#
+# 対象は本編 D27-C（releases/no015-d27-c/japan/ios、100教材＋QL-007 クイズ863問）です。
+# 旧 No.011 世代（リポジトリ直下 ios/・v0.11.0）を上げたい場合は、このファイルを貼らずに
+# git 履歴の 23c0393 にある .github/workflows/ios-testflight.yml を使ってください。
 #
 # 手動実行のみ（push では走りません）。工程は入力で分けます。
 #   signing=none   : 署名なしの archive 検証だけ。Secrets 不要（既定）。
@@ -6,12 +10,17 @@
 #   signing=automatic : Xcode の自動署名（ASC API キーが必要）。
 #   upload=yes     : IPA を TestFlight（内部テスト）へアップロードする。App Store 提出はしない。
 #
-# このアプリは完全オフライン（外部通信なし）。Web 教材は 1 枚の index.html に同梱。
-# 構成は signlinkjp/blow-magic（2026-12-07 にこの方式で TestFlight 送信成功）と同系。
+# 版数: プロジェクト内は 0.15.0 / Build 3（ASC に Build 3 まで存在）。このワークフローは既定で
+#   0.16.0 / Build 4 を xcodebuild の引数で上書きします（プロジェクトファイルは書き換えません）。
+#   入力で marketing_version / build_number を明示すると、そちらが優先されます。
+#   build_number はプロジェクト値 3 より大きいことを検証します（Build 1〜3 の再利用を防ぐ）。
+#
+# このアプリは完全オフライン（外部通信なし）。教材は Web 一式（index.html + app/ + data/ +
+# assets/ + quiz-lab/）をアプリ内 DokuDoc/Web にフォルダ参照で同梱。クイズラボは遅延読込です。
 #
 # 必要な Secrets（signing=manual / upload のとき）:
 #   APP_STORE_CONNECT_KEY_ID / APP_STORE_CONNECT_ISSUER_ID / APP_STORE_CONNECT_PRIVATE_KEY
-#   IOS_TEAM_ID
+#   IOS_TEAM_ID（TGBNH8WJV6）
 #   IOS_DIST_CERT_P12_BASE64 / IOS_DIST_CERT_PASSWORD
 #   IOS_PROVISIONING_PROFILE_NAME（必須）/ IOS_PROVISIONING_PROFILE_BASE64（任意。未登録なら
 #   名前指定 + -allowProvisioningUpdates で Apple ポータルから取得します）
@@ -28,13 +37,13 @@ on:
         options: [none, manual, automatic]
         default: none
       marketing_version:
-        description: "Marketing version（空 = プロジェクトの値 0.11.0）"
+        description: "Marketing version（空 = 0.16.0）"
         required: false
         default: ""
       build_number:
-        description: "Build number（CURRENT_PROJECT_VERSION、空 = 1）"
+        description: "Build number（空 = 4。プロジェクト値 3 より大きい整数）"
         required: false
-        default: "1"
+        default: ""
       upload:
         description: "yes = TestFlight（内部テスト）へアップロード"
         type: choice
@@ -50,12 +59,15 @@ concurrency:
 
 jobs:
   # ------------------------------------------------------------------
-  # 1) Web 教材の回帰テスト（Secrets なし / Linux・費用 $0）
+  # 1) D27-C の回帰テスト（Secrets なし / Linux・費用 $0）
   # ------------------------------------------------------------------
   tests:
-    name: Web regression tests (offline bundle)
+    name: D27-C regression (web bundle + quiz lab)
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
+    env:
+      RELEASE_DIR: releases/no015-d27-c
+      PYTHONDONTWRITEBYTECODE: "1"
     steps:
       - uses: actions/checkout@v4
 
@@ -63,13 +75,16 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Verify the iOS-bundled HTML matches the web source
+      - name: Offline preflight (web == iOS Web, identifiers, no upload)
         run: |
           set -euo pipefail
-          cmp web/index.html ios/DokuDoc/Web/index.html
-          test "$(ls ios/DokuDoc/Web | tr -d ' ')" = "index.html"
-          echo "bundled HTML is byte-identical to web/index.html"
-          wc -c web/index.html
+          mkdir -p "$RUNNER_TEMP/testlogs"
+          python3 "$RELEASE_DIR/japan/ios/scripts/preflight_d9.py" --signing none --upload no \
+            | tee "$RUNNER_TEMP/testlogs/preflight.json"
+          grep -q '"edition": "japan"' "$RUNNER_TEMP/testlogs/preflight.json"
+          grep -q '"bundleId": "jp.signlink.DokuDocAdventure"' "$RUNNER_TEMP/testlogs/preflight.json"
+          grep -q '"team": "TGBNH8WJV6"' "$RUNNER_TEMP/testlogs/preflight.json"
+          echo "web/ and ios/DokuDoc/Web are byte-identical (all files); identifiers match"
 
       - name: Install Playwright and Chromium
         run: |
@@ -82,41 +97,40 @@ jobs:
           sudo ln -sf "$CHROME" /usr/bin/chromium
           /usr/bin/chromium --version
 
-      - name: World (69 lessons / 40 locales / 8 zones)
+      - name: D26 / D27-B / D27-C suites (HTTP + SwiftShader WebGL)
         run: |
           set -euo pipefail
-          mkdir -p "$RUNNER_TEMP/testlogs"
-          cd web
-          python test_world009.py | tee "$RUNNER_TEMP/testlogs/world.log"
-          test "$(grep -c '^PASS' "$RUNNER_TEMP/testlogs/world.log")" = "214"
+          cd "$RELEASE_DIR/japan/web"
+          CHROMIUM=/usr/bin/chromium python3 test_d26.py 8891 japan | tee "$RUNNER_TEMP/testlogs/d26.log"
+          CHROMIUM=/usr/bin/chromium python3 test_d27b.py | tee "$RUNNER_TEMP/testlogs/d27b.log"
+          CHROMIUM=/usr/bin/chromium python3 test_d27c.py 8893 japan | tee "$RUNNER_TEMP/testlogs/d27c.log"
+          for f in d26 d27b d27c; do
+            grep -q ' 0 FAIL' "$RUNNER_TEMP/testlogs/$f.log" || { echo "::error::$f reported FAIL"; exit 1; }
+          done
+          grep -h -E '^[0-9]+ PASS' "$RUNNER_TEMP/testlogs"/d2*.log
 
-      - name: Land, ocean, locales
+      - name: Quiz lab integration (863 questions, lazy load, 3D observe)
         run: |
           set -euo pipefail
-          cd web
-          python test_land008.py | tee "$RUNNER_TEMP/testlogs/land.log"
-          test "$(grep -c '^PASS' "$RUNNER_TEMP/testlogs/land.log")" = "46"
-          python test_ocean.py | tee "$RUNNER_TEMP/testlogs/ocean.log"
-          test "$(grep -c '^PASS' "$RUNNER_TEMP/testlogs/ocean.log")" = "24"
-          python test_locales008.py | tee "$RUNNER_TEMP/testlogs/locales.log"
-          test "$(grep -c '^PASS' "$RUNNER_TEMP/testlogs/locales.log")" = "55"
+          cd "$RELEASE_DIR/japan/web"
+          DOKU_PREVIEW_DIR="$RUNNER_TEMP/quiz-preview" CHROMIUM=/usr/bin/chromium \
+            python3 test_quizlab_d27c.py 8894 japan | tee "$RUNNER_TEMP/testlogs/quizlab.log"
+          grep -q ' 0 FAIL' "$RUNNER_TEMP/testlogs/quizlab.log"
+          grep -h -E '^[0-9]+ PASS' "$RUNNER_TEMP/testlogs/quizlab.log"
 
-      - name: Quality, render, native bridge (offline)
+      - name: QL-007 question bank (863 questions / 50-item dictionary)
         run: |
           set -euo pipefail
-          cd web
-          python test_quality010.py | tee "$RUNNER_TEMP/testlogs/quality.log"
-          test "$(grep -c '^PASS' "$RUNNER_TEMP/testlogs/quality.log")" = "217"
-          python test_render008.py | tee "$RUNNER_TEMP/testlogs/render.log"
-          test "$(grep -c '^PASS' "$RUNNER_TEMP/testlogs/render.log")" = "70"
-          python test_ios011.py | tee "$RUNNER_TEMP/testlogs/bridge.log"
-          test "$(grep -c '^PASS' "$RUNNER_TEMP/testlogs/bridge.log")" = "11"
+          cd quiz
+          node test-ql007.cjs | tee "$RUNNER_TEMP/testlogs/ql007.log"
+          test "$(grep -c '^PASS' "$RUNNER_TEMP/testlogs/ql007.log")" = "887"
+          echo "QL-007: 887 checks PASS"
 
       - name: Keep the test logs
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: doku-web-testlogs
+          name: doku-d27c-testlogs
           path: ${{ runner.temp }}/testlogs/
           retention-days: 7
           if-no-files-found: warn
@@ -130,13 +144,18 @@ jobs:
     runs-on: macos-26
     timeout-minutes: 60
     env:
-      PROJECT: ios/DokuDoc.xcodeproj
+      RELEASE_DIR: releases/no015-d27-c
+      PROJECT: releases/no015-d27-c/japan/ios/DokuDoc.xcodeproj
       SCHEME: DokuDoc
       DEFAULT_BUNDLE_ID: jp.signlink.DokuDocAdventure
-      DEFAULT_MARKETING_VERSION: "0.11.0"
+      PROJECT_MARKETING_VERSION: "0.15.0"
+      PROJECT_BUILD_NUMBER: "3"
+      DEFAULT_MARKETING_VERSION: "0.16.0"
+      DEFAULT_BUILD_NUMBER: "4"
       BUILD_NUMBER_INPUT: ${{ inputs.build_number }}
       MARKETING_VERSION_INPUT: ${{ inputs.marketing_version }}
       SIGNING: ${{ inputs.signing }}
+      UPLOAD_INPUT: ${{ inputs.upload }}
     steps:
       - uses: actions/checkout@v4
 
@@ -146,6 +165,11 @@ jobs:
           sw_vers
           xcode-select -p
           xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version
+          SDK="$(xcrun --sdk iphoneos --show-sdk-version)"
+          test "${SDK%%.*}" -ge 26
+          xcodebuild -help > "$RUNNER_TEMP/xcodebuild-help.txt" 2>&1
+          grep -q testFlightInternalTestingOnly "$RUNNER_TEMP/xcodebuild-help.txt"
 
       - name: Verify the project settings
         run: |
@@ -153,21 +177,47 @@ jobs:
           xcodebuild -list -project "$PROJECT"
           grep -q "PRODUCT_BUNDLE_IDENTIFIER = $DEFAULT_BUNDLE_ID;" "$PROJECT/project.pbxproj"
           grep -q "DEVELOPMENT_TEAM = TGBNH8WJV6;" "$PROJECT/project.pbxproj"
-          grep -q "MARKETING_VERSION = $DEFAULT_MARKETING_VERSION;" "$PROJECT/project.pbxproj"
-          grep -q "CURRENT_PROJECT_VERSION = 1;" "$PROJECT/project.pbxproj"
-          echo "project: $DEFAULT_BUNDLE_ID / $DEFAULT_MARKETING_VERSION / team TGBNH8WJV6"
+          grep -q "MARKETING_VERSION = $PROJECT_MARKETING_VERSION;" "$PROJECT/project.pbxproj"
+          grep -q "CURRENT_PROJECT_VERSION = $PROJECT_BUILD_NUMBER;" "$PROJECT/project.pbxproj"
+          grep -q "lastKnownFileType = folder; path = Web;" "$PROJECT/project.pbxproj"
+          test -f "$PROJECT/xcshareddata/xcschemes/$SCHEME.xcscheme"
+          python3 - "$PROJECT/project.pbxproj" <<'PY'
+          import pathlib, re, sys
+          p = pathlib.Path(sys.argv[1]).read_text(encoding='utf-8')
+          file_ref = re.search(r'([0-9A-F]{24}) = \{isa = PBXFileReference;[^\n]*path = QuizStore\.swift;', p)
+          assert file_ref, 'QuizStore.swift is not referenced by the project'
+          build_file = re.search(r'([0-9A-F]{24}) = \{isa = PBXBuildFile; fileRef = ' + file_ref.group(1) + ';', p)
+          assert build_file, 'QuizStore.swift has no build file entry'
+          sources = re.search(r'isa = PBXSourcesBuildPhase;[^\n]*files = \(([^)]*)\)', p)
+          assert sources and build_file.group(1) in sources.group(1), 'QuizStore.swift is not compiled by the target'
+          print('QuizStore.swift is compiled into the DokuDoc target: PASS')
+          # 保存先は旧 SaveStore（save-v1.json）とクイズ（quiz-v1.json）で別ファイル
+          app = (pathlib.Path(sys.argv[1]).parents[1] / 'DokuDoc' / 'AppDelegate.swift').read_text(encoding='utf-8')
+          assert 'DokuDocJapan/save-v1.json' in app, 'AppDelegate no longer writes DokuDocJapan/save-v1.json'
+          assert 'DokuDocJapan/quiz-v1.json' in app, 'AppDelegate no longer writes DokuDocJapan/quiz-v1.json'
+          assert 'dokuQuizSave' in app, 'the quiz-lab native bridge (dokuQuizSave) is missing'
+          print('save-v1.json (game) and quiz-v1.json (quiz lab) stay separate: PASS')
+          PY
+          echo "project: $DEFAULT_BUNDLE_ID / project $PROJECT_MARKETING_VERSION ($PROJECT_BUILD_NUMBER) / team TGBNH8WJV6"
 
       - name: Resolve the version and build number
         run: |
           set -euo pipefail
           MV="${MARKETING_VERSION_INPUT:-$DEFAULT_MARKETING_VERSION}"
-          BUILD="${BUILD_NUMBER_INPUT:-1}"
+          BUILD="${BUILD_NUMBER_INPUT:-$DEFAULT_BUILD_NUMBER}"
+          echo "$MV" | grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+$' || {
+            echo "marketing_version must be X.Y.Z: $MV" >&2; exit 1
+          }
           case "$BUILD" in
             ''|*[!0-9]*) echo "build_number must be a positive integer: $BUILD" >&2; exit 1 ;;
           esac
+          if [ "$BUILD" -le "$PROJECT_BUILD_NUMBER" ]; then
+            echo "build_number $BUILD is not above the project value $PROJECT_BUILD_NUMBER (Build 3 is already in App Store Connect)." >&2
+            exit 1
+          fi
           echo "MARKETING_VERSION=$MV" >> "$GITHUB_ENV"
           echo "BUILD_NUMBER=$BUILD" >> "$GITHUB_ENV"
-          echo "archiving $DEFAULT_BUNDLE_ID $MV ($BUILD)"
+          echo "archiving $DEFAULT_BUNDLE_ID $MV ($BUILD) with signing=$SIGNING upload=$UPLOAD_INPUT"
 
       - name: Write the App Store Connect key
         if: inputs.signing != 'none'
@@ -203,6 +253,7 @@ jobs:
             -T /usr/bin/codesign -T /usr/bin/security
           security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k "$KEYCHAIN_PASSWORD" "$KEYCHAIN"
           security list-keychains -d user -s "$KEYCHAIN" $(security list-keychains -d user | tr -d '"')
+          security find-identity -v -p codesigning "$KEYCHAIN" | grep -q 'Apple Distribution'
           echo "SIGNING_KEYCHAIN=$KEYCHAIN" >> "$GITHUB_ENV"
 
       - name: Install the provisioning profile
@@ -213,7 +264,7 @@ jobs:
           set -euo pipefail
           if [ -z "${IOS_PROVISIONING_PROFILE_BASE64:-}" ]; then
             # 未登録でも止めない: PROVISIONING_PROFILE_SPECIFIER + -allowProvisioningUpdates で
-            # Apple ポータルから同じ名前のプロファイルを取得できる（AQUA KARAKURI と同方式）。
+            # Apple ポータルから同じ名前のプロファイルを取得する（D24-B / Build 3 と同じ方式）。
             echo "::warning::IOS_PROVISIONING_PROFILE_BASE64 is not set — Xcode will fetch the profile by name."
             exit 0
           fi
@@ -252,7 +303,7 @@ jobs:
               CODE_SIGN_STYLE=Manual \
               CODE_SIGN_IDENTITY="Apple Distribution" \
               PROVISIONING_PROFILE_SPECIFIER="$IOS_PROVISIONING_PROFILE_NAME" \
-              OTHER_CODE_SIGN_FLAGS="${SIGNING_KEYCHAIN:+--keychain $SIGNING_KEYCHAIN}" \
+              OTHER_CODE_SIGN_FLAGS="--keychain $SIGNING_KEYCHAIN" \
               -allowProvisioningUpdates \
               -authenticationKeyPath "$ASC_KEY_PATH" \
               -authenticationKeyID "$APP_STORE_CONNECT_KEY_ID" \
@@ -263,13 +314,22 @@ jobs:
         run: |
           set -euo pipefail
           APP="$RUNNER_TEMP/DokuDoc.xcarchive/Products/Applications/DokuDoc.app"
+          WEB="$RELEASE_DIR/japan/web"
           test -d "$APP"
           test -f "$APP/DokuDoc"
-          test -f "$APP/Web/index.html"
-          test "$(ls "$APP/Web" | tr -d ' ')" = "index.html"
-          cmp "$APP/Web/index.html" web/index.html
           test -f "$APP/PrivacyInfo.xcprivacy"
           test -f "$APP/Assets.car"
+          test -f "$APP/Web/index.html"
+          test -f "$APP/Web/quiz-lab/bank.js"
+          test -f "$APP/Web/quiz-lab/models.js"
+          test -f "$APP/Web/data/curriculum.js"
+          test -f "$APP/Web/data/scenery27c.js"
+          cmp "$APP/Web/index.html" "$WEB/index.html"
+          cmp "$APP/Web/quiz-lab/bank.js" "$WEB/quiz-lab/bank.js"
+          cmp "$APP/Web/data/curriculum.js" "$WEB/data/curriculum.js"
+          cmp "$APP/Web/data/scenery27c.js" "$WEB/data/scenery27c.js"
+          for item in app assets data index.html quiz-lab; do test -e "$APP/Web/$item"; done
+          test -f "$APP/Web/quiz-lab/ui.js"
           BID=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$APP/Info.plist")
           VER=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$APP/Info.plist")
           BLD=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$APP/Info.plist")
@@ -280,13 +340,15 @@ jobs:
           test "$BLD" = "$BUILD_NUMBER"
           test "$ENC" = "false"
           case "$MIN" in 16.*) ;; *) echo "unexpected MinimumOSVersion: $MIN" >&2; exit 1 ;; esac
-          echo "app: $BID $VER ($BLD) min iOS $MIN"
+          if [ "$SIGNING" != "none" ]; then codesign --verify --deep --strict "$APP"; fi
+          echo "app: $BID $VER ($BLD) min iOS $MIN / signing=$SIGNING"
           echo "icon sets in Assets.car:"
           xcrun --sdk iphoneos assetutil --info "$APP/Assets.car" | grep -c '"Name" : "AppIcon"' || true
           du -sh "$APP"
           mkdir -p "$RUNNER_TEMP/artifacts"
           {
             echo "commit=$(git rev-parse HEAD)"
+            echo "release=$RELEASE_DIR"
             echo "bundle_id=$BID"
             echo "marketing_version=$VER"
             echo "build_number=$BLD"
@@ -294,35 +356,35 @@ jobs:
             echo "ITSAppUsesNonExemptEncryption=$ENC"
             echo "signing=$SIGNING"
             echo "app_size=$(du -sh "$APP" | cut -f1)"
+            echo "html_sha256=$(shasum -a 256 "$APP/Web/index.html" | cut -d' ' -f1)"
           } | tee "$RUNNER_TEMP/artifacts/verification.txt"
           if [ "$SIGNING" = "none" ]; then
-            ditto -c -k --keepParent "$APP" "$RUNNER_TEMP/artifacts/DokuDoc-unsigned.app.zip"
+            ditto -c -k --keepParent "$APP" "$RUNNER_TEMP/artifacts/DokuDoc-D27C-unsigned.app.zip"
           fi
 
       - name: Export options
         if: inputs.signing != 'none'
+        env:
+          IOS_PROVISIONING_PROFILE_NAME: ${{ secrets.IOS_PROVISIONING_PROFILE_NAME }}
+          IOS_TEAM_ID: ${{ secrets.IOS_TEAM_ID }}
         run: |
           set -euo pipefail
-          STYLE="manual"
-          if [ "$SIGNING" = "automatic" ]; then STYLE="automatic"; fi
-          cat > "$RUNNER_TEMP/ExportOptions.plist" <<PLIST
-          <?xml version="1.0" encoding="UTF-8"?>
-          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-          <plist version="1.0">
-          <dict>
-            <key>method</key><string>app-store-connect</string>
-            <key>signingStyle</key><string>$STYLE</string>
-            <key>teamID</key><string>${{ secrets.IOS_TEAM_ID }}</string>
-            <key>uploadSymbols</key><true/>
-            <key>destination</key><string>export</string>
-            <key>provisioningProfiles</key>
-            <dict>
-              <key>$DEFAULT_BUNDLE_ID</key><string>${{ secrets.IOS_PROVISIONING_PROFILE_NAME }}</string>
-            </dict>
-          </dict>
-          </plist>
-          PLIST
-          /usr/libexec/PlistBuddy -c 'Print :signingStyle' "$RUNNER_TEMP/ExportOptions.plist"
+          python3 - "$RUNNER_TEMP/ExportOptions.plist" <<'PY'
+          import os, plistlib, sys
+          with open(sys.argv[1], 'wb') as f:
+              plistlib.dump(dict(
+                  method='app-store-connect',
+                  destination='export',
+                  signingStyle='automatic' if os.environ['SIGNING'] == 'automatic' else 'manual',
+                  teamID=os.environ['IOS_TEAM_ID'],
+                  provisioningProfiles={'jp.signlink.DokuDocAdventure': os.environ['IOS_PROVISIONING_PROFILE_NAME']},
+                  # 内部テスト専用（D24-B / Build 3 と同方式）。App Store 提出はしない。
+                  testFlightInternalTestingOnly=True,
+                  manageAppVersionAndBuildNumber=False,
+                  uploadSymbols=True,
+              ), f)
+          print(open(sys.argv[1], encoding='utf-8').read())
+          PY
 
       - name: Export the IPA
         if: inputs.signing != 'none'
@@ -341,7 +403,17 @@ jobs:
             -authenticationKeyID "$APP_STORE_CONNECT_KEY_ID" \
             -authenticationKeyIssuerID "$APP_STORE_CONNECT_ISSUER_ID"
           ls -lh "$RUNNER_TEMP/ipa"
-          cp "$RUNNER_TEMP"/ipa/*.ipa "$RUNNER_TEMP/artifacts/"
+          IPA=$(ls "$RUNNER_TEMP"/ipa/*.ipa | head -1)
+          test -n "$IPA"
+          unzip -q "$IPA" -d "$RUNNER_TEMP/ipa-unpacked"
+          EXPORTED="$RUNNER_TEMP/ipa-unpacked/Payload/DokuDoc.app"
+          codesign --verify --deep --strict "$EXPORTED"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$EXPORTED/Info.plist")" = "$DEFAULT_BUNDLE_ID"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$EXPORTED/Info.plist")" = "$MARKETING_VERSION"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$EXPORTED/Info.plist")" = "$BUILD_NUMBER"
+          cmp "$EXPORTED/Web/index.html" "$RELEASE_DIR/japan/web/index.html"
+          cp "$IPA" "$RUNNER_TEMP/artifacts/"
+          echo "signed IPA verified: $DEFAULT_BUNDLE_ID $MARKETING_VERSION ($BUILD_NUMBER)" | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Upload to TestFlight (internal)
         if: inputs.upload == 'yes' && inputs.signing != 'none'
@@ -352,17 +424,25 @@ jobs:
           set -euo pipefail
           IPA=$(ls "$RUNNER_TEMP"/ipa/*.ipa | head -1)
           test -n "$IPA"
-          echo "uploading $(basename "$IPA")"
+          echo "uploading $(basename "$IPA") as $MARKETING_VERSION ($BUILD_NUMBER)"
+          set +e
           xcrun altool --upload-app --type ios --file "$IPA" \
             --apiKey "$APP_STORE_CONNECT_KEY_ID" \
             --apiIssuer "$APP_STORE_CONNECT_ISSUER_ID" \
-            --verbose | tee "$RUNNER_TEMP/upload.txt"
-          cp "$RUNNER_TEMP/upload.txt" "$RUNNER_TEMP/artifacts/"
+            --verbose 2>&1 | tee "$RUNNER_TEMP/artifacts/upload.txt"
+          status="${PIPESTATUS[0]}"
+          set -e
+          grep -qE 'No errors uploading|UPLOAD SUCCEEDED' "$RUNNER_TEMP/artifacts/upload.txt" || {
+            echo "::error::altool did not report a successful upload (exit $status). If the build number already exists in App Store Connect, raise build_number and run again." >&2
+            exit 1
+          }
+          echo "TestFlight internal upload: PASS ($MARKETING_VERSION build $BUILD_NUMBER)" | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "No App Store submission. Internal testing only." >> "$GITHUB_STEP_SUMMARY"
 
       - name: Clean up the keychain
         if: always() && inputs.signing == 'manual'
         run: |
-          if [ -n "${SIGNING_KEYCHAIN:-}" ]; then
+          if [ -n "${SIGNING_KEYCHAIN:-}" ] && security list-keychains | grep -q "$SIGNING_KEYCHAIN"; then
             security delete-keychain "$SIGNING_KEYCHAIN" || true
           fi
 
@@ -370,7 +450,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: DOKU-DOC-iOS-No011
+          name: DOKU-DOC-D27C-iOS
           path: ${{ runner.temp }}/artifacts/
           retention-days: 7
           if-no-files-found: warn
