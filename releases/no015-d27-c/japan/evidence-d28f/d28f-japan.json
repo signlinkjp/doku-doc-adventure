@@ -1,0 +1,588 @@
+{
+ "rows": [
+  {
+   "zone": "forest",
+   "x": 8,
+   "z": 6,
+   "draws": 311,
+   "tri": 166518,
+   "models": {
+    "azalea": 2,
+    "pineRoots": 1
+   }
+  },
+  {
+   "zone": "forest",
+   "x": 30,
+   "z": 10,
+   "draws": 149,
+   "tri": 76367,
+   "models": {
+    "pineRoots": 1,
+    "nettle": 1,
+    "daffodil": 2
+   }
+  },
+  {
+   "zone": "town",
+   "x": 7,
+   "z": 5,
+   "draws": 253,
+   "tri": 23175,
+   "models": {
+    "azalea": 1,
+    "dieffenbachia": 1
+   }
+  },
+  {
+   "zone": "beach",
+   "x": 3,
+   "z": 3,
+   "draws": 191,
+   "tri": 23201,
+   "models": {
+    "sago": 2,
+    "pineRoots": 1
+   }
+  },
+  {
+   "zone": "sea",
+   "x": 13.39787137637478,
+   "z": 6.468698059628387,
+   "draws": 148,
+   "tri": 55142,
+   "models": {
+    "elkhorn": 2,
+    "tableCoral": 2,
+    "anemone": 2
+   }
+  }
+ ],
+ "status": {
+  "loaded": true,
+  "tries": 0,
+  "ready": true,
+  "resident": [
+   "d28f-toadstool",
+   "d28f-fernBush",
+   "d28f-azalea",
+   "d28f-daffodil",
+   "d28f-pineRoots-a",
+   "d28f-pineRoots-b"
+  ],
+  "plan": {
+   "forest": 620
+  },
+  "draws": {
+   "azalea": 1
+  },
+  "tris": {
+   "azalea": 3197
+  },
+  "evictions": 0,
+  "models": 25,
+  "lods": {
+   "azalea": {
+    "lods": [
+     1,
+     1
+    ],
+    "alphaCut": 0,
+    "tri": 4212,
+    "bspan": [
+     0.99329,
+     0.8311,
+     1
+    ],
+    "bundle": "azalea",
+    "lodTri": [
+     3197,
+     1015
+    ],
+    "groups": 2
+   },
+   "hydrangea": {
+    "lods": [
+     1,
+     1
+    ],
+    "alphaCut": 0,
+    "tri": 4089,
+    "bspan": [
+     0.81912,
+     1,
+     0.76844
+    ],
+    "bundle": "hydrangea",
+    "lodTri": [
+     2997,
+     1092
+    ],
+    "groups": 2
+   },
+   "sago": {
+    "lods": [
+     1,
+     1
+    ],
+    "alphaCut": 0,
+    "tri": 3700,
+    "bspan": [
+     0.83815,
+     1,
+     0.82869
+    ],
+    "bundle": "sago",
+    "lodTri": [
+     2600,
+     1100
+    ],
+    "groups": 2
+   },
+   "fernBush": {
+    "lods": [
+     1,
+     1
+    ],
+    "alphaCut": 0,
+    "tri": 3693,
+    "bspan": [
+     1,
+     0.84471,
+     0.9677
+    ],
+    "bundle": "fernBush",
+    "lodTri": [
+     2596,
+     1097
+    ],
+    "groups": 2
+   },
+   "nettle": {
+    "lods": [
+     6,
+     6
+    ],
+    "alphaCut": 0.5,
+    "tri": 3743,
+    "bspan": [
+     0.47283,
+     1,
+     0.42373
+    ],
+    "bundle": "nettle",
+    "lodTri": [
+     1902,
+     1841
+    ],
+    "groups": 12
+   },
+   "pineRoots-a": {
+    "lods": [
+     1,
+     1
+    ],
+    "alphaCut": 0,
+    "tri": 1197,
+    "bspan": [
+     1,
+     0.08722,
+     0.55916
+    ],
+    "bundle": "pineRoots",
+    "lodTri": [
+     992,
+     205
+    ],
+    "groups": 2
+   },
+   "pineRoots-b": {
+    "lods": [
+     1,
+     1
+    ],
+    "alphaCut": 0,
+    "tri": 1267,
+    "bspan": [
+     1,
+     0.08722,
+     0.55916
+    ],
+    "bundle": "pineRoots",
+    "lodTri": [
+     991,
+     276
+    ],
+    "groups": 2
+   },
+   "fungusLog": {
+    "lods": [
+     1,
+     1
+    ],
+    "alphaCut": 0,
+    "tri": 2793,
+    "bspan": [
+     0.99834,
+     1,
+     0.96886
+    ],
+    "bundle": "fungusLog",
+    "lodTri": [
+     1795,
+     998
+    ],
+    "groups": 2
+   },
+   "shiitake": {
+    "lods": [
+     1,
+     0
+    ],
+    "alphaCut": 0,
+    "tri": 899,
+    "bspan": [
+     1,
+     0.9148,
+     0.99865
+    ],
+    "bundle": "shiitake",
+    "lodTri": [
+     899,
+     0
+    ],
+    "groups": 1
+   },
+   "oyster": {
+    "lods": [
+     1,
+     0
+    ],
+    "alphaCut": 0,
+    "tri": 899,
+    "bspan": [
+     1,
+     0.84945,
+     0.96235
+    ],
+    "bundle": "oyster",
+    "lodTri": [
+     899,
+     0
+    ],
+    "groups": 1
+   },
+   "bolete": {
+    "lods": [
+     1,
+     0
+    ],
+    "alphaCut": 0,
+    "tri": 900,
+    "bspan": [
+     1,
+     0.993,
+     0.99735
+    ],
+    "bundle": "bolete",
+    "lodTri": [
+     900,
+     0
+    ],
+    "groups": 1
+   },
+   "toadstool": {
+    "lods": [
+     1,
+     0
+    ],
+    "alphaCut": 0,
+    "tri": 898,
+    "bspan": [
+     0.81661,
+     1,
+     0.81686
+    ],
+    "bundle": "toadstool",
+    "lodTri": [
+     898,
+     0
+    ],
+    "groups": 1
+   },
+   "dieffenbachia": {
+    "lods": [
+     1,
+     0
+    ],
+    "alphaCut": 0,
+    "tri": 1296,
+    "bspan": [
+     0.73747,
+     1,
+     0.85889
+    ],
+    "bundle": "dieffenbachia",
+    "lodTri": [
+     1296,
+     0
+    ],
+    "groups": 1
+   },
+   "anthurium": {
+    "lods": [
+     1,
+     0
+    ],
+    "alphaCut": 0,
+    "tri": 1297,
+    "bspan": [
+     0.75536,
+     1,
+     0.6875
+    ],
+    "bundle": "anthurium",
+    "lodTri": [
+     1297,
+     0
+    ],
+    "groups": 1
+   },
+   "daffodil": {
+    "lods": [
+     1,
+     0
+    ],
+    "alphaCut": 0,
+    "tri": 898,
+    "bspan": [
+     0.46096,
+     1,
+     0.329
+    ],
+    "bundle": "daffodil",
+    "lodTri": [
+     898,
+     0
+    ],
+    "groups": 1
+   },
+   "scorpion": {
+    "lods": [
+     1,
+     0
+    ],
+    "alphaCut": 0,
+    "tri": 1796,
+    "bspan": [
+     1,
+     0.91394,
+     0.85708
+    ],
+    "bundle": "scorpion",
+    "lodTri": [
+     1796,
+     0
+    ],
+    "groups": 1
+   },
+   "orbWeaver": {
+    "lods": [
+     1,
+     0
+    ],
+    "alphaCut": 0,
+    "tri": 1597,
+    "bspan": [
+     0.57184,
+     1,
+     0.62751
+    ],
+    "bundle": "orbWeaver",
+    "lodTri": [
+     1597,
+     0
+    ],
+    "groups": 1
+   },
+   "coconutCrab": {
+    "lods": [
+     1,
+     1
+    ],
+    "alphaCut": 0,
+    "tri": 3381,
+    "bspan": [
+     1,
+     0.60467,
+     0.72178
+    ],
+    "bundle": "coconutCrab",
+    "lodTri": [
+     2396,
+     985
+    ],
+    "groups": 2
+   },
+   "urchin": {
+    "lods": [
+     1,
+     0
+    ],
+    "alphaCut": 0,
+    "tri": 2599,
+    "bspan": [
+     0.99703,
+     1,
+     0.99492
+    ],
+    "bundle": "urchin",
+    "lodTri": [
+     2599,
+     0
+    ],
+    "groups": 1
+   },
+   "jellyfish": {
+    "lods": [
+     1,
+     0
+    ],
+    "alphaCut": 0,
+    "tri": 1498,
+    "bspan": [
+     0.61595,
+     1,
+     0.61006
+    ],
+    "bundle": "jellyfish",
+    "lodTri": [
+     1498,
+     0
+    ],
+    "groups": 1
+   },
+   "barracuda": {
+    "lods": [
+     1,
+     1
+    ],
+    "alphaCut": 0,
+    "tri": 3396,
+    "bspan": [
+     0.3057,
+     0.28811,
+     1
+    ],
+    "bundle": "barracuda",
+    "lodTri": [
+     2398,
+     998
+    ],
+    "groups": 2
+   },
+   "staghorn": {
+    "lods": [
+     1,
+     1
+    ],
+    "alphaCut": 0,
+    "tri": 2984,
+    "bspan": [
+     1,
+     0.66281,
+     0.96653
+    ],
+    "bundle": "staghorn",
+    "lodTri": [
+     1993,
+     991
+    ],
+    "groups": 2
+   },
+   "elkhorn": {
+    "lods": [
+     1,
+     1
+    ],
+    "alphaCut": 0,
+    "tri": 2991,
+    "bspan": [
+     1,
+     0.65509,
+     0.96637
+    ],
+    "bundle": "elkhorn",
+    "lodTri": [
+     2000,
+     991
+    ],
+    "groups": 2
+   },
+   "tableCoral": {
+    "lods": [
+     1,
+     1
+    ],
+    "alphaCut": 0,
+    "tri": 2594,
+    "bspan": [
+     0.99634,
+     0.39786,
+     1
+    ],
+    "bundle": "tableCoral",
+    "lodTri": [
+     1598,
+     996
+    ],
+    "groups": 2
+   },
+   "anemone": {
+    "lods": [
+     1,
+     0
+    ],
+    "alphaCut": 0,
+    "tri": 1496,
+    "bspan": [
+     0.93671,
+     1,
+     0.93237
+    ],
+    "bundle": "anemone",
+    "lodTri": [
+     1496,
+     0
+    ],
+    "groups": 1
+   }
+  }
+ },
+ "plan": {
+  "forest": {
+   "n": 620,
+   "free": true,
+   "pools": 0,
+   "inside": true
+  },
+  "town": {
+   "n": 584,
+   "free": true,
+   "pools": 0,
+   "inside": true
+  },
+  "beach": {
+   "n": 666,
+   "free": true,
+   "pools": 8,
+   "inside": true
+  },
+  "sea": {
+   "n": 218,
+   "free": true,
+   "pools": 0,
+   "inside": true
+  }
+ }
+}

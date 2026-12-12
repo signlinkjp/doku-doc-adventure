@@ -45,7 +45,7 @@ def main():
     lazy = {p.name: p.stat().st_size for p in (WEB / 'data').glob('*.js')}
     ck('index.html still under 64KB', size_html < 64 * 1024, size_html)
     ck('boot payload under 1.6MB including the D27-C scripts', boot < 1_600_000, boot)
-    d26 = [k for k in lazy if k not in ('curriculum.js', 'terrain-maps.js', 'habitat-d27b.js', 'habitat-d27c.js', 'scenery27c.js')]
+    d26 = [k for k in lazy if k not in ('curriculum.js', 'terrain-maps.js', 'habitat-d27b.js', 'habitat-d27c.js', 'scenery27c.js', 'models28f.js')]
     ck('D26 lazy payload unchanged (10 deferred data files, wild > 10MB)', len(d26) == 10 and lazy['wild.js'] > 10_000_000, len(d26))
     ck('CC0 scenery payload is lazy and small (< 1.2MB)', 0 < lazy.get('scenery27c.js', 0) < 1_200_000, lazy.get('scenery27c.js'))
     ck('index.html loads the D27-C scripts in order',
