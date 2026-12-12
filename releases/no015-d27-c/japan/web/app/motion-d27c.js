@@ -37,9 +37,9 @@ function motionAngle27C(id,t){
  return p.yaw*.6*Math.sin(t*.001*p.fy*6.283+1.3);
 }
 function motionV27C(e,t){
- const cls=MCLASS27C[e.id]||'plant',p=MOT27C[cls],tt=t*.001,ph=e.x*.7+e.z*.3;
+ const cls=e.habitatD27?.mode==='exhibit'?'still':MCLASS27C[e.id]||'plant',p=MOT27C[cls],tt=t*.001,ph=e.x*.7+e.z*.3;
  const near=Math.hypot(e.x-S.x,e.z-S.z)<2.4;
- const k=near?1.85:1;
+ const d=Math.hypot(e.x-S.x,e.z-S.z),k=e.sightingD28?1+.25*Math.max(0,1-d/2.4):near?1.85:1;
  const yaw=p.yaw*Math.sin(tt*p.fy*6.283+ph)*k;
  const bob=p.bob*Math.sin(tt*p.fb*6.283+ph*1.7)*k;
  let s=1+p.s*Math.sin(tt*p.fb*3.1+ph);
