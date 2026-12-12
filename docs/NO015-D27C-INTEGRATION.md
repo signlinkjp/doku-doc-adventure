@@ -60,10 +60,32 @@ python3 test_d27c.py 8993 japan              # 内部で preflight_d9.py（web==
 cd ../../development/web && python3 test_d27c.py 8994 dev
 ```
 
-## 4. この統合で終わっていないこと
+## 4. TestFlight 発火準備の状態（2026-12-12 に確認）
+
+**結論: D27-C を載せられる発火経路が今は無い。** 既存ワークフローはどれも D27-C の `releases/no015-d27-c/japan/ios` を見ていない。
+
+| ワークフロー | 対象 | トリガ | D27-C を載せられるか |
+|---|---|---|---|
+| `ios-testflight.yml`（DOKU DOC ADVENTURE iOS TestFlight (internal)） | リポジトリ直下の `ios/DokuDoc.xcodeproj`（No.011 世代 0.11.0 / Build 1・単一 `index.html`）と `web/` | `workflow_dispatch` のみ（手動・入力: signing / marketing_version / build_number / upload） | 不可。`cmp web/index.html ios/DokuDoc/Web/index.html` と `ls ios/DokuDoc/Web == index.html` を検証する旧世代専用。2026-12-08 の実行は成功し `Upload to TestFlight (internal)` まで通っている（run 48190074471） |
+| `d24b-japan-signed.yml` | `releases/no015-d23-d`（0.15.0 / Build 3、internal-only IPA を書き出すだけでアップロードしない） | `develop/no015-d23-staging` への push で、しかも自分自身の workflow ファイルが変わった時だけ | 不可 |
+| `d24a-japan-readiness.yml` / `d24-japan-unsigned.yml` | 同上 | 同上 | 不可 |
+
+D27-C を TestFlight に載せるには、次のいずれかが要る。
+
+1. `ios-testflight.yml` に「リリース世代」入力を追加し、`PROJECT` を `releases/no015-d27-c/japan/ios/DokuDoc.xcodeproj`、テストを `japan/web/test_d26.py`・`test_d27b.py`・`test_d27c.py`（HTTP配信＋Playwright、`CHROMIUM` に `/usr/bin/chromium` を渡す）と `japan/ios/scripts/preflight_d9.py` に差し替える。
+2. または D27-C 専用ワークフローを新設する（D24-B と同じ macos-26 / manual signing 経路）。
+
+発火前に必要な作業:
+
+- **バージョン/ビルド番号**: D27-C のプロジェクトは `MARKETING_VERSION = 0.15.0` / `CURRENT_PROJECT_VERSION = 3`。D24-B が App Store Connect の既存 Build 3 を read-only API で確認している（`docs/NO015D24B-SIGNED-GATE.md`）。同じ番号では再アップロードが弾かれるので、`0.16.0 (1)` などへ上げるか、アップロード時に build_number を上書きする（D24-B は再採番を無効にしているので、その方式を流用するなら入力で明示）。
+- **アップロード抑止**: `releases/no015-d27-c/japan/ios/scripts/preflight_d9.py` は `--upload yes` で `D21 internal handoff hold…` を出して必ず失敗する（意図的なゲート）。解除には、医療・生物コンテンツの内部テスト範囲、実機、ASC識別子、ワークフローの確認が要る。
+- **Secrets**（D24-B が 2026-12-10 の成功実行で使用、GitHub API では一覧取得不可のため名前は repo の docs 由来）: `APP_STORE_CONNECT_KEY_ID` / `APP_STORE_CONNECT_ISSUER_ID` / `APP_STORE_CONNECT_PRIVATE_KEY` / `IOS_TEAM_ID`（TGBNH8WJV6）/ `IOS_DIST_CERT_P12_BASE64` / `IOS_DIST_CERT_PASSWORD` / `IOS_PROVISIONING_PROFILE_NAME`（必須）/ `IOS_PROVISIONING_PROFILE_BASE64`（任意）。
+- バンドルIDは D27-C でも `jp.signlink.DokuDocAdventure` / team `TGBNH8WJV6`、`DokuDoc/Web` はフォルダ参照（`lastKnownFileType = folder`）。`japan/ios/DokuDoc/Web` は `japan/web` とバイト一致で、`preflight_d9.py` が全ファイル一致を検証する。
+
+## 5. この統合で終わっていないこと
 
 - 本編へのクイズ組み込み（`engine.js`/`ui.js` の段階取り込み、旧412問との重複排除、保存キー移行）は未着手。QL-007 は独立ラボのまま。
 - QL-007 の863問は `review: editorial_candidate`。生物学・医学の専門家監修前で、種同定・毒性・治療判断には使えない。旧532問には誤答監査の hard 15件・warning 53件が継承所見として残る（指示どおり未修正）。
 - W-001 の54候補は学名・分布・医療情報・素材権利の確認前。`release-gate.mjs` は本編・CIに未接続（全候補を fail-closed で止める試作）。
 - 軽量GLBは iPhone 実機の FPS・メモリ・発熱未測定、本編の3体キャッシュへの搭載も未着手。
-- TestFlight: 既存ワークフローは D27-C を対象にしていないため、発火しても D27-C は載らない（`docs/NO015-D27C-INTEGRATION.md` の「TestFlight 準備」を参照）。
+- TestFlight: 既存ワークフローは D27-C を対象にしていないため、発火しても D27-C は載らない（上の §4「TestFlight 発火準備の状態」を参照）。
