@@ -46,16 +46,16 @@
  ],
  "fail": [],
  "labPayload": {
-  "storage.js": 4137,
+  "storage.js": 2853,
   "models-manifest.json": 9001,
   "observe3d.js": 3261,
   "lab.js": 7036,
   "lab.css": 3127,
   "engine.js": 3322,
-  "ui.js": 8282,
+  "ui.js": 8402,
   "bank.js": 900617,
   "models.js": 2862648
  },
- "bootPayload": 1311365,
+ "bootPayload": 1321404,
  "indexBytes": 23869
 }

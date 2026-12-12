@@ -30,6 +30,7 @@
   "learned progress is reflected on the level buttons",
   "3D filter serves a model question first",
   "rotating the observation model redraws it",
+  "detail toggle redraws the mesh",
   "observation caption says it is not for species identification",
   "初級 offers all 5 of its 3D observation questions",
   "博士級 opens with 博士級 questions",
@@ -46,16 +47,16 @@
  ],
  "fail": [],
  "labPayload": {
-  "storage.js": 4137,
+  "storage.js": 2853,
   "models-manifest.json": 9001,
   "observe3d.js": 3261,
   "lab.js": 7036,
   "lab.css": 3127,
   "engine.js": 3322,
-  "ui.js": 8282,
+  "ui.js": 8402,
   "bank.js": 900617,
   "models.js": 2862648
  },
- "bootPayload": 1328922,
+ "bootPayload": 1338961,
  "indexBytes": 23869
 }
