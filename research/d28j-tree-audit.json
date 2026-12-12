@@ -1,0 +1,48 @@
+[
+  {
+    "name": "E-037_island_tree_01-512.glb",
+    "sha256": "831bfd491c3354ede4257e5d3bc29ab2ef840293334bac6a927dddbbd829ae44",
+    "triangles": 42329,
+    "materials": [
+      {
+        "name": "island_tree_01",
+        "alphaMode": "OPAQUE",
+        "doubleSided": true
+      },
+      {
+        "name": "island_tree_01_leaves",
+        "alphaMode": "BLEND",
+        "doubleSided": true
+      },
+      {
+        "name": "island_tree_01_branches",
+        "alphaMode": "OPAQUE",
+        "doubleSided": true
+      }
+    ],
+    "status": "original retained; not yet in game; needs LOD and visual verification"
+  },
+  {
+    "name": "E-039_jacaranda_tree-512.glb",
+    "sha256": "81c5b430d2ea669abe62a68808af2e3b6d388aabdabcebf893259e2ba7611b08",
+    "triangles": 73875,
+    "materials": [
+      {
+        "name": "jacaranda_tree_branches",
+        "alphaMode": "OPAQUE",
+        "doubleSided": true
+      },
+      {
+        "name": "jacaranda_tree_trunk",
+        "alphaMode": "OPAQUE",
+        "doubleSided": true
+      },
+      {
+        "name": "jacaranda_tree_leaves",
+        "alphaMode": "BLEND",
+        "doubleSided": true
+      }
+    ],
+    "status": "original retained; not yet in game; needs LOD and visual verification"
+  }
+]

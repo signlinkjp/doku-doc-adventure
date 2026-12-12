@@ -70,14 +70,15 @@ def main():
            'data/curriculum.js' in idx.read_text() and len(idx.read_text()) < 64 * 1024)
         # --- lazily loaded payload ---
         try:
-            p.wait_for_function('Object.keys(window.d26Status().loaded).length===10', timeout=120000)
-            ck('all 10 lazy payload files loaded', True)
+            p.wait_for_function('Object.keys(window.d26Status().loaded).length===9', timeout=120000)
+            ck('all 9 lazy payload files loaded', True)
         except Exception:
-            ck('all 10 lazy payload files loaded', False)
+            ck('all 9 lazy payload files loaded', False)
         st = p.evaluate('window.d26Status()')
         ck('no lazy payload failed', not st['failed'])
         ck('wild models present (incl. onihitode)', st['counts']['wild'] >= 6)
-        ck('nature + island payload loaded', st['counts']['nature'] == 3 and st['counts']['islands'] == 3)
+        ck('nature payload loaded; D22-I island payload retired for the D28-J tree',
+           st['counts']['nature'] == 3 and st['counts']['islands'] == 0)
 
         # --- curriculum regression (100 lessons / 412 questions) ---
         if MODE == 'japan':

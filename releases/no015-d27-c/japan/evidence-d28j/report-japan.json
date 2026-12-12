@@ -1,0 +1,167 @@
+{
+ "sizes": {
+  "models28j.js": 3297591,
+  "barracuda28j.js": 958690,
+  "recorded28i.js": 2117281,
+  "recorded28j.js": 2286010
+ },
+ "trees": {
+  "islandTree-body": {
+   "tri": 4504,
+   "alpha": "OPAQUE"
+  },
+  "islandTree-leaves": {
+   "tri": 8871,
+   "alpha": "BLEND"
+  },
+  "islandTree-branches": {
+   "tri": 7227,
+   "alpha": "OPAQUE"
+  },
+  "jacaranda-branches": {
+   "tri": 4490,
+   "alpha": "OPAQUE"
+  },
+  "jacaranda-trunk": {
+   "tri": 1953,
+   "alpha": "OPAQUE"
+  },
+  "jacaranda-leaves": {
+   "tri": 21589,
+   "alpha": "BLEND"
+  }
+ },
+ "barracuda": {
+  "tri": 24762,
+  "keys": 49,
+  "joints": 5
+ },
+ "treesStatus": {
+  "loaded": true,
+  "tries": 0,
+  "draws": 288,
+  "ready": {
+   "islandTree": [
+    {
+     "part": "d28j-islandTree-body",
+     "data": true,
+     "ready": true,
+     "error": null
+    },
+    {
+     "part": "d28j-islandTree-branches",
+     "data": true,
+     "ready": true,
+     "error": null
+    },
+    {
+     "part": "d28j-islandTree-leaves",
+     "data": true,
+     "ready": true,
+     "error": null
+    }
+   ],
+   "jacaranda": [
+    {
+     "part": "d28j-jacaranda-trunk",
+     "data": true,
+     "ready": true,
+     "error": null
+    },
+    {
+     "part": "d28j-jacaranda-branches",
+     "data": true,
+     "ready": true,
+     "error": null
+    },
+    {
+     "part": "d28j-jacaranda-leaves",
+     "data": true,
+     "ready": true,
+     "error": null
+    }
+   ]
+  },
+  "spots": {
+   "forest": [
+    "islandTree@11,8",
+    "jacaranda@18,13",
+    "islandTree@25,7"
+   ]
+  },
+  "alphaMode": "BLEND",
+  "alphaCut": 0,
+  "windD": 0.05,
+  "motion": 4.8
+ },
+ "barracudaStatus": {
+  "state": "ready",
+  "loaded": true,
+  "gpu": true,
+  "draws": 16,
+  "tri": 300192,
+  "joints": 5,
+  "animated": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "keys": 49,
+  "duration": 2,
+  "lods": [
+   [
+    0,
+    18762
+   ],
+   [
+    1,
+    6000
+   ]
+  ],
+  "error": null
+ },
+ "ambient": {
+  "enabled": true,
+  "volume": 0.5,
+  "key": "forest",
+  "context": "running",
+  "playing": true,
+  "loop": true,
+  "duration": 12,
+  "cached": [
+   "underwater",
+   "forest"
+  ],
+  "error": null,
+  "effects": true,
+  "effectsVolume": 0.55,
+  "voices": 0,
+  "noiseBuffers": 0,
+  "music": null,
+  "recordedWater": null,
+  "recordingAvailable": false,
+  "recordedLoadState": "idle",
+  "recordedCache": null,
+  "spatialWater": false,
+  "channels": 2,
+  "recordedBeds": {
+   "loaded": true,
+   "state": "ready",
+   "playing": [
+    "cicada",
+    "wind-leaves",
+    "birds"
+   ],
+   "cache": [
+    "cicada",
+    "wind-leaves",
+    "birds"
+   ],
+   "bytes": 4939200,
+   "pending": [],
+   "error": null
+  },
+  "bedMix": "birds:0.55,cicada:0.34,wind-leaves:0.3"
+ }
+}

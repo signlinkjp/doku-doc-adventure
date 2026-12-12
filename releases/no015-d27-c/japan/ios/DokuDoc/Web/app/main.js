@@ -342,7 +342,7 @@ window.regionStatsD15=regionStatsD15;
 function book(){let ja=locale()==='ja',stats=regionStatsD15();const choices=[['all',ja?'すべて':'All'],['okinawa',ja?'沖縄':'Okinawa'],['japan',ja?'日本本土':'Japan mainland'],...(releaseD18==='development'?[['world',ja?'海外開発版':'Overseas preview']]:[])];open('毒・危険対象図鑑 '+activeCountD12(S.observed)+'/'+entries.length,`<div data-no-translate><div class="booklab">${btn('lexOpen14',locale()==='ja'?'📚 毒成分・作用辞典':'📚 Toxin dictionary','primary')}${btn('quizLabOpen',locale()==='ja'?'🧪 毒クイズラボ（863問・4段階・3D観察）':'🧪 Quiz lab (863 questions, 4 levels, 3D)')}${btn('quizDictOpen',locale()==='ja'?'📖 毒成分辞典（50項目）':'📖 Toxin dictionary (50 items)')}</div><label>${ja?'地域':'Region'} <select id="bookRegionD15">${choices.map(([v,t])=>`<option value="${v}" ${bookRegionD15===v?'selected':''}>${t}</option>`).join('')}</select></label><label>${ja?'図鑑内検索（観察済みの名称）':'Search observed names'} <input id="guideSearchD18" type="search" autocomplete="off"></label><p id="regionStatsD15" class="muted">${choices.slice(1).map(([v,t])=>`${t}: ${stats[v].observed}/${stats[v].topics} · ${stats[v].questions} ${ja?'問':'questions'}`).join(' / ')}</p></div>`+entries.filter(e=>bookRegionD15==='all'||regionOfD15(e)===bookRegionD15).map(e=>{let seen=S.observed.includes(e.id), mastered=S.master.includes(e.id);return tile(seen?e.icon+' '+e.name:'🔒 未発見',seen?`<p class="${mastered?'good':'muted'}">${mastered?'対応マスター':'観察済み'}</p><p>${e.info}</p>${link(e)}<br><button data-specimen7="${e.id}">${locale()==='ja'?'🔍 3D観察':'🔍 3D observation'}</button><button data-train="${e.id}">救助訓練を復習</button>`:'<p>地域を探索して観察しよう。</p>')}).join(''));$('lexOpen14').onclick=()=>toxinLexiconD14();$('quizLabOpen').onclick=()=>openQuizLab('lab',book);$('quizDictOpen').onclick=()=>openQuizLab('dict',book);$('guideSearchD18').oninput=()=>{const q=$('guideSearchD18').value.trim().toLocaleLowerCase();for(const tile of $('modalBody').querySelectorAll('.tile'))tile.hidden=!!q&&!tile.textContent.toLocaleLowerCase().includes(q)};$('bookRegionD15').onchange=()=>{bookRegionD15=$('bookRegionD15').value;book()};document.querySelectorAll('[data-specimen7]').forEach(b=>b.onclick=()=>openSpecimen7(entries.find(e=>e.id===b.dataset.specimen7),'book'));document.querySelectorAll('[data-train]').forEach(b=>b.onclick=()=>begin(entries.find(e=>e.id===b.dataset.train)))}
 let exhibitPage=0;function museumEntries(){return entries.filter(e=>S.master.includes(e.id)).slice(exhibitPage*16,exhibitPage*16+16)}
 function museum(){open('DOKU DOC MUSEUM · 仮想展示',`<p class="muted">対応をマスターした対象が展示されます。3D展示室は試作モデルです。</p><div class="grid">${entries.map(e=>tile(S.master.includes(e.id)?e.icon+' '+e.name:'🔒 未獲得',`<p>${S.master.includes(e.id)?'対応マスター':'救助訓練で解放'}</p>${S.master.includes(e.id)?`<button data-exhibit7="${e.id}">${locale()==='ja'?'🔍 3D観察':'🔍 3D observation'}</button>`:''}`)).join('')}</div><label>展示ページ <select id="exhibitPage">${Array.from({length:Math.max(1,Math.ceil(activeCountD12(S.master)/16))},(_,i)=>`<option value="${i}" ${i===exhibitPage?'selected':''}>${i+1}</option>`).join('')}</select></label>${btn('enterMuseum','3D展示室へ入る','primary')}`);document.querySelectorAll('[data-exhibit7]').forEach(b=>b.onclick=()=>openSpecimen7(entries.find(e=>e.id===b.dataset.exhibit7),'museumList'));$('enterMuseum').onclick=()=>{exhibitPage=Number($('exhibitPage').value);S.zone='museum';S.x=5;S.z=5;save();close();say('展示室へようこそ。地域ボタンから探索へ戻れます。')}}
-function settings(){open('設定・アバター',`<label class="formrow">名前<input id="name" maxlength="16" value="${esc(S.avatar.name)}"></label><label class="formrow">衣装色<select id="color">${[['#e8ae5d','サファリ'],['#46a7a2','マリン'],['#c37d9b','ローズ'],['#8b9ad3','ブルー']].map(([v,n])=>`<option value="${v}" ${S.avatar.color===v?'selected':''}>${n}</option>`).join('')}</select></label><label class="formrow">肌色<select id="skin">${[['#dbad86','ライト'],['#a96f4f','ミディアム'],['#70452f','ディープ']].map(([v,n])=>`<option value="${v}" ${S.avatar.skin===v?'selected':''}>${n}</option>`).join('')}</select></label><label class="formrow">帽子色<select id="hat">${[['#686b49','カーキ'],['#354b69','ネイビー'],['#9b5252','赤']].map(([v,n])=>`<option value="${v}" ${S.avatar.hat===v?'selected':''}>${n}</option>`).join('')}</select></label><label class="formrow">モード<select id="pro"><option value="false" ${!S.pro?'selected':''}>FREE</option><option value="true" ${S.pro?'selected':''}>PRO体験（課金なし）</option></select></label><label class="formrow">難易度<select id="diff"><option value="easy" ${S.difficulty==='easy'?'selected':''}>初級・死亡なし</option><option value="normal" ${S.difficulty==='normal'?'selected':''}>中級</option><option value="hard" ${S.difficulty==='hard'?'selected':''}>上級（PRO体験）</option></select></label><label class="formrow">描画品質<select id="quality">${[['auto','自動・標準'],['low','軽量'],['high','高品質']].map(([v,n])=>`<option value="${v}" ${S.quality===v?'selected':''}>${n}</option>`).join('')}</select></label><p class="muted">描画負荷の調整。実機の性能は未確認です。</p><label class="formrow">${locale()==='ja'?'環境音（自然音・合成音）':'Ambient sound (recorded / synthetic)'}<select id="ambientF"><option value="off" ${!S.ambientF?'selected':''}>OFF</option><option value="on" ${S.ambientF?'selected':''}>ON</option></select></label><label class="formrow">${locale()==='ja'?'環境音量':'Ambient volume'}<input id="ambientVolumeF" type="range" min="0" max="100" value="${Math.round(AmbientF.volume()*100)}"></label><label class="formrow">${locale()==='ja'?'効果音（足音・発見・クイズ）':'Effects (steps, discoveries, quizzes)'}<select id="effectsH"><option value="off" ${!S.effectsH?'selected':''}>OFF</option><option value="on" ${S.effectsH?'selected':''}>ON</option></select></label><label class="formrow">${locale()==='ja'?'効果音量':'Effects volume'}<input id="effectsVolumeH" type="range" min="0" max="100" value="${Math.round(AudioH.fxVolume()*100)}"></label><label class="formrow">${locale()==='ja'?'地域別BGM':'Regional music'}<select id="musicI"><option value="off" ${!S.musicI?'selected':''}>OFF</option><option value="on" ${S.musicI?'selected':''}>ON</option></select></label><label class="formrow">${locale()==='ja'?'BGM音量':'Music volume'}<input id="musicVolumeI" type="range" min="0" max="100" value="${Math.round(AudioH.musicVolume()*100)}"></label><p class="muted">課金機能なし。PRO体験では上級を選べます。保存：${storageOK?(window.webkit?.messageHandlers?.dokuSave?'端末内（iOS）':'ブラウザ内'):'利用不可'}</p><p id="settingsError" class="danger"></p>${btn('apply','保存して戻る','primary')}${btn('reset','進捗を初期化')}<hr><p class="muted">TestFlight diagnostics / 実機検証（30秒・同じ地域と画質で測定）</p><button id="perfStart9">Start 30s test / 測定開始</button><pre id="perfView9" style="white-space:pre-wrap;overflow-wrap:anywhere;font-size:11px"></pre>`);$('perfView9').textContent=JSON.stringify(window.performanceReport9?.()||{},null,2);$('perfStart9').onclick=()=>{close();window.startPerformance9?.()};$('apply').onclick=()=>{let p=$('pro').value==='true',d=$('diff').value;if(d==='hard'&&!p){$('settingsError').textContent='上級にはPRO体験を選択してください。';return}S.pro=p;S.difficulty=d;S.quality=$('quality').value;S.musicI=$('musicI').value==='on';S.musicVolumeI=Number($('musicVolumeI').value)/100;S.effectsH=$('effectsH').value==='on';S.effectsVolumeH=Number($('effectsVolumeH').value)/100;S.ambientF=$('ambientF').value==='on';S.ambientVolumeF=Number($('ambientVolumeF').value)/100;if(S.ambientF||S.effectsH||S.musicI){AmbientF.unlock();AmbientF.tick();}else AmbientF.halt();if(!canTravelD18(S.zone,p)){S.zone='forest';S.x=5;S.z=5;window.resetDepth?.();contactSeen.clear();}S.avatar={name:$('name').value.trim()||'探検家',color:$('color').value,skin:$('skin').value,hat:$('hat').value};save();close()};$('reset').onclick=()=>{open('進捗初期化','<p>図鑑・ポイント・装備・アバターが初期化されます。</p>'+btn('confirmReset','初期化する')+btn('cancelReset','取り消す','primary'));$('confirmReset').onclick=()=>{S={...initial(),locale:locale()};save();close()};$('cancelReset').onclick=settings}}
+function settings(){open('設定・アバター',`<label class="formrow">名前<input id="name" maxlength="16" value="${esc(S.avatar.name)}"></label><label class="formrow">衣装色<select id="color">${[['#e8ae5d','サファリ'],['#46a7a2','マリン'],['#c37d9b','ローズ'],['#8b9ad3','ブルー']].map(([v,n])=>`<option value="${v}" ${S.avatar.color===v?'selected':''}>${n}</option>`).join('')}</select></label><label class="formrow">肌色<select id="skin">${[['#dbad86','ライト'],['#a96f4f','ミディアム'],['#70452f','ディープ']].map(([v,n])=>`<option value="${v}" ${S.avatar.skin===v?'selected':''}>${n}</option>`).join('')}</select></label><label class="formrow">帽子色<select id="hat">${[['#686b49','カーキ'],['#354b69','ネイビー'],['#9b5252','赤']].map(([v,n])=>`<option value="${v}" ${S.avatar.hat===v?'selected':''}>${n}</option>`).join('')}</select></label><label class="formrow">モード<select id="pro"><option value="false" ${!S.pro?'selected':''}>FREE</option><option value="true" ${S.pro?'selected':''}>PRO体験（課金なし）</option></select></label><label class="formrow">難易度<select id="diff"><option value="easy" ${S.difficulty==='easy'?'selected':''}>初級・死亡なし</option><option value="normal" ${S.difficulty==='normal'?'selected':''}>中級</option><option value="hard" ${S.difficulty==='hard'?'selected':''}>上級（PRO体験）</option></select></label><label class="formrow">描画品質<select id="quality">${[['auto','自動・標準'],['low','軽量'],['high','高品質']].map(([v,n])=>`<option value="${v}" ${S.quality===v?'selected':''}>${n}</option>`).join('')}</select></label><p class="muted">描画負荷の調整。実機の性能は未確認です。</p><label class="formrow">${locale()==='ja'?'環境音（自然録音＋合成音）':'Ambient sound (recorded / synthetic)'}<select id="ambientF"><option value="off" ${!S.ambientF?'selected':''}>OFF</option><option value="on" ${S.ambientF?'selected':''}>ON</option></select></label><label class="formrow">${locale()==='ja'?'環境音量':'Ambient volume'}<input id="ambientVolumeF" type="range" min="0" max="100" value="${Math.round(AmbientF.volume()*100)}"></label><label class="formrow">${locale()==='ja'?'効果音（足音・発見・クイズ）':'Effects (steps, discoveries, quizzes)'}<select id="effectsH"><option value="off" ${!S.effectsH?'selected':''}>OFF</option><option value="on" ${S.effectsH?'selected':''}>ON</option></select></label><label class="formrow">${locale()==='ja'?'効果音量':'Effects volume'}<input id="effectsVolumeH" type="range" min="0" max="100" value="${Math.round(AudioH.fxVolume()*100)}"></label><label class="formrow">${locale()==='ja'?'地域別BGM':'Regional music'}<select id="musicI"><option value="off" ${!S.musicI?'selected':''}>OFF</option><option value="on" ${S.musicI?'selected':''}>ON</option></select></label><label class="formrow">${locale()==='ja'?'BGM音量':'Music volume'}<input id="musicVolumeI" type="range" min="0" max="100" value="${Math.round(AudioH.musicVolume()*100)}"></label><p class="muted">課金機能なし。PRO体験では上級を選べます。保存：${storageOK?(window.webkit?.messageHandlers?.dokuSave?'端末内（iOS）':'ブラウザ内'):'利用不可'}</p><p id="settingsError" class="danger"></p>${btn('apply','保存して戻る','primary')}${btn('reset','進捗を初期化')}<hr><p class="muted">TestFlight diagnostics / 実機検証（30秒・同じ地域と画質で測定）</p><button id="perfStart9">Start 30s test / 測定開始</button><pre id="perfView9" style="white-space:pre-wrap;overflow-wrap:anywhere;font-size:11px"></pre>`);$('perfView9').textContent=JSON.stringify(window.performanceReport9?.()||{},null,2);$('perfStart9').onclick=()=>{close();window.startPerformance9?.()};$('apply').onclick=()=>{let p=$('pro').value==='true',d=$('diff').value;if(d==='hard'&&!p){$('settingsError').textContent='上級にはPRO体験を選択してください。';return}S.pro=p;S.difficulty=d;S.quality=$('quality').value;S.musicI=$('musicI').value==='on';S.musicVolumeI=Number($('musicVolumeI').value)/100;S.effectsH=$('effectsH').value==='on';S.effectsVolumeH=Number($('effectsVolumeH').value)/100;S.ambientF=$('ambientF').value==='on';S.ambientVolumeF=Number($('ambientVolumeF').value)/100;if(S.ambientF||S.effectsH||S.musicI){AmbientF.unlock();AmbientF.tick();}else AmbientF.halt();if(!canTravelD18(S.zone,p)){S.zone='forest';S.x=5;S.z=5;window.resetDepth?.();contactSeen.clear();}S.avatar={name:$('name').value.trim()||'探検家',color:$('color').value,skin:$('skin').value,hat:$('hat').value};save();close()};$('reset').onclick=()=>{open('進捗初期化','<p>図鑑・ポイント・装備・アバターが初期化されます。</p>'+btn('confirmReset','初期化する')+btn('cancelReset','取り消す','primary'));$('confirmReset').onclick=()=>{S={...initial(),locale:locale()};save();close()};$('cancelReset').onclick=settings}}
 let quizLabPromise=null;function loadQuizLab(){return quizLabPromise||(quizLabPromise=new Promise((res,rej)=>{const s=document.createElement('script');s.src='quiz-lab/lab.js';s.onload=()=>res(window.DokuQuizLab);s.onerror=()=>{quizLabPromise=null;rej(new Error('quiz-lab/lab.js'))};document.head.append(s)}))}function openQuizLab(mode,back){const b1=$('quizLabBtn'),b2=$('quizDictBtn');if(b1)b1.disabled=true;if(b2)b2.disabled=true;loadQuizLab().then(lab=>lab.open(mode,{back:back,open:open,close:close})).catch(()=>{open('読み込みエラー','<p class="note bad">クイズラボのデータ（quiz-lab/）を読み込めませんでした。端末内のデータです。アプリを再起動してお試しください。</p>'+btn('labErrBack','閉じる','primary'));$('labErrBack').onclick=close}).finally(()=>{if(b1)b1.disabled=false;if(b2)b2.disabled=false})}
 $('doctor').onclick=doctor;$('coop').onclick=coop;$('observe').onclick=observe;$('interact').onclick=startTraining;$('supply').onclick=supply;$('travel').onclick=travel;$('bag').onclick=bag;$('book').onclick=book;$('museum').onclick=museum;$('settings').onclick=settings;$('close').onclick=close;$('language').onclick=languages;$('quizLabBtn').onclick=()=>openQuizLab('lab');$('quizDictBtn').onclick=()=>openQuizLab('dict');new MutationObserver(()=>localizeModal()).observe($('modalBody'),{childList:true,subtree:true,characterData:true});localizeStatic();
 const km={ArrowUp:'up',w:'up',ArrowLeft:'left',a:'left',ArrowDown:'down',s:'down',ArrowRight:'right',d:'right'};
@@ -423,7 +423,7 @@ const AudioH=(()=>{
  let recordedLoadState='idle',recordedCache=null;
  function currentWater(){const p=S.ambientF&&volume()>0?nearestWater(S.zone,S.x,S.z):null;return p&&waterPose(p,S.x,S.z,window.getCameraYaw?.()||0).gain>0?p:null}
  function ensureRecordedI(){
-  if(window.DokuRecordedI||!window.DokuRecordedIEnabled||recordedLoadState!=='idle')return;
+  if(window.DokuRecordedI||window.DokuRecordedIEnabled===false||recordedLoadState!=='idle')return;
   recordedLoadState='loading';
   try{const s=document.createElement('script');s.src='data/recorded28i.js';s.onload=()=>{recordedLoadState=window.DokuRecordedI?'ready':'failed'};s.onerror=()=>{recordedLoadState='failed'};document.head.append(s)}catch{recordedLoadState='failed'}
  }
@@ -467,17 +467,113 @@ const AudioH=(()=>{
    if(i>=0){const fade=Math.max(0,Math.min(1,i/(rate*.16),(n-1-i)/(rate*.16)));L[i]=Math.max(-.8,Math.min(.8,(v+p)*fade));R[i]=Math.max(-.8,Math.min(.8,(v-p)*fade));}
   }return b;
  }
+/* D28-J: recorded nature beds. One mono loop per layer, short stereo width delay,
+   per-zone mix, lazy payload (data/recorded28j.js). Recordings are public-domain /
+   CC0 field recordings; the synthetic bed stays underneath so a missing payload
+   never silences the world. No network, no microphone. */
+const bedZones={
+ forest:[['birds',.55],['cicada',.34],['wind-leaves',.30]],
+ mainland:[['birds',.60],['wind-leaves',.28]],
+ asia_east:[['birds',.55],['cicada',.30],['wind-leaves',.26]],
+ asia_southeast:[['birds',.50],['cicada',.36],['wind-leaves',.28]],
+ amazon:[['rain',.48],['birds',.42],['cicada',.24]],
+ australia:[['birds',.48],['wind-leaves',.34]],
+ beach:[['wind-leaves',.20]],
+ asia_coast:[['wind-leaves',.18]],
+ sea:[['underwater',.55]],
+ reef:[['underwater',.60]]
+};
+const BED_GAIN=2.2,BED_LOOPS=4,BED_BYTES=6000000,BED_PAYLOAD=3600000;
+let bedScript='idle',bedError=null,bedBytes=0;
+const bedCache=new Map(),bedLayers=new Map(),bedPending=new Set();
+function ensureRecordedJ(){
+ if(window.DokuRecordedJ||bedScript!=='idle')return;
+ if(typeof document==='undefined'||typeof document.createElement!=='function'){bedScript='unavailable';return}
+ bedScript='loading';
+ try{const s=document.createElement('script');s.src='data/recorded28j.js';s.onload=()=>{bedScript=window.DokuRecordedJ?'ready':'failed'};s.onerror=()=>{bedScript='failed'};document.head.append(s)}catch{bedScript='failed'}
+}
+function bedEvict(keep){
+ if(!bedCache.size)return;
+ const live=new Set([...bedLayers.keys(),keep]);
+ while(bedCache.size>BED_LOOPS||bedBytes>BED_BYTES){
+  const victim=[...bedCache.keys()].find(k=>!live.has(k));
+  if(!victim)break;
+  const old=bedCache.get(victim);bedCache.delete(victim);bedBytes-=old.bytes;
+ }
+}
+function stopBed(key){
+ const l=bedLayers.get(key);if(!l)return;
+ bedLayers.delete(key);
+ try{l.gain.gain.setTargetAtTime(0,ctx.currentTime,.12)}catch{}
+ try{l.src.stop(ctx.currentTime+.4)}catch{}
+ try{l.src.disconnect();l.gain.disconnect();for(const n of l.tail||[])try{n.disconnect()}catch{}}catch{}
+}
+function stopBeds(){for(const key of [...bedLayers.keys()])stopBed(key)}
+function startBed(key,buffer,w){
+ try{
+  const src=ctx.createBufferSource(),gain=ctx.createGain();
+  src.buffer=buffer;src.loop=true;gain.gain.setValueAtTime(0,ctx.currentTime);src.connect(gain);
+  const tail=[];
+  if(typeof ctx.createStereoPanner==='function'&&typeof ctx.createDelay==='function'){
+   const late=ctx.createDelay(.08);late.delayTime.value=.011;
+   const gl=ctx.createGain(),gr=ctx.createGain(),pl=ctx.createStereoPanner(),pr=ctx.createStereoPanner();
+   gl.gain.value=.60;gr.gain.value=.60;pl.pan.value=-.42;pr.pan.value=.42;
+   gain.connect(gl);gl.connect(pl);pl.connect(ctx.destination);
+   gain.connect(late);late.connect(gr);gr.connect(pr);pr.connect(ctx.destination);
+   tail.push(late,gl,gr,pl,pr);
+  }else gain.connect(ctx.destination);
+  src.start(0,Math.random()*Math.max(0,buffer.duration-.5));
+  gain.gain.linearRampToValueAtTime(Math.min(1,volume()*w*BED_GAIN),ctx.currentTime+.8);
+  bedLayers.set(key,{src,gain,w,tail});
+ }catch(e){bedError=String(e)}
+}
+function loadBed(key,payload,w){
+ if(bedPending.has(key))return;
+ const hit=bedCache.get(key);
+ if(hit&&hit.payload===payload){bedCache.delete(key);bedCache.set(key,hit);startBed(key,hit.buffer,w);return}
+ if(typeof payload!=='string'||payload.length>BED_PAYLOAD||typeof ctx.decodeAudioData!=='function'){bedError='recording payload';return}
+ bedPending.add(key);
+ const bytes=Uint8Array.from(atob(payload),c=>c.charCodeAt(0));
+ Promise.resolve().then(()=>ctx.decodeAudioData(bytes.buffer)).then(buffer=>{
+  bedPending.delete(key);
+  if(!Number.isFinite(buffer.duration)||buffer.duration<=0||buffer.duration>20||buffer.numberOfChannels!==1||buffer.length*4>3000000)throw Error('recording format or budget');
+  const b=buffer.length*4;bedCache.set(key,{payload,buffer,bytes:b});bedBytes+=b;bedEvict(key);
+  if(paused||document.hidden||!S.ambientF||ctx.state!=='running'||!(bedZones[S.zone]||[]).some(([k])=>k===key))return;
+  const live=bedLayers.get(key);if(live){live.gain.gain.setTargetAtTime(Math.min(1,volume()*w*BED_GAIN),ctx.currentTime,.2);return}
+  startBed(key,buffer,w);
+ }).catch(e=>{bedPending.delete(key);bedError=String(e)});
+}
+function updateBeds(){
+ if(!S.ambientF||volume()===0||!ctx||ctx.state!=='running'||paused||document.hidden){stopBeds();return}
+ const want=bedZones[S.zone]||[];
+ if(!want.length){stopBeds();return}
+ ensureRecordedJ();
+ const data=window.DokuRecordedJ;
+ if(!data){stopBeds();return}
+ const live=want.filter(([k])=>!!data[k]);
+ for(const key of [...bedLayers.keys()])if(!live.some(([k])=>k===key))stopBed(key);
+ for(const [key,w] of live){
+  const payload=data[key];
+  const live=bedLayers.get(key);
+  if(live){live.gain.gain.setTargetAtTime(Math.min(1,volume()*w*BED_GAIN),ctx.currentTime,.2);continue}
+  const hit=bedCache.get(key);
+  if(hit&&hit.payload===payload)startBed(key,hit.buffer,w);
+  else loadBed(key,payload,w);
+ }
+}
+function bedActive(){return !!(window.DokuRecordedJ&&(bedZones[S.zone]||[]).length&&bedLayers.size)}
+function bedGain(){return bedActive()?.16:.4}
  function stopAmbient(){if(ambient){try{ambient.stop()}catch{}try{ambient.disconnect()}catch{}ambient=null}key=null;if(bus)bus.gain.value=0}
  function stopFX(){for(const v of [...fx]){try{v.stop()}catch{}try{v.disconnect()}catch{}}fx.clear()}
- function halt(){epoch++;pending=false;stopAmbient();stopFX();stopMusic();stopWater();lastPos=null;travel=0}
+ function halt(){epoch++;pending=false;stopAmbient();stopFX();stopMusic();stopWater();stopBeds();lastPos=null;travel=0}
  function tick(){
   if(!S.effectsH||fxVolume()===0)stopFX();
   if(!ctx||paused||document.hidden||!enabled()||ctx.state!=='running'){stopAmbient();stopMusic();stopWater();return}
-  updateMusic();updateWater();
+  updateMusic();updateWater();updateBeds();
   const k=S.ambientF?zoneKey(S.zone):null;if(!k){stopAmbient();return}
-  if(k===key&&ambient){bus.gain.setTargetAtTime(volume()*.4,ctx.currentTime,.06);return}
+  if(k===key&&ambient){bus.gain.setTargetAtTime(volume()*bedGain(),ctx.currentTime,.06);return}
   stopAmbient();
-  try{if(!cache.has(k))cache.set(k,make(k));ambient=ctx.createBufferSource();ambient.buffer=cache.get(k);ambient.loop=true;ambient.connect(bus);bus.gain.setValueAtTime(0,ctx.currentTime);bus.gain.linearRampToValueAtTime(volume()*.4,ctx.currentTime+.25);ambient.start();key=k;error=null}catch(e){stopAmbient();error=String(e)}
+  try{if(!cache.has(k))cache.set(k,make(k));ambient=ctx.createBufferSource();ambient.buffer=cache.get(k);ambient.loop=true;ambient.connect(bus);bus.gain.setValueAtTime(0,ctx.currentTime);bus.gain.linearRampToValueAtTime(volume()*bedGain(),ctx.currentTime+.25);ambient.start();key=k;error=null}catch(e){stopAmbient();error=String(e)}
  }
  async function unlock(){paused=false;if(!enabled()||document.hidden||pending)return;
   try{if(!ctx){const AC=window.AudioContext||window.webkitAudioContext;if(!AC)throw Error('Web Audio unavailable');ctx=new AC();bus=ctx.createGain();bus.gain.value=0;bus.connect(ctx.destination)}
@@ -518,7 +614,7 @@ const AudioH=(()=>{
  for(const e of ['pointerdown','keydown'])document.addEventListener(e,v=>{if(v.isTrusted&&enabled()&&(!ctx||ctx.state!=='running'))unlock()},{passive:true});
  setInterval(tick,350);
  const oldSuspend=window.dokuSuspend;window.dokuSuspend=()=>{suspend();oldSuspend?.()};
- return {unlock,tick,suspend,halt,volume,fxVolume,musicVolume,effect,movement,status:()=>({enabled:!!S.ambientF,volume:volume(),key,context:ctx?.state||'not-created',playing:!!ambient,loop:ambient?.loop||false,duration:ambient?.buffer?.duration||0,cached:[...cache.keys()],error,effects:!!S.effectsH,effectsVolume:fxVolume(),voices:fx.size,noiseBuffers:noiseCache.size,music:musicKey,recordedWater:waterKey,recordingAvailable:!!window.DokuRecordedI,recordedLoadState,recordedCache:recordedCache?.key||null,spatialWater:!!water?.pan,channels:ambient?.buffer?.numberOfChannels||0})};
+ return {unlock,tick,suspend,halt,volume,fxVolume,musicVolume,effect,movement,status:()=>({enabled:!!S.ambientF,volume:volume(),key,context:ctx?.state||'not-created',playing:!!ambient,loop:ambient?.loop||false,duration:ambient?.buffer?.duration||0,cached:[...cache.keys()],error,effects:!!S.effectsH,effectsVolume:fxVolume(),voices:fx.size,noiseBuffers:noiseCache.size,music:musicKey,recordedWater:waterKey,recordingAvailable:!!window.DokuRecordedI,recordedLoadState,recordedCache:recordedCache?.key||null,spatialWater:!!water?.pan,channels:ambient?.buffer?.numberOfChannels||0,recordedBeds:{loaded:!!window.DokuRecordedJ,state:bedScript,playing:[...bedLayers.keys()],cache:[...bedCache.keys()],bytes:bedBytes,pending:[...bedPending],error:bedError},bedMix:(bedZones[S.zone]||[]).map(([k,w])=>k+':'+w).join(',')})};
 })();
 const AmbientF=AudioH;
 window.ambientStatusF=AudioH.status;
