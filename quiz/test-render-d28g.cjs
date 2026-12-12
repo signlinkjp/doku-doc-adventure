@@ -38,6 +38,8 @@ function run(source){
  'ck("POT rectangular D28F textures eligible for mipmaps",d28fMipEligible28G("d28f-azalea",512,256));',
  'ck("NPOT textures remain on WebGL1 safe path",!d28fMipEligible28G("d28f-azalea",300,256)&&!d28fMipEligible28G("d28f-azalea",0,512));',
  'ck("existing non D28F textures unchanged",!d28fMipEligible28G("wild-star",512,512));',
+ 'clear();ready("azalea");scanData015D4[K28F("azalea")].alphaMode="BLEND";drawBundle28F("azalea",[item("azalea")],0);ck("leaf blend draw restores GL state",depth&&!blend&&drawCount===1);',
+ 'clear();ready("azalea");throwDraw=true;try{drawBundle28F("azalea",[item("azalea")],0)}catch{}ck("leaf blend exception restores GL state",depth&&!blend);',
  'return results;'].join('\n');
  return new Function(prefix+'\n'+source.slice(start,end)+'\n'+checks)();
 }
