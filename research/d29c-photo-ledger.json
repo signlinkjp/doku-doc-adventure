@@ -1,6 +1,6 @@
 {
  "status": "approved local reference photos",
- "generated": "2026-12-12T23:18:01Z",
+ "generated": "2026-12-12T23:42:06Z",
  "source": "Wikimedia Commons API",
  "licensePolicy": "CC0, Public Domain, CC BY 2.0/2.5/3.0/4.0 only",
  "identifications": "species = file title/description matched the scientific name; genus/higher = labelled reference photo",
@@ -38,41 +38,6 @@
     "sha256": "b698319e71b45b2d403068075680ca9f13540a4d1087d9bd4f8ec8e39f1737ac"
    },
    "retrieved": "2026-12-12T23:10:11Z",
-   "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning."
-  },
-  {
-   "id": "physalia",
-   "name": "カツオノエボシ",
-   "taxon": "Physalia physalis",
-   "identification": "species",
-   "searchTerm": "Physalia physalis",
-   "fileTitle": "File:Portuguese Man-O-War (Physalia physalis).jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:Portuguese_Man-O-War_(Physalia_physalis).jpg",
-   "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Portuguese_Man-O-War_%28Physalia_physalis%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "license": "Public domain",
-   "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-   "credit": "Image courtesy of Islands in the Sea 2002, NOAA/OER.",
-   "creditRaw": "Image courtesy of Islands in the Sea 2002, NOAA/OER.",
-   "description": "Portuguese man-of-war ( Physalia physalis )",
-   "original": {
-    "bytes": 901156,
-    "sha256": "2d1765ee9bd48296f6dd812128d833b52755bf241d5c1eb1e7b2b61e75adc5a8",
-    "width": 1100,
-    "height": 1508
-   },
-   "appPhoto": {
-    "path": "assets/photos29c/photo/physalia.jpg",
-    "bytes": 70506,
-    "sha256": "a93a9c094da8f95e306905146bcccb3d19336ca160280c72c90e65941c2936e4",
-    "width": 729,
-    "height": 1000
-   },
-   "appThumb": {
-    "path": "assets/photos29c/thumb/physalia.jpg",
-    "bytes": 5272,
-    "sha256": "07bb33741b591c277a313a96721da36cff2dea48296f9205f7687f7c665072b2"
-   },
-   "retrieved": "2026-12-12T23:10:13Z",
    "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning."
   },
   {
@@ -145,42 +110,6 @@
    "retrieved": "2026-12-12T23:13:48Z",
    "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
    "licenseNote": null
-  },
-  {
-   "id": "jelly",
-   "name": "ハブクラゲ",
-   "taxon": "Chironex yamaguchii",
-   "identification": "species",
-   "searchTerm": "Chironex yamaguchii [iNaturalist]",
-   "fileTitle": "Chironex yamaguchii (iNaturalist observation 384370554)",
-   "source": "https://www.inaturalist.org/observations/384370554",
-   "downloadUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/703590426/large.jpg",
-   "license": "CC BY (iNaturalist)",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-   "credit": "Raymond Fedrick",
-   "creditRaw": "",
-   "description": "iNaturalist research-grade observation of Chironex yamaguchii",
-   "original": {
-    "bytes": 201814,
-    "sha256": "2ec79a78a96a87f7b765f39c37f6d5180e64a63d41277b4b91bb83a104e996de",
-    "width": 1536,
-    "height": 2048
-   },
-   "appPhoto": {
-    "path": "assets/photos29c/photo/jelly.jpg",
-    "bytes": 74835,
-    "sha256": "a5c7d86ce3b69640ec0d7f5713add66b6a550da98c62ea10d7a23f6494b9dacb",
-    "width": 750,
-    "height": 1000
-   },
-   "appThumb": {
-    "path": "assets/photos29c/thumb/jelly.jpg",
-    "bytes": 4867,
-    "sha256": "c01df60041518f715a5b84be8f3cbaa0749a5ffb1a0701b1e99ae64df0bc78ee"
-   },
-   "retrieved": "2026-12-12T23:13:51Z",
-   "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
-   "licenseNote": "Licence declared per photo on iNaturalist by the observer (CC BY version as declared)."
   },
   {
    "id": "octo",
@@ -399,42 +328,6 @@
    "licenseNote": null
   },
   {
-   "id": "cone",
-   "name": "イモガイの仲間",
-   "taxon": "Conus marmoreus",
-   "identification": "genus",
-   "searchTerm": "Conus marmoreus",
-   "fileTitle": "File:De schelp (Conus marmoreus) De schelp (Conus Marmoreus), RP-P-OB-241.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:De_schelp_(Conus_marmoreus)_De_schelp_(Conus_Marmoreus),_RP-P-OB-241.jpg",
-   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/De_schelp_%28Conus_marmoreus%29_De_schelp_%28Conus_Marmoreus%29%2C_RP-P-OB-241.jpg/1280px-De_schelp_%28Conus_marmoreus%29_De_schelp_%28Conus_Marmoreus%29%2C_RP-P-OB-241.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "credit": "Rijksmuseum",
-   "creditRaw": "Rijksmuseum",
-   "description": "Identificatie Titel(s): De schelp (Conus marmoreus). De schelp (Conus Marmoreus) Objecttype: prent Objectnummer: RP-P-OB-241 Catalogusreferentie: New Hollstein Dutch 247-1(3). Bartsch 159-1(3). Hollstein Dutch 159-1(3) Opschriften / Merken: signatuur en datum, linksonder: ‘Rembrandt f 1650’verzamela",
-   "original": {
-    "bytes": 350637,
-    "sha256": "5634cdbd077936c6c4e77aa487c65e70f972d33e1086d47465a80b1f4ff38c92",
-    "width": 4768,
-    "height": 3576
-   },
-   "appPhoto": {
-    "path": "assets/photos29c/photo/cone.jpg",
-    "bytes": 156096,
-    "sha256": "2128b8f6c01afced1c29ddef12a4ffd0283d905817efab00f73f5624ba57dddc",
-    "width": 1000,
-    "height": 750
-   },
-   "appThumb": {
-    "path": "assets/photos29c/thumb/cone.jpg",
-    "bytes": 6273,
-    "sha256": "7d172c6378264b0f5041eecd1ed2c61b8027cb93ebe7a79b77e80a2288e757d6"
-   },
-   "retrieved": "2026-12-12T23:14:00Z",
-   "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
-   "licenseNote": null
-  },
-  {
    "id": "seasnake",
    "name": "ウミヘビの仲間",
    "taxon": "Laticauda semifasciata",
@@ -467,42 +360,6 @@
     "sha256": "dc252432cdd0f5c35754dbce66e250321b1599f55a8771ac5fd6706d188ad636"
    },
    "retrieved": "2026-12-12T23:14:01Z",
-   "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
-   "licenseNote": null
-  },
-  {
-   "id": "anemone",
-   "name": "ウンバチイソギンチャク",
-   "taxon": "Phyllodiscus semoni",
-   "identification": "species",
-   "searchTerm": "Phyllodiscus semoni",
-   "fileTitle": "File:Phyllodiscus semoni.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:Phyllodiscus_semoni.jpg",
-   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Phyllodiscus_semoni.jpg/1280px-Phyllodiscus_semoni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "license": "CC BY 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-   "credit": "Bert W. Hoeksema & Andrea L. Crowther",
-   "creditRaw": "Bert W. Hoeksema & Andrea L. Crowther",
-   "description": "Phyllodiscus semoni at South Sulawesi (Northwest side Kundingkareng Keke reef, Spermonde Archipelago, June 1997). Aggregations and individuals of three morphotypes: branched (A: arrows, C), shaggy disc (A, D), smooth disc (B, E). The latter resembles the schematic drawing of the holotype .",
-   "original": {
-    "bytes": 521228,
-    "sha256": "d4084e89b813952bd466bdba1003b7fdc05b40a6a80705e4009f5788fbd22414",
-    "width": 1971,
-    "height": 1447
-   },
-   "appPhoto": {
-    "path": "assets/photos29c/photo/anemone.jpg",
-    "bytes": 277246,
-    "sha256": "5175bed23f3c1c6e6159d5380d2c2d6ed92e54f35741908c009a714c93167b82",
-    "width": 1000,
-    "height": 734
-   },
-   "appThumb": {
-    "path": "assets/photos29c/thumb/anemone.jpg",
-    "bytes": 17820,
-    "sha256": "4d8bddc109494bf6e66cca5260b564d9c928c5373d4fc0d5eda75a3421c6f32b"
-   },
-   "retrieved": "2026-12-12T23:14:02Z",
    "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
    "licenseNote": null
   },
@@ -723,78 +580,6 @@
    "licenseNote": null
   },
   {
-   "id": "snowflake",
-   "name": "スノーフレーク",
-   "taxon": "Leucojum aestivum",
-   "identification": "species",
-   "searchTerm": "Leucojum aestivum",
-   "fileTitle": "File:Leucojum aestivum Sturm48.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:Leucojum_aestivum_Sturm48.jpg",
-   "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Leucojum_aestivum_Sturm48.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "license": "Public domain",
-   "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-   "credit": "Johann Georg Sturm (Painter: Jacob Sturm )",
-   "creditRaw": "Johann Georg Sturm (Painter: Jacob Sturm )",
-   "description": "Leucojum aestivum L. Original Caption Glockenlilie, Leucojum aestivum",
-   "original": {
-    "bytes": 237686,
-    "sha256": "098da5a2592ca38a24df7ef96912a27350b33d469b24dc14ac69db6bd78cc7d3",
-    "width": 672,
-    "height": 990
-   },
-   "appPhoto": {
-    "path": "assets/photos29c/photo/snowflake.jpg",
-    "bytes": 95853,
-    "sha256": "2e6f38b6e585a05cc35dd21b86d9b759419563770eaed042563a224aeca5e61c",
-    "width": 672,
-    "height": 990
-   },
-   "appThumb": {
-    "path": "assets/photos29c/thumb/snowflake.jpg",
-    "bytes": 8978,
-    "sha256": "59a17029f6e5a4d86be9a78f08b03dc6807d8edb1cb4bbb1d996021abd0e5cce"
-   },
-   "retrieved": "2026-12-12T23:14:11Z",
-   "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
-   "licenseNote": null
-  },
-  {
-   "id": "mush2",
-   "name": "ツキヨタケ",
-   "taxon": "Omphalotus japonicus",
-   "identification": "species",
-   "searchTerm": "Omphalotus japonicus [iNaturalist]",
-   "fileTitle": "Omphalotus japonicus (iNaturalist observation 187963495)",
-   "source": "https://www.inaturalist.org/observations/187963495",
-   "downloadUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/328831624/large.jpeg",
-   "license": "CC BY (iNaturalist)",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-   "credit": "岸本年郎",
-   "creditRaw": "",
-   "description": "iNaturalist research-grade observation of Omphalotus japonicus",
-   "original": {
-    "bytes": 493697,
-    "sha256": "f0b72191450a31009fefac0987813cca5932faa3b55b618afccc25d69bc42c38",
-    "width": 1536,
-    "height": 2048
-   },
-   "appPhoto": {
-    "path": "assets/photos29c/photo/mush2.jpg",
-    "bytes": 246972,
-    "sha256": "ca68d252732b5c540822e05c451e007e60650b5c201d101a9a4f61689e8a47d0",
-    "width": 750,
-    "height": 1000
-   },
-   "appThumb": {
-    "path": "assets/photos29c/thumb/mush2.jpg",
-    "bytes": 15557,
-    "sha256": "447538627bea21c6fc2bd6fee3841af51a4cc712ee026dac190fc468402cdde0"
-   },
-   "retrieved": "2026-12-12T23:14:14Z",
-   "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
-   "licenseNote": "Licence declared per photo on iNaturalist by the observer (CC BY version as declared)."
-  },
-  {
    "id": "mush3",
    "name": "クサウラベニタケ",
    "taxon": "Entoloma rhodopolium",
@@ -867,42 +652,6 @@
    "licenseNote": null
   },
   {
-   "id": "anemone2",
-   "name": "フサウンバチイソギンチャク",
-   "taxon": "Actinodendron",
-   "identification": "genus",
-   "searchTerm": "Actinodendron",
-   "fileTitle": "File:Actinodendron plumosum in Haddon 1898.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:Actinodendron_plumosum_in_Haddon_1898.jpg",
-   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Actinodendron_plumosum_in_Haddon_1898.jpg/1280px-Actinodendron_plumosum_in_Haddon_1898.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "license": "Public domain",
-   "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-   "credit": "Alfred Cort Haddon (1855–1940)",
-   "creditRaw": "Alfred Cort Haddon (1855–1940)",
-   "description": "Actinodendron plumosum Haddon, 1898",
-   "original": {
-    "bytes": 318712,
-    "sha256": "34078e2a16614a81af2e61a4ac4cf950fb1b8c5a22d7ee22713489e02017daf6",
-    "width": 2148,
-    "height": 1673
-   },
-   "appPhoto": {
-    "path": "assets/photos29c/photo/anemone2.jpg",
-    "bytes": 171393,
-    "sha256": "38a5d7937616978ff21389bb31b2a89c404fa207fa0baf408a184cd07afe1a2b",
-    "width": 1000,
-    "height": 779
-   },
-   "appThumb": {
-    "path": "assets/photos29c/thumb/anemone2.jpg",
-    "bytes": 9724,
-    "sha256": "e32ac43fd4c3e112c001fe5b5de2a16f00f59a82d8f4bfaaa965c939e89d5896"
-   },
-   "retrieved": "2026-12-12T23:14:17Z",
-   "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
-   "licenseNote": null
-  },
-  {
    "id": "onioko",
    "name": "オニカサゴの仲間",
    "taxon": "Scorpaenopsis cirrhosa",
@@ -935,42 +684,6 @@
     "sha256": "bca10c27160bf2ed8beb8cdee0a59d50632376563b99958c6ec00ac44b97d03c"
    },
    "retrieved": "2026-12-12T23:14:19Z",
-   "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
-   "licenseNote": null
-  },
-  {
-   "id": "smallstone",
-   "name": "ヒメオニオコゼ",
-   "taxon": "Erosa erosa",
-   "identification": "species",
-   "searchTerm": "Erosa erosa",
-   "fileTitle": "File:Naria erosa erosa (MNHN-IM-2000-21458).jpeg",
-   "source": "https://commons.wikimedia.org/wiki/File:Naria_erosa_erosa_(MNHN-IM-2000-21458).jpeg",
-   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Naria_erosa_erosa_%28MNHN-IM-2000-21458%29.jpeg/1280px-Naria_erosa_erosa_%28MNHN-IM-2000-21458%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "credit": "Manuel CABALLER",
-   "creditRaw": "Manuel CABALLER",
-   "description": "PRESERVED_SPECIMEN; Erosaria erosa fuscocincta Bozzetti, 2008; Type status: HOLOTYPE; Identified by: N/A; Individual count: 1; Event date: N/A",
-   "original": {
-    "bytes": 106805,
-    "sha256": "e4044374e221b93ad8029b13db7c724220e4682d50566cacefa068ff7dfefe94",
-    "width": 6024,
-    "height": 4217
-   },
-   "appPhoto": {
-    "path": "assets/photos29c/photo/smallstone.jpg",
-    "bytes": 58537,
-    "sha256": "2c4f8135a22b6ba1618f5696e005cf05e3334cc3b35158f2fd9e812a0ff6dad5",
-    "width": 1000,
-    "height": 700
-   },
-   "appThumb": {
-    "path": "assets/photos29c/thumb/smallstone.jpg",
-    "bytes": 6648,
-    "sha256": "e88d15ddc4b5de837bea03562a58a954ebd330e09334306a6bfa349d078ab912"
-   },
-   "retrieved": "2026-12-12T23:14:20Z",
    "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
    "licenseNote": null
   },
@@ -1511,42 +1224,6 @@
     "sha256": "2427ec14d6807c14a6854295f3b654a5c3a324960dd40d9ab0355d8041ba5477"
    },
    "retrieved": "2026-12-12T23:14:53Z",
-   "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
-   "licenseNote": null
-  },
-  {
-   "id": "potato",
-   "name": "ジャガイモの自然毒",
-   "taxon": "Solanum tuberosum",
-   "identification": "species",
-   "searchTerm": "Solanum tuberosum",
-   "fileTitle": "File:Ареал Solanum tuberosum GBIF.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:%D0%90%D1%80%D0%B5%D0%B0%D0%BB_Solanum_tuberosum_GBIF.jpg",
-   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/%D0%90%D1%80%D0%B5%D0%B0%D0%BB_Solanum_tuberosum_GBIF.jpg/1280px-%D0%90%D1%80%D0%B5%D0%B0%D0%BB_Solanum_tuberosum_GBIF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "credit": "https://www.gbif.org",
-   "creditRaw": "https://www.gbif.org",
-   "description": "Ареал Картофеля",
-   "original": {
-    "bytes": 123800,
-    "sha256": "2690af4892098d1e66371b2727e081a5aedb61f7eb4c03b8564ac16e89cb88d0",
-    "width": 2864,
-    "height": 1430
-   },
-   "appPhoto": {
-    "path": "assets/photos29c/photo/potato.jpg",
-    "bytes": 64991,
-    "sha256": "e754479a6b2196fe3f55af9061a933ea03cd530d0e749f7aa84d9df507b8ce74",
-    "width": 1000,
-    "height": 499
-   },
-   "appThumb": {
-    "path": "assets/photos29c/thumb/potato.jpg",
-    "bytes": 6289,
-    "sha256": "50e676365fde84abf83936330d8fe40892e9349d1ce3157f0a31318ffdadb24a"
-   },
-   "retrieved": "2026-12-12T23:14:55Z",
    "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
    "licenseNote": null
   },
@@ -2811,42 +2488,6 @@
    "licenseNote": null
   },
   {
-   "id": "d17_runnerbean",
-   "name": "ベニバナインゲンの自然毒",
-   "taxon": "Phaseolus coccineus",
-   "identification": "species",
-   "searchTerm": "Phaseolus coccineus [iNaturalist]",
-   "fileTitle": "Phaseolus coccineus (iNaturalist observation 192599809)",
-   "source": "https://www.inaturalist.org/observations/192599809",
-   "downloadUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/338142355/large.jpeg",
-   "license": "CC BY (iNaturalist)",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-   "credit": "Daniel Mesa",
-   "creditRaw": "",
-   "description": "iNaturalist research-grade observation of Phaseolus coccineus",
-   "original": {
-    "bytes": 479987,
-    "sha256": "200e0b77cb9146fbdabf683a81fc98bf6f04a90e0fbe3b564c73ed745ceaf384",
-    "width": 1536,
-    "height": 2048
-   },
-   "appPhoto": {
-    "path": "assets/photos29c/photo/d17_runnerbean.jpg",
-    "bytes": 88552,
-    "sha256": "27e4728872423f14ff042aa421e3a03060278d682d66ee999245e65a873829ff",
-    "width": 750,
-    "height": 1000
-   },
-   "appThumb": {
-    "path": "assets/photos29c/thumb/d17_runnerbean.jpg",
-    "bytes": 8032,
-    "sha256": "e60e274890265e7a195aca76e0a40ffbbc48b54447e4c7171db61035be0357ab"
-   },
-   "retrieved": "2026-12-12T23:16:18Z",
-   "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
-   "licenseNote": "Licence declared per photo on iNaturalist by the observer (CC BY version as declared)."
-  },
-  {
    "id": "d17_nagazuka",
    "name": "ナガズカの自然毒",
    "taxon": "Stichaeus grigorjewi",
@@ -2883,78 +2524,6 @@
    "licenseNote": null
   },
   {
-   "id": "d17_carp",
-   "name": "コイの胆のう毒",
-   "taxon": "Cyprinus carpio",
-   "identification": "species",
-   "searchTerm": "Cyprinus carpio",
-   "fileTitle": "File:Common Carp (Cyprinus carpio) Mirror Variety.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:Common_Carp_(Cyprinus_carpio)_Mirror_Variety.jpg",
-   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Common_Carp_%28Cyprinus_carpio%29_Mirror_Variety.jpg/1280px-Common_Carp_%28Cyprinus_carpio%29_Mirror_Variety.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "license": "Public domain",
-   "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-   "credit": "USFWS Mountain Prairie",
-   "creditRaw": "USFWS Mountain Prairie",
-   "description": "A \"mirror variety\" common carp, often referred to as a \"mirror carp\". This genetic variety has large and irregular scales. Photographed at Gavins Point National Fish Hatchery by Sam Stukel - USFWS.",
-   "original": {
-    "bytes": 143591,
-    "sha256": "ffd4d7dcb8c9ebe9bc59c6f82de8c34a1010336e908f7a1648d2179aac374dbd",
-    "width": 4296,
-    "height": 2864
-   },
-   "appPhoto": {
-    "path": "assets/photos29c/photo/d17_carp.jpg",
-    "bytes": 74806,
-    "sha256": "fdbd5a8c148ae800423d24b9f0acd2532e982bf9e7364cc64e22bd5cbae42d28",
-    "width": 1000,
-    "height": 666
-   },
-   "appThumb": {
-    "path": "assets/photos29c/thumb/d17_carp.jpg",
-    "bytes": 6529,
-    "sha256": "3295a653bd667961fdf96cc2ee3798405a5c263bfee1e448de781b9abceeeced"
-   },
-   "retrieved": "2026-12-12T23:16:21Z",
-   "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
-   "licenseNote": null
-  },
-  {
-   "id": "d17_eel",
-   "name": "ウナギ類の血清毒",
-   "taxon": "Anguilla japonica",
-   "identification": "genus",
-   "searchTerm": "Anguilla japonica",
-   "fileTitle": "File:Anguilla japonica 1856.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:Anguilla_japonica_1856.jpg",
-   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Anguilla_japonica_1856.jpg/1280px-Anguilla_japonica_1856.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "license": "Public domain",
-   "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-   "credit": "Brevoort, James Carson, 1818-1887",
-   "creditRaw": "Brevoort, James Carson, 1818-1887",
-   "description": "Anguilla japonica",
-   "original": {
-    "bytes": 147615,
-    "sha256": "6644cfb66c80b94e1c81ef416880460420108591dae29f93f3f8c6cb7c25c7b0",
-    "width": 2000,
-    "height": 1007
-   },
-   "appPhoto": {
-    "path": "assets/photos29c/photo/d17_eel.jpg",
-    "bytes": 72268,
-    "sha256": "2d2e1cbfaa955da773bc98a6c0f8d13a7c1cf53df165acad8a3d32a2cf6182d7",
-    "width": 1000,
-    "height": 503
-   },
-   "appThumb": {
-    "path": "assets/photos29c/thumb/d17_eel.jpg",
-    "bytes": 5573,
-    "sha256": "7789f6076846f54b6676fce5d651c6789c856fdde30d329c95a6cc79c8c10c13"
-   },
-   "retrieved": "2026-12-12T23:16:23Z",
-   "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
-   "licenseNote": null
-  },
-  {
    "id": "d17_kinshibai",
    "name": "キンシバイの自然毒",
    "taxon": "Hypericum patulum",
@@ -2987,42 +2556,6 @@
     "sha256": "7dc02e1865610ad983dad8c1b135270c02a174f13417e2aac084f94a83afe9b9"
    },
    "retrieved": "2026-12-12T23:16:29Z",
-   "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
-   "licenseNote": null
-  },
-  {
-   "id": "d17_abalone",
-   "name": "アワビ類の光過敏症",
-   "taxon": "Haliotis discus",
-   "identification": "genus",
-   "searchTerm": "Haliotis discus",
-   "fileTitle": "File:Haliotis discus.jpg",
-   "source": "https://commons.wikimedia.org/wiki/File:Haliotis_discus.jpg",
-   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Haliotis_discus.jpg/1280px-Haliotis_discus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "license": "Public domain",
-   "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-   "credit": "Jan Delsing",
-   "creditRaw": "Jan Delsing",
-   "description": "Dorsal view of a shell of H. discus",
-   "original": {
-    "bytes": 366684,
-    "sha256": "0e1389164a67b95777a452a0c21464096943200fd68d1095130884793c00714c",
-    "width": 1505,
-    "height": 1247
-   },
-   "appPhoto": {
-    "path": "assets/photos29c/photo/d17_abalone.jpg",
-    "bytes": 198787,
-    "sha256": "2804defbdf77a5d8c3fd23d61853b37faafdac99a5e6895ec0c9bb1ab75becb7",
-    "width": 1000,
-    "height": 829
-   },
-   "appThumb": {
-    "path": "assets/photos29c/thumb/d17_abalone.jpg",
-    "bytes": 11835,
-    "sha256": "7f0728a7eaf33a08d64b6eea6b1c97512baaec5c6eac1314f26e347507934a61"
-   },
-   "retrieved": "2026-12-12T23:16:30Z",
    "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
    "licenseNote": null
   },
@@ -3599,6 +3132,474 @@
     "sha256": "8d5515170f603ecc26f2dd19f32186ca6324a49ad27cbc3f44578c1d39cb28b7"
    },
    "retrieved": "2026-12-12T23:18:02Z",
+   "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
+   "licenseNote": null
+  },
+  {
+   "id": "cone",
+   "name": "イモガイの仲間",
+   "taxon": "Conus marmoreus",
+   "identification": "genus",
+   "searchTerm": "File:Conus marmoreus (marbled cone snail) (24314892702).jpg (manual review)",
+   "fileTitle": "File:Conus marmoreus (marbled cone snail) (24314892702).jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Conus_marmoreus_(marbled_cone_snail)_(24314892702).jpg",
+   "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Conus_marmoreus_%28marbled_cone_snail%29_%2824314892702%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "credit": "James St. John",
+   "creditRaw": "James St. John",
+   "description": "Conus marmoreus Linnaeus, 1758 - marbled cone snail shell (abapertural view), modern (latest Holocene). (public display, Bailey-Matthews Shell Museum, Sanibel Island, Florida, USA) The gastropods (snails & slugs) are a group of molluscs that occupy marine, freshwater, and terrestrial environments. M",
+   "original": {
+    "bytes": 1384200,
+    "sha256": "cfd344982d1f02bb2b6e58593a133ab2a1bfb3e0423bca9c6e844f6e5b767504",
+    "width": 1246,
+    "height": 2246
+   },
+   "appPhoto": {
+    "path": "assets/photos29c/photo/cone.jpg",
+    "bytes": 72522,
+    "sha256": "7471b874148c14f74aa18f2bffe89abbb69bd9dc6ea8e1e453719791b4d8db04",
+    "width": 555,
+    "height": 1000
+   },
+   "appThumb": {
+    "path": "assets/photos29c/thumb/cone.jpg",
+    "bytes": 7955,
+    "sha256": "c8510d4b4392b8ea323b8ee65ef508b75a6095f671d6bf2fb97f95e9446a022c"
+   },
+   "retrieved": "2026-12-12T23:38:40Z",
+   "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
+   "licenseNote": null
+  },
+  {
+   "id": "physalia",
+   "name": "カツオノエボシ",
+   "taxon": "Physalia physalis",
+   "identification": "species",
+   "searchTerm": "File:Physalia physalis 182283768.jpg (manual review)",
+   "fileTitle": "File:Physalia physalis 182283768.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Physalia_physalis_182283768.jpg",
+   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Physalia_physalis_182283768.jpg/1280px-Physalia_physalis_182283768.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "credit": "Brett Ortler",
+   "creditRaw": "Brett Ortler",
+   "description": "Portuguese Man o' War ( Physalia physalis )",
+   "original": {
+    "bytes": 282042,
+    "sha256": "ea23fbbfbad4411d849eacd72dbeea190a664a952ffb6c72b93391121e01cf4b",
+    "width": 2048,
+    "height": 1362
+   },
+   "appPhoto": {
+    "path": "assets/photos29c/photo/physalia.jpg",
+    "bytes": 137429,
+    "sha256": "01e17e87fd57d6cd398c748e66779d3f71ee76d09f29f2e9c59fa8fa9e45e1fd",
+    "width": 1000,
+    "height": 665
+   },
+   "appThumb": {
+    "path": "assets/photos29c/thumb/physalia.jpg",
+    "bytes": 7034,
+    "sha256": "c9faec20667143a4234ebff5279273a7e5c9fe3ddd10991b29720ff00d03da36"
+   },
+   "retrieved": "2026-12-12T23:38:43Z",
+   "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
+   "licenseNote": null
+  },
+  {
+   "id": "snowflake",
+   "name": "スノーフレーク",
+   "taxon": "Leucojum aestivum",
+   "identification": "species",
+   "searchTerm": "File:Leucojum aestivum - Kanagawa - 2026 April 8 various 01.jpg (manual review)",
+   "fileTitle": "File:Leucojum aestivum - Kanagawa - 2026 April 8 various 01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Leucojum_aestivum_-_Kanagawa_-_2026_April_8_various_01.jpg",
+   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Leucojum_aestivum_-_Kanagawa_-_2026_April_8_various_01.jpg/1280px-Leucojum_aestivum_-_Kanagawa_-_2026_April_8_various_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "credit": "Nesnad",
+   "creditRaw": "Nesnad",
+   "description": "Summer snowflake (Leucojum aestivum)",
+   "original": {
+    "bytes": 373841,
+    "sha256": "d456524424e2dddda4678ad117eee18a876b7f2375d6820e6ee7ae93d6636db6",
+    "width": 3024,
+    "height": 4032
+   },
+   "appPhoto": {
+    "path": "assets/photos29c/photo/snowflake.jpg",
+    "bytes": 123213,
+    "sha256": "aaf902b44ea588be21c60a5222dbda3ab36ff4555408b9a73b7311e585cfa0f9",
+    "width": 750,
+    "height": 1000
+   },
+   "appThumb": {
+    "path": "assets/photos29c/thumb/snowflake.jpg",
+    "bytes": 12901,
+    "sha256": "7856a6a2d7186614c28eb368e1f43b5da5d75a5e4bac680115779d57169f91ea"
+   },
+   "retrieved": "2026-12-12T23:38:45Z",
+   "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
+   "licenseNote": null
+  },
+  {
+   "id": "anemone2",
+   "name": "フサウンバチイソギンチャク",
+   "taxon": "Actinodendron",
+   "identification": "genus",
+   "searchTerm": "File:Actinodendron glomeratum, Green Island.jpeg (manual review)",
+   "fileTitle": "File:Actinodendron glomeratum, Green Island.jpeg",
+   "source": "https://commons.wikimedia.org/wiki/File:Actinodendron_glomeratum,_Green_Island.jpeg",
+   "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Actinodendron_glomeratum%2C_Green_Island.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "credit": "David Witherall and Debbie Caulk",
+   "creditRaw": "David Witherall and Debbie Caulk",
+   "description": "Anémona árbol Actinodendron glomeratum, en Green Island, Queensland, Australia",
+   "original": {
+    "bytes": 186511,
+    "sha256": "76cb7f9de23712cf4b0dfe007f7f33cc5fd9eb65942fcc8cdc59670bf6639ac4",
+    "width": 593,
+    "height": 594
+   },
+   "appPhoto": {
+    "path": "assets/photos29c/photo/anemone2.jpg",
+    "bytes": 83554,
+    "sha256": "b69990f0c2e10132e34ff5d16cb57424cc64fb083f84406bd857aead93aec795",
+    "width": 593,
+    "height": 594
+   },
+   "appThumb": {
+    "path": "assets/photos29c/thumb/anemone2.jpg",
+    "bytes": 17537,
+    "sha256": "12c4f8c00899e17a62271cde942d8e9ff61d0f14bec5b30061e926f8b1bb3145"
+   },
+   "retrieved": "2026-12-12T23:38:48Z",
+   "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
+   "licenseNote": null
+  },
+  {
+   "id": "smallstone",
+   "name": "ヒメオニオコゼ",
+   "taxon": "Erosa erosa",
+   "identification": "species",
+   "searchTerm": "File:ErosaErosaTomDemeyer.jpg (manual review)",
+   "fileTitle": "File:ErosaErosaTomDemeyer.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:ErosaErosaTomDemeyer.jpg",
+   "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/ErosaErosaTomDemeyer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "credit": "Tom demeyer",
+   "creditRaw": "Tom demeyer",
+   "description": "A Pacific Monkeyfish, Erosa erosa, at Lembeh Strait, Manado, Indonesia.",
+   "original": {
+    "bytes": 692901,
+    "sha256": "0683bf096b355e36f7a34b5b815775422927f4f39d89a4b9abdda7ca9810bc7d",
+    "width": 1200,
+    "height": 800
+   },
+   "appPhoto": {
+    "path": "assets/photos29c/photo/smallstone.jpg",
+    "bytes": 189601,
+    "sha256": "0da39796eafbc9e3c3b4b84ea5d460e8b451064d3185456c881b46b721a6751e",
+    "width": 1000,
+    "height": 667
+   },
+   "appThumb": {
+    "path": "assets/photos29c/thumb/smallstone.jpg",
+    "bytes": 12144,
+    "sha256": "165c51a3a5e1de8acf81add39ef42552fdd2789d703326deebf8a6199184a9be"
+   },
+   "retrieved": "2026-12-12T23:38:49Z",
+   "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
+   "licenseNote": null
+  },
+  {
+   "id": "potato",
+   "name": "ジャガイモの自然毒",
+   "taxon": "Solanum tuberosum",
+   "identification": "species",
+   "searchTerm": "File:Potatoe plant (Solanum tuberosum) 1.jpg (manual review)",
+   "fileTitle": "File:Potatoe plant (Solanum tuberosum) 1.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Potatoe_plant_(Solanum_tuberosum)_1.jpg",
+   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Potatoe_plant_%28Solanum_tuberosum%29_1.jpg/1280px-Potatoe_plant_%28Solanum_tuberosum%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "credit": "Sciencia58",
+   "creditRaw": "Sciencia58",
+   "description": "Kartoffelpflanze (Solanum tuberosum) in Rheinland Pfalz im August mit vielen kleinen Sprossknollen",
+   "original": {
+    "bytes": 401288,
+    "sha256": "f3c63373e20eb05c61c4ccdf66ee8f7b95f2bf646a84539cf99a6bfae1299200",
+    "width": 3888,
+    "height": 4400
+   },
+   "appPhoto": {
+    "path": "assets/photos29c/photo/potato.jpg",
+    "bytes": 157086,
+    "sha256": "8a157817fcdd193ff1d0fa3160e55d78493b705ca4f78a7e11c3aba811695d83",
+    "width": 883,
+    "height": 1000
+   },
+   "appThumb": {
+    "path": "assets/photos29c/thumb/potato.jpg",
+    "bytes": 12071,
+    "sha256": "eb6f90869536bcce06d9c44b5657927845f01fdebd8790da3c7278167ac83028"
+   },
+   "retrieved": "2026-12-12T23:38:51Z",
+   "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
+   "licenseNote": null
+  },
+  {
+   "id": "d17_eel",
+   "name": "ウナギ類の血清毒",
+   "taxon": "Anguilla japonica",
+   "identification": "genus",
+   "searchTerm": "File:ニホンウナギ（屋久島）.jpg (manual review)",
+   "fileTitle": "File:ニホンウナギ（屋久島）.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E3%83%8B%E3%83%9B%E3%83%B3%E3%82%A6%E3%83%8A%E3%82%AE%EF%BC%88%E5%B1%8B%E4%B9%85%E5%B3%B6%EF%BC%89.jpg",
+   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/%E3%83%8B%E3%83%9B%E3%83%B3%E3%82%A6%E3%83%8A%E3%82%AE%EF%BC%88%E5%B1%8B%E4%B9%85%E5%B3%B6%EF%BC%89.jpg/1280px-%E3%83%8B%E3%83%9B%E3%83%B3%E3%82%A6%E3%83%8A%E3%82%AE%EF%BC%88%E5%B1%8B%E4%B9%85%E5%B3%B6%EF%BC%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "credit": "Ffish.asia",
+   "creditRaw": "Ffish.asia",
+   "description": "Specimen of Anguilla japonica , image taken at the estuary of a small river in Yakushima.",
+   "original": {
+    "bytes": 281872,
+    "sha256": "4467df3475b5fdf9b405ea4886539f63776ba1dc06fd45f000846152792c4692",
+    "width": 3648,
+    "height": 2736
+   },
+   "appPhoto": {
+    "path": "assets/photos29c/photo/d17_eel.jpg",
+    "bytes": 140965,
+    "sha256": "f8c74123fa7e47eba28d066d0fd752a426be0f69a03f1029b27d8cec1b94e7ad",
+    "width": 1000,
+    "height": 750
+   },
+   "appThumb": {
+    "path": "assets/photos29c/thumb/d17_eel.jpg",
+    "bytes": 8381,
+    "sha256": "15183f84b44a6978bc2946067a2028908da341522f7a174ec8ff64271fc0341d"
+   },
+   "retrieved": "2026-12-12T23:38:56Z",
+   "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
+   "licenseNote": null
+  },
+  {
+   "id": "d17_abalone",
+   "name": "アワビ類の光過敏症",
+   "taxon": "Haliotis discus",
+   "identification": "genus",
+   "searchTerm": "File:Haliotis discus (disk abalone) 1 (24196696646).jpg (manual review)",
+   "fileTitle": "File:Haliotis discus (disk abalone) 1 (24196696646).jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Haliotis_discus_(disk_abalone)_1_(24196696646).jpg",
+   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Haliotis_discus_%28disk_abalone%29_1_%2824196696646%29.jpg/1280px-Haliotis_discus_%28disk_abalone%29_1_%2824196696646%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "credit": "James St. John",
+   "creditRaw": "James St. John",
+   "description": "Haliotis discus Reeve, 1846 - exterior surface of a disk abalone (public display, Bailey-Matthews Shell Museum, Sanibel Island, Florida, USA) The gastropods (snails & slugs) are a group of molluscs that occupy marine, freshwater, and terrestrial environments. Most gastropods have a calcareous extern",
+   "original": {
+    "bytes": 253078,
+    "sha256": "453bdb2e07a25b592caf6879590e6d5621654560c41e7673a069feafcb3b2c48",
+    "width": 3553,
+    "height": 2587
+   },
+   "appPhoto": {
+    "path": "assets/photos29c/photo/d17_abalone.jpg",
+    "bytes": 130724,
+    "sha256": "fa0b1b1a37454e75255398c0fc00427ea3209c7231fdd620120b9b4064c51ee5",
+    "width": 1000,
+    "height": 728
+   },
+   "appThumb": {
+    "path": "assets/photos29c/thumb/d17_abalone.jpg",
+    "bytes": 9077,
+    "sha256": "4832ee87affefe53dae62748e02f161936bee629e1a0bedb53377e4498bff972"
+   },
+   "retrieved": "2026-12-12T23:38:58Z",
+   "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
+   "licenseNote": null
+  },
+  {
+   "id": "jelly",
+   "name": "ハブクラゲ",
+   "taxon": "Chironex yamaguchii",
+   "identification": "species",
+   "searchTerm": "iNaturalist observation 384370554 (manual review)",
+   "fileTitle": "Chironex yamaguchii (iNaturalist observation 384370554)",
+   "source": "https://www.inaturalist.org/observations/384370554",
+   "downloadUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/703590476/large.jpg",
+   "license": "CC BY (iNaturalist)",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "Raymond Fedrick",
+   "creditRaw": "",
+   "description": "iNaturalist observation of Chironex yamaguchii",
+   "original": {
+    "bytes": 137840,
+    "sha256": "822f0f36d0c928f14f69835c971c849cc14498426d39ed55a272be599ab6576b",
+    "width": 1410,
+    "height": 2048
+   },
+   "appPhoto": {
+    "path": "assets/photos29c/photo/jelly.jpg",
+    "bytes": 41211,
+    "sha256": "a1e6c06f94e13997193bf342d84d5e72a910572b1dfa1bb41172c78ea735742a",
+    "width": 688,
+    "height": 1000
+   },
+   "appThumb": {
+    "path": "assets/photos29c/thumb/jelly.jpg",
+    "bytes": 3317,
+    "sha256": "be7ced52b27f672dab2fcbb537b65a29c545e337283c35076fcf56666f1a9d0c"
+   },
+   "retrieved": "2026-12-12T23:40:46Z",
+   "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
+   "licenseNote": "Licence declared per photo on iNaturalist by the observer (CC BY version as declared)."
+  },
+  {
+   "id": "mush2",
+   "name": "ツキヨタケ",
+   "taxon": "Omphalotus japonicus",
+   "identification": "species",
+   "searchTerm": "iNaturalist observation 332544459 (manual review)",
+   "fileTitle": "Omphalotus japonicus (iNaturalist observation 332544459)",
+   "source": "https://www.inaturalist.org/observations/332544459",
+   "downloadUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/603529287/large.jpg",
+   "license": "CC BY (iNaturalist)",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "Timur Kalininsky",
+   "creditRaw": "",
+   "description": "iNaturalist observation of Omphalotus japonicus",
+   "original": {
+    "bytes": 818707,
+    "sha256": "6d811ebb20e4b7594ccc70da036f077e38655ed2026679ca1f4c849a1fa8ae55",
+    "width": 1536,
+    "height": 2048
+   },
+   "appPhoto": {
+    "path": "assets/photos29c/photo/mush2.jpg",
+    "bytes": 160511,
+    "sha256": "1dbff9e523573b969f868d78d25c2a7d111b028987dbf80e28d8c53b24f75d83",
+    "width": 750,
+    "height": 1000
+   },
+   "appThumb": {
+    "path": "assets/photos29c/thumb/mush2.jpg",
+    "bytes": 12709,
+    "sha256": "68bb8233cac411c2bdb5af7b9a388f42029103c8fa6de98a511744d7f8aec0a6"
+   },
+   "retrieved": "2026-12-12T23:40:50Z",
+   "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
+   "licenseNote": "Licence declared per photo on iNaturalist by the observer (CC BY version as declared)."
+  },
+  {
+   "id": "d17_runnerbean",
+   "name": "ベニバナインゲンの自然毒",
+   "taxon": "Phaseolus coccineus",
+   "identification": "species",
+   "searchTerm": "File:Phaseolus coccineus 047.jpg (manual review)",
+   "fileTitle": "File:Phaseolus coccineus 047.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Phaseolus_coccineus_047.jpg",
+   "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Phaseolus_coccineus_047.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "credit": "Penarc",
+   "creditRaw": "Penarc",
+   "description": "Phaseolus coccineus , ex hortus",
+   "original": {
+    "bytes": 42960,
+    "sha256": "9ca9313b4bc2f70487d3dbb3f812c7f83ed1447302619eb4ebf459824d9a8289",
+    "width": 673,
+    "height": 423
+   },
+   "appPhoto": {
+    "path": "assets/photos29c/photo/d17_runnerbean.jpg",
+    "bytes": 44791,
+    "sha256": "8e52a2543862776fdb01b4b126420562c22e04c13a3ae59003578c1cf3abe8bd",
+    "width": 673,
+    "height": 423
+   },
+   "appThumb": {
+    "path": "assets/photos29c/thumb/d17_runnerbean.jpg",
+    "bytes": 8514,
+    "sha256": "b299357b7d625e10fb919db549e8e02ba733491eebde4b1128444a0940d6a177"
+   },
+   "retrieved": "2026-12-12T23:41:06Z",
+   "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
+   "licenseNote": null
+  },
+  {
+   "id": "anemone",
+   "name": "ウンバチイソギンチャク",
+   "taxon": "Phyllodiscus semoni",
+   "identification": "species",
+   "searchTerm": "iNaturalist observation 45459252 (manual review)",
+   "fileTitle": "Phyllodiscus semoni (iNaturalist observation 45459252)",
+   "source": "https://www.inaturalist.org/observations/45459252",
+   "downloadUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/72088013/large.jpg",
+   "license": "CC BY (iNaturalist)",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "Dan Schofield",
+   "creditRaw": "",
+   "description": "iNaturalist observation of Phyllodiscus semoni",
+   "original": {
+    "bytes": 880687,
+    "sha256": "18e036e16918c3e7ec9e4c4bc54e42b3df0dba4341942fd0f4dce4bc9426c15f",
+    "width": 2048,
+    "height": 1536
+   },
+   "appPhoto": {
+    "path": "assets/photos29c/photo/anemone.jpg",
+    "bytes": 144987,
+    "sha256": "3c7c008be6f2b15c8c909de10c9b19d35ae0ec4995a69e244a8ef9a8f67136bd",
+    "width": 1000,
+    "height": 750
+   },
+   "appThumb": {
+    "path": "assets/photos29c/thumb/anemone.jpg",
+    "bytes": 10650,
+    "sha256": "b95d42cf68cecf0b0bcc11dbccc52638b5194bc5717cb545b224e442eeec5f7f"
+   },
+   "retrieved": "2026-12-12T23:42:07Z",
+   "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
+   "licenseNote": "Licence declared per photo on iNaturalist by the observer (CC BY version as declared)."
+  },
+  {
+   "id": "d17_carp",
+   "name": "コイの胆のう毒",
+   "taxon": "Cyprinus carpio",
+   "identification": "species",
+   "searchTerm": "File:Common Carp (Cyprinus carpio) (1) (51222524826).jpg (manual review)",
+   "fileTitle": "File:Common Carp (Cyprinus carpio) (1) (51222524826).jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Common_Carp_(Cyprinus_carpio)_(1)_(51222524826).jpg",
+   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Common_Carp_%28Cyprinus_carpio%29_%281%29_%2851222524826%29.jpg/1280px-Common_Carp_%28Cyprinus_carpio%29_%281%29_%2851222524826%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "Public domain",
+   "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "credit": "USFWS Mountain Prairie",
+   "creditRaw": "USFWS Mountain Prairie",
+   "description": "Adult (22\" long) common carp. Photographed at Gavins Point National Fish Hatchery by Sam Stukel - USFWS.",
+   "original": {
+    "bytes": 163307,
+    "sha256": "51c29bab3b3bff392a85d7151e4109a8ea7ea8ad40913ebfc760ef72cfef9a79",
+    "width": 5158,
+    "height": 3439
+   },
+   "appPhoto": {
+    "path": "assets/photos29c/photo/d17_carp.jpg",
+    "bytes": 82515,
+    "sha256": "cc9a2df814da625e21585422d0f44991e917e174e9b44687cdace307d30442ea",
+    "width": 1000,
+    "height": 666
+   },
+   "appThumb": {
+    "path": "assets/photos29c/thumb/d17_carp.jpg",
+    "bytes": 6760,
+    "sha256": "2a0ce1795208e9db10ab3163fda7fc3653a4a95385ea05ed854941254c72c66f"
+   },
+   "retrieved": "2026-12-12T23:42:08Z",
    "review": "Species identity is the uploader/Commons claim matched to the scientific name; the app shows a do-not-identify-from-photo warning.",
    "licenseNote": null
   }

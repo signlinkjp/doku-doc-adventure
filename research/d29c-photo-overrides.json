@@ -1,0 +1,63 @@
+{
+ "note": "D29-C manual replacements after a contact-sheet review: these ids had a range map, an 1856 plate, a museum print, a Haddon 1898 plate, a shell of the wrong genus, an empty-water frame or a photo dominated by a person. Each override is fetched by exact Commons file title or exact iNaturalist observation and still passes the same licence gate.",
+ "items": {
+  "potato": {
+   "title": "File:Potatoe plant (Solanum tuberosum) 1.jpg",
+   "reason": "range map"
+  },
+  "d17_carp": {
+   "title": "File:Common Carp (Cyprinus carpio) (1) (51222524826).jpg",
+   "reason": "fish held in a hand; use a clear whole-body photograph"
+  },
+  "d17_eel": {
+   "title": "File:ニホンウナギ（屋久島）.jpg",
+   "reason": "1856 plate"
+  },
+  "cone": {
+   "title": "File:Conus marmoreus (marbled cone snail) (24314892702).jpg",
+   "reason": "Rijksmuseum print"
+  },
+  "physalia": {
+   "title": "File:Physalia physalis 182283768.jpg",
+   "reason": "illustrative plate"
+  },
+  "snowflake": {
+   "title": "File:Leucojum aestivum - Kanagawa - 2026 April 8 various 01.jpg",
+   "reason": "Sturm48 botanical plate"
+  },
+  "smallstone": {
+   "title": "File:ErosaErosaTomDemeyer.jpg",
+   "reason": "wrong genus (cowrie shell)"
+  },
+  "anemone2": {
+   "title": "File:Actinodendron glomeratum, Green Island.jpeg",
+   "reason": "Haddon 1898 plate"
+  },
+  "d17_runnerbean": {
+   "title": "File:Phaseolus coccineus 047.jpg",
+   "min": 400,
+   "reason": "seeds in a tray; use the flowering plant"
+  },
+  "d17_abalone": {
+   "title": "File:Haliotis discus (disk abalone) 1 (24196696646).jpg",
+   "reason": "shell only / food meat"
+  },
+  "anemone": {
+   "observation": 45459252,
+   "photo": 72088013,
+   "taxon": "Phyllodiscus semoni",
+   "reason": "four-panel composite"
+  },
+  "jelly": {
+   "observation": 384370554,
+   "photo": 703590476,
+   "taxon": "Chironex yamaguchii",
+   "reason": "frame showed empty water"
+  },
+  "mush2": {
+   "observation": 332544459,
+   "taxon": "Omphalotus japonicus",
+   "reason": "frame showed a specimen close-up"
+  }
+ }
+}

@@ -41,7 +41,7 @@ WEB_ROOTS = [
 OUT_REL = os.path.join('assets', 'photos29c')
 
 ALLOWED_LICENSE = re.compile(r'^(cc0|public domain|pd-|cc by (2\.0|2\.5|3\.0|4\.0)$)', re.I)
-BAD_TITLE = re.compile(r'\b(map|range|distribution|diagram|illustration|drawing|sketch|chart|logo|icon|taxobox)\b', re.I)
+BAD_TITLE = re.compile(r'\b(map|range|distribution|gbif|diagram|illustration|drawing|sketch|chart|logo|icon|taxobox|plate|lithograph|engraving|holotype)\b', re.I)
 TOO_CLOSE = re.compile(r'([pé]dicell|close[- ]?up|macro|detail|denticle|scale|spine close|mouth|teeth|dissect|x[- ]?ray|microscope)', re.I)
 
 
@@ -103,6 +103,10 @@ def candidates(term, genus, require_genus=True, taxon=None, identification='genu
     data = search(term)
     pages = (data.get('query') or {}).get('pages') or []
     pages.sort(key=lambda p: p.get('index', 999))
+    return candidates_from_pages(pages, genus, taxon, identification, require_genus)
+
+
+def candidates_from_pages(pages, genus, taxon=None, identification='genus', require_genus=True):
     out = []
     for p in pages:
         info = (p.get('imageinfo') or [{}])[0]
@@ -119,7 +123,7 @@ def candidates(term, genus, require_genus=True, taxon=None, identification='genu
         url = info.get('thumburl') or info.get('url')
         if not url or not re.match(r'^https://(upload|thumb)\.wikimedia\.org/', url):
             continue
-        if not info.get('width') or min(info['width'], info['height']) < 500:
+        if not info.get('width') or min(info['width'], info['height']) < 400:
             continue
         artist = clean((meta.get('Artist') or {}).get('value', ''))
         title = p.get('title', '')
@@ -159,6 +163,14 @@ def candidates(term, genus, require_genus=True, taxon=None, identification='genu
                     'url': url, 'artist': artist, 'desc': desc})
     out.sort(key=lambda c: -c['score'])
     return out
+
+
+def by_title(title, taxon, identification, min_px=500):
+    data = api({'action': 'query', 'titles': title, 'prop': 'imageinfo',
+                'iiprop': 'url|mime|size|extmetadata', 'iiurlwidth': '1280'})
+    pages = (data.get('query') or {}).get('pages') or []
+    return [c for c in candidates_from_pages(pages, taxon.split()[0] if taxon else '', taxon, identification, False)
+            if min(c['info']['width'], c['info']['height']) >= min_px]
 
 
 INAT = 'https://api.inaturalist.org/v1'
@@ -203,6 +215,33 @@ def inaturalist(term, genus):
     return out
 
 
+def observation_photo(obs_id, taxon, photo_hint=None):
+    ob = api_get(INAT + '/observations/' + str(obs_id)).get('results', [{}])[0]
+    photos = ob.get('photos') or []
+    if photo_hint:
+        photos = [ph for ph in photos if str(photo_hint) in ph.get('url', '')] or photos
+    for ph in photos:
+        code = (ph.get('license_code') or '').lower()
+        if code not in ('cc0', 'cc-by'):
+            continue
+        url = re.sub(r'/(square|small|medium)\.', '/large.', ph.get('url', ''))
+        if not url.startswith('https://inaturalist-open-data.s3.amazonaws.com/'):
+            continue
+        dims = ph.get('original_dimensions') or {}
+        attribution = clean(ph.get('attribution') or '')
+        artist = re.sub(r'^\(c\)\s*', '', attribution)
+        artist = re.sub(r',\s*some rights reserved.*$', '', artist).strip() or 'iNaturalist observer'
+        return {'score': 20, 'title': '%s (iNaturalist observation %s)' % (taxon, obs_id),
+                'info': {'width': dims.get('width') or 1024, 'height': dims.get('height') or 768},
+                'meta': {}, 'short': 'CC0 (iNaturalist)' if code == 'cc0' else 'CC BY (iNaturalist)',
+                'licenseUrl': ('https://creativecommons.org/publicdomain/zero/1.0/' if code == 'cc0'
+                               else 'https://creativecommons.org/licenses/by/4.0/'),
+                'source': 'https://www.inaturalist.org/observations/%s' % obs_id,
+                'url': url, 'artist': artist, 'desc': 'iNaturalist observation of ' + taxon,
+                'licenseNote': 'Licence declared per photo on iNaturalist by the observer (CC BY version as declared).'}
+    return None
+
+
 def api_get(url):
     req = urllib.request.Request(url, headers={'User-Agent': UA})
     for attempt in range(3):
@@ -243,6 +282,8 @@ def main():
 
     targets = json.load(open(TARGETS, encoding='utf-8'))['targets']
     taxa = json.load(open(TAXA, encoding='utf-8'))['taxa']
+    ov_path = os.path.join(ROOT, 'research', 'd29c-photo-overrides.json')
+    overrides = json.load(open(ov_path, encoding='utf-8'))['items'] if os.path.exists(ov_path) else {}
     ledger = {'status': 'approved local reference photos', 'generated': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()),
               'source': 'Wikimedia Commons API', 'licensePolicy': 'CC0, Public Domain, CC BY 2.0/2.5/3.0/4.0 only',
               'identifications': 'species = file title/description matched the scientific name; genus/higher = labelled reference photo',
@@ -274,7 +315,23 @@ def main():
         genus = taxon_name.split()[0]
         picked = None
         tried = []
-        for term in terms:
+        ov = overrides.get(tid)
+        if ov:
+            if ov.get('observation'):
+                try:
+                    best = observation_photo(ov['observation'], ov.get('taxon') or taxon_name, ov.get('photo'))
+                    if best:
+                        picked = ('iNaturalist observation %s (manual review)' % ov['observation'], best)
+                except Exception as err:
+                    tried.append('override observation error: %s' % err)
+            elif ov.get('title'):
+                try:
+                    cands = by_title(ov['title'], taxon_name, ident, ov.get('min', 500))
+                    if cands:
+                        picked = (ov['title'] + ' (manual review)', cands[0])
+                except Exception as err:
+                    tried.append('override title error: %s' % err)
+        for term in ([] if picked else terms):
             tried.append(term)
             try:
                 cands = candidates(term, genus, ident != 'higher', taxon=taxon_name, identification=ident)
@@ -309,6 +366,15 @@ def main():
             continue
         if raw[:2] != b'\xff\xd8':
             ledger['failures'].append({'id': tid, 'name': t['name'], 'reason': 'not a JPEG'})
+            continue
+        try:
+            sat = Image.open(io.BytesIO(raw)).convert('HSV').getchannel('S')
+            mean_sat = sum(sat.resize((64, 64)).getdata()) / 4096
+        except Exception:
+            mean_sat = 99
+        if mean_sat < 12:
+            ledger['failures'].append({'id': tid, 'name': t['name'], 'reason': 'near-grayscale image (%.0f), likely a plate' % mean_sat})
+            print('[    ] %-16s SKIP grey %.0f' % (tid, mean_sat), flush=True)
             continue
         try:
             img, big = shrink(raw, 1000, 82)
