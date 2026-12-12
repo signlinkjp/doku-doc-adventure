@@ -121,7 +121,8 @@ jobs:
       - name: QL-007 question bank (863 questions / 50-item dictionary)
         run: |
           set -euo pipefail
-          node quiz/test-ql007.cjs | tee "$RUNNER_TEMP/testlogs/ql007.log"
+          cd quiz
+          node test-ql007.cjs | tee "$RUNNER_TEMP/testlogs/ql007.log"
           test "$(grep -c '^PASS' "$RUNNER_TEMP/testlogs/ql007.log")" = "887"
           echo "QL-007: 887 checks PASS"
 
