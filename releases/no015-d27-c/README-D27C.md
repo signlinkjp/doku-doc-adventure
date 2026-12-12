@@ -1,9 +1,9 @@
 # No.015-D27-C (生息環境の精査・景観強化・モーション・CC0素材・iOS同期)
 
 - `japan/web` と `japan/ios/DokuDoc/Web` は同一内容（`index.html` + `app/` + `data/` + `assets/` + `quiz-lab/`）。
-- `index.html` **23,781 バイト**。初回パースは `data/curriculum.js` + `data/terrain-maps.js` +
+- `index.html` **23,869 バイト**。初回パースは `data/curriculum.js` + `data/terrain-maps.js` +
   `data/habitat-d27b.js` + `data/habitat-d27c.js` + `app/explore-d27b.js` + `app/explore-d27c.js` +
-  `app/motion-d27c.js` + `app/main.js` + `app/render.js` の **1,311,338 バイト**（D27-C から +2,732B は
+  `app/motion-d27c.js` + `app/main.js` + `app/render.js` の **1,311,365 バイト**（D27-C から +2,759B は
   クイズラボの入口ボタンと小さなローダーのみ）。
   重い3Dデータ（`data/wild.js` ほか10ファイル、約29.7MB）は従来どおり遅延読込。
 - 追加の遅延読込は **`data/scenery27c.js`（941KB）だけ**。CC0 の倒木・切り株・根・苔岩6種と
