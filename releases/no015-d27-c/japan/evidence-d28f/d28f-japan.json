@@ -4,8 +4,8 @@
    "zone": "forest",
    "x": 8,
    "z": 6,
-   "draws": 311,
-   "tri": 166518,
+   "draws": 314,
+   "tri": 166806,
    "models": {
     "azalea": 2,
     "pineRoots": 1
@@ -39,7 +39,7 @@
    "x": 3,
    "z": 3,
    "draws": 191,
-   "tri": 23201,
+   "tri": 23199,
    "models": {
     "sago": 2,
     "pineRoots": 1
@@ -80,7 +80,7 @@
    "azalea": 3197
   },
   "evictions": 0,
-  "models": 25,
+  "models": 24,
   "lods": {
    "azalea": {
     "lods": [
@@ -247,25 +247,6 @@
      0.99865
     ],
     "bundle": "shiitake",
-    "lodTri": [
-     899,
-     0
-    ],
-    "groups": 1
-   },
-   "oyster": {
-    "lods": [
-     1,
-     0
-    ],
-    "alphaCut": 0,
-    "tri": 899,
-    "bspan": [
-     1,
-     0.84945,
-     0.96235
-    ],
-    "bundle": "oyster",
     "lodTri": [
      899,
      0

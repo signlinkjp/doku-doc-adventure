@@ -17,7 +17,6 @@ const D28F_SPEC = {
                 near: 9, far: 19, max: 2, weight: 2},
   fungusLog:   {parts: ['fungusLog'],   zones: ['forest'],                      h: [.50, .80], floor: 'land', near: 8, far: 18, max: 2, weight: 2},
   shiitake:    {parts: ['shiitake'],    zones: ['forest'],                      h: [.18, .30], floor: 'land', near: 5, far: 11, max: 3, weight: 3, deadwood: 3.2},
-  oyster:      {parts: ['oyster'],      zones: ['forest'],                      h: [.16, .28], floor: 'land', near: 5, far: 11, max: 3, weight: 3, deadwood: 3.2},
   bolete:      {parts: ['bolete'],      zones: ['forest', 'mainland'],          h: [.16, .28], floor: 'land', near: 5, far: 11, max: 2, weight: 2},
   toadstool:   {parts: ['toadstool'],   zones: ['forest'],                      h: [.18, .32], floor: 'land', near: 5, far: 11, max: 2, weight: 2},
   dieffenbachia: {parts: ['dieffenbachia'], zones: ['town'],                    h: [.55, .85], floor: 'land', near: 7, far: 16, max: 2, weight: 2},
