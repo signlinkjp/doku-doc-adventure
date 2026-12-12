@@ -79,8 +79,10 @@ let lastRoamD28D=null;
 function advanceWildlifeD28D(t){
  const dt=lastRoamD28D===null?0:Math.max(0,Math.min(.05,(t-lastRoamD28D)/1000));lastRoamD28D=t;
  if(!dt||busy||document.hidden||!$('quickMenu').hidden||!D27Z.has(S.zone))return;
+ let routeBuilds=0;
  for(const e of sightingsForD28C(S.zone)){
   const d=Math.hypot(e.x-S.x,e.z-S.z);if(d<3.2||d>24)continue;
+  if(!roamStatesD28D.has(e)&&routeBuilds++>=1)continue;
   const s=roamStateD28D(e);if(!s)continue;
   if(s.rest>0){s.rest=Math.max(0,s.rest-dt);continue;}
   const next=Math.max(0,Math.min(1,s.progress+s.dir*s.speed*dt/Math.hypot(s.dx,s.dz)));
