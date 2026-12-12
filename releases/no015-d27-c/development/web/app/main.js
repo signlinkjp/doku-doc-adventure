@@ -375,7 +375,7 @@ let lastSave=0,lastOceanZone=false,lastHUD=-Infinity,last2D=-Infinity;function l
 /* D28-H original offline soundscape and effects. No microphone/network. */
 const AudioH=(()=>{
  let ctx=null,bus=null,ambient=null,key=null,pending=false,paused=false,epoch=0,error=null;
- let lastPos=null,travel=0,lastStep=-Infinity,fx=new Set(),lastFx=new Map(),cache=new Map();
+ let lastPos=null,travel=0,lastStep=-Infinity,fx=new Set(),lastFx=new Map(),cache=new Map(),noiseCache=new Map();
  const volume=()=>Number.isFinite(+S.ambientVolumeF)?Math.max(0,Math.min(1,+S.ambientVolumeF)):.4;
  const fxVolume=()=>Number.isFinite(+S.effectsVolumeH)?Math.max(0,Math.min(1,+S.effectsVolumeH)):.55;
  const enabled=()=>!!S.ambientF||!!S.effectsH;
@@ -399,6 +399,7 @@ const AudioH=(()=>{
  function stopFX(){for(const v of [...fx]){try{v.stop()}catch{}try{v.disconnect()}catch{}}fx.clear()}
  function halt(){epoch++;pending=false;stopAmbient();stopFX();lastPos=null;travel=0}
  function tick(){
+  if(!S.effectsH||fxVolume()===0)stopFX();
   if(!ctx||paused||document.hidden||!enabled()||ctx.state!=='running'){stopAmbient();return}
   const k=S.ambientF?zoneKey(S.zone):null;if(!k){stopAmbient();return}
   if(k===key&&ambient){bus.gain.setTargetAtTime(volume()*.4,ctx.currentTime,.06);return}
@@ -414,7 +415,7 @@ const AudioH=(()=>{
   if(!ctx||fx.size>=8)return false;
   let source=null,amp=null,filter=null;
   try{const t=ctx.currentTime;amp=ctx.createGain();amp.gain.setValueAtTime(.0001,t);amp.gain.exponentialRampToValueAtTime(Math.max(.0001,gain*fxVolume()),t+.018);amp.gain.exponentialRampToValueAtTime(.0001,t+duration);
-   if(noise){const rate=ctx.sampleRate||22050,n=Math.ceil(rate*duration),b=ctx.createBuffer(1,n,rate),a=b.getChannelData(0);let s=12345;for(let i=0;i<n;i++){s=(Math.imul(s,1664525)+1013904223)>>>0;a[i]=(s/4294967296*2-1)*(1-i/n)}source=ctx.createBufferSource();source.buffer=b;filter=ctx.createBiquadFilter();filter.type='lowpass';filter.frequency.value=f0;source.connect(filter);filter.connect(amp)}
+   if(noise){const rate=ctx.sampleRate||22050,n=Math.ceil(rate*duration),cacheKey=rate+':'+n;let b=noiseCache.get(cacheKey);if(!b){b=ctx.createBuffer(1,n,rate);const a=b.getChannelData(0);let s=12345;for(let i=0;i<n;i++){s=(Math.imul(s,1664525)+1013904223)>>>0;a[i]=(s/4294967296*2-1)*(1-i/n)}if(noiseCache.size>=4)noiseCache.delete(noiseCache.keys().next().value);noiseCache.set(cacheKey,b)}source=ctx.createBufferSource();source.buffer=b;filter=ctx.createBiquadFilter();filter.type='lowpass';filter.frequency.value=f0;source.connect(filter);filter.connect(amp)}
    else{source=ctx.createOscillator();source.type='sine';source.frequency.setValueAtTime(f0,t);source.frequency.exponentialRampToValueAtTime(f1,t+duration);source.connect(amp)}
    amp.connect(ctx.destination);fx.add(source);source.onended=()=>{fx.delete(source);try{source.disconnect();filter?.disconnect();amp.disconnect()}catch{}};source.start(t);source.stop(t+duration+.005);return true
   }catch(e){if(source)fx.delete(source);try{source?.disconnect();filter?.disconnect();amp?.disconnect()}catch{}error=String(e);return false}
@@ -444,7 +445,7 @@ const AudioH=(()=>{
  for(const e of ['pointerdown','keydown'])document.addEventListener(e,v=>{if(v.isTrusted&&enabled()&&(!ctx||ctx.state!=='running'))unlock()},{passive:true});
  setInterval(tick,350);
  const oldSuspend=window.dokuSuspend;window.dokuSuspend=()=>{suspend();oldSuspend?.()};
- return {unlock,tick,suspend,halt,volume,fxVolume,effect,movement,status:()=>({enabled:!!S.ambientF,volume:volume(),key,context:ctx?.state||'not-created',playing:!!ambient,loop:ambient?.loop||false,duration:ambient?.buffer?.duration||0,cached:[...cache.keys()],error,effects:!!S.effectsH,effectsVolume:fxVolume(),voices:fx.size,channels:ambient?.buffer?.numberOfChannels||0})};
+ return {unlock,tick,suspend,halt,volume,fxVolume,effect,movement,status:()=>({enabled:!!S.ambientF,volume:volume(),key,context:ctx?.state||'not-created',playing:!!ambient,loop:ambient?.loop||false,duration:ambient?.buffer?.duration||0,cached:[...cache.keys()],error,effects:!!S.effectsH,effectsVolume:fxVolume(),voices:fx.size,noiseBuffers:noiseCache.size,channels:ambient?.buffer?.numberOfChannels||0})};
 })();
 const AmbientF=AudioH;
 window.ambientStatusF=AudioH.status;
