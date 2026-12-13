@@ -45,6 +45,13 @@ final class GameViewController: UIViewController, WKNavigationDelegate, WKUIDele
         guard let url = Bundle.main.url(forResource: "index", withExtension: "html", subdirectory: "Web") else {
             showFailure(); return
         }
+        activateAudioSession()
+        NotificationCenter.default.addObserver(self, selector: #selector(audioInterrupted(_:)),
+                                               name: AVAudioSession.interruptionNotification, object: nil)
+        NotificationCenter.default.addObserver(self, selector: #selector(audioRouteChanged(_:)),
+                                               name: AVAudioSession.routeChangeNotification, object: nil)
+        NotificationCenter.default.addObserver(self, selector: #selector(audioMediaReset(_:)),
+                                               name: AVAudioSession.mediaServicesWereResetNotification, object: nil)
         gameURL = url.standardizedFileURL
         let config = WKWebViewConfiguration()
         config.websiteDataStore = .default()
@@ -74,7 +81,27 @@ final class GameViewController: UIViewController, WKNavigationDelegate, WKUIDele
         let a = view.safeAreaInsets
         web?.evaluateJavaScript("document.documentElement.style.setProperty('--native-left','\(a.left)px');document.documentElement.style.setProperty('--native-right','\(a.right)px');document.documentElement.style.setProperty('--native-top','\(a.top)px');document.documentElement.style.setProperty('--native-bottom','\(a.bottom)px');", completionHandler: nil)
     }
-    func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) { syncSafeArea() }
+    private func activateAudioSession() {
+        do {
+            let session = AVAudioSession.sharedInstance()
+            try session.setCategory(.playback, mode: .default, options: [.mixWithOthers])
+            try session.setActive(true)
+        } catch { NSLog("DokuDoc audio session: %@", String(describing: error)) }
+    }
+    /* D29-E: a call, Siri, headphones or a media-services reset can leave the WebAudio
+       context suspended. Reactivate the session and ask the page to resume and rebuild
+       its sources, so sound returns without leaving and re-entering the app. */
+    @objc private func audioInterrupted(_ note: Notification) {
+        guard let raw = note.userInfo?[AVAudioSessionInterruptionTypeKey] as? UInt,
+              let type = AVAudioSession.InterruptionType(rawValue: raw) else { return }
+        if type == .ended {
+            resumeGameAudio()
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.25) { self.resumeGameAudio() }
+        }
+    }
+    @objc private func audioRouteChanged(_ note: Notification) { resumeGameAudio() }
+    @objc private func audioMediaReset(_ note: Notification) { resumeGameAudio() }
+    func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) { syncSafeArea(); resumeGameAudio() }
     private func loadGame() {
         guard let url = gameURL else { return }
         let uc = web.configuration.userContentController
@@ -92,10 +119,8 @@ final class GameViewController: UIViewController, WKNavigationDelegate, WKUIDele
         web.loadFileURL(url, allowingReadAccessTo: url.deletingLastPathComponent())
     }
     func resumeGameAudio() {
-        do {
-            try AVAudioSession.sharedInstance().setCategory(.playback, mode: .default, options: [.mixWithOthers])
-            try AVAudioSession.sharedInstance().setActive(true)
-        } catch { NSLog("DokuDoc audio session: %@", String(describing: error)) }
+        activateAudioSession()
+        web?.evaluateJavaScript("window.dokuResumeAudio&&window.dokuResumeAudio()", completionHandler: nil)
     }
     func suspendGame() { web?.evaluateJavaScript("window.DokuQuizStorage?.flush();window.dokuSuspend?.()", completionHandler: nil) }
     func userContentController(_ userContentController: WKUserContentController, didReceive message: WKScriptMessage) {

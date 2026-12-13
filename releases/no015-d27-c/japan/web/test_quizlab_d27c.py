@@ -145,12 +145,14 @@ def main():
         # ---------- 1. entry points and lazy load ----------
         ck('main game boots with no page error', not errs, errs[:2])
         ck('boot fetches no quiz-lab file', not p.evaluate('performance.getEntriesByType("resource").some(r=>r.name.indexOf("quiz-lab/")>=0)'))
-        # 2D field for the long run: SwiftShader drops the WebGL context after a few minutes
-        # and the game then shows its own "switched to 2D" notice over the preview images.
+        # D29 removed the manual 2D switch. Exercise the shipped 3D UI, never force
+        # a hidden/disabled control or bypass the WebGL fallback in production.
         p.click('#menuToggle')
-        p.click('#view')
-        p.wait_for_timeout(300)
-        p.click('#menuToggle')
+        ck('D29 manual 2D switch is hidden and disabled',
+           p.locator('#view').count() == 1 and not p.locator('#view').is_visible()
+           and p.locator('#view').is_disabled())
+        ck('D29 world is active in WebGL at menu entry',
+           p.evaluate("window.is3DActive() && window.graphicsStatus().renderer === 'WebGL'"))
         p.wait_for_timeout(250)
         shot(p, '01-menu-entry.png')
         ck('quick menu shows both entries', p.locator('#quizLabBtn').is_visible() and p.locator('#quizDictBtn').is_visible())

@@ -2,7 +2,7 @@
  "pass": [
   "index.html still under 64KB",
   "boot payload under 1.6MB including the D27-C scripts",
-  "D26 lazy payload unchanged (10 deferred data files, wild > 10MB)",
+  "D26 lazy payload (9 files after the D28-J island-tree retirement, wild > 10MB)",
   "CC0 scenery payload is lazy and small (< 1.2MB)",
   "index.html loads the D27-C scripts in order",
   "preflight_d9.py passes (web == iOS Web, identifiers)",
@@ -13,6 +13,16 @@
   "every wild species has a habitat label",
   "habitat note text shows the label and the fictional caveat",
   "exhibits stay exhibits",
+  "D28-C regional sites do not expand canonical curriculum",
+  "D28-C repeated sites respect collisions and habitat tags",
+  "D28-C repeated sites share canonical questions",
+  "D28-C wildlife model budgets preserve marker coverage",
+  "D28-C museum and unreviewed overseas areas not populated",
+  "D28-B town sightings exist without expanding the curriculum",
+  "D28-B town sightings clear of colliders and match habitat",
+  "D28-B original quiz questions are used for repeated sightings",
+  "D28-B town entry has a nearby wildlife sighting",
+  "D28-B town observation guides remain available after collection",
   "streams exist in forest and mainland",
   "stream channel is carved below the water surface",
   "marsh pond exists",
@@ -28,6 +38,12 @@
   "100 topics / 412 questions",
   "Japan gate still closed",
   "creature spread kept (mainland > 120, sea > 80)",
+  "D28-D wildlife waypoint paths stay clear",
+  "D28-D canonical curriculum never receives roaming state",
+  "D28-D motion freezes near player and does not award discovery credit",
+  "D28-D observation marker remains bounded",
+  "D28-E gait quiet during rest, alternate legs while moving",
+  "D28-E exhibits remain stationary and gait is finite",
   "forest WebGL draw without GL error",
   "mainland WebGL draw without GL error",
   "town WebGL draw without GL error",
@@ -81,9 +97,9 @@
     },
     "rockReady": true,
     "gpuError": null,
-    "draws": 149,
-    "triangles": 69876,
-    "textured": 0
+    "draws": 139,
+    "triangles": 74856,
+    "textured": 15
    },
    "err": 0
   },
@@ -112,9 +128,9 @@
     },
     "rockReady": true,
     "gpuError": null,
-    "draws": 206,
-    "triangles": 53338,
-    "textured": 7
+    "draws": 142,
+    "triangles": 56352,
+    "textured": 15
    },
    "err": 0
   },
@@ -143,9 +159,9 @@
     },
     "rockReady": true,
     "gpuError": null,
-    "draws": 100,
-    "triangles": 11510,
-    "textured": 0
+    "draws": 196,
+    "triangles": 25916,
+    "textured": 5
    },
    "err": 0
   },
@@ -174,9 +190,9 @@
     },
     "rockReady": true,
     "gpuError": null,
-    "draws": 110,
-    "triangles": 14610,
-    "textured": 12
+    "draws": 106,
+    "triangles": 22834,
+    "textured": 16
    },
    "err": 0
   },
@@ -205,9 +221,9 @@
     },
     "rockReady": true,
     "gpuError": null,
-    "draws": 150,
-    "triangles": 10740,
-    "textured": 19
+    "draws": 114,
+    "triangles": 36022,
+    "textured": 21
    },
    "err": 0
   },
@@ -245,29 +261,29 @@
  ],
  "spread": {
   "forest": {
-   "n": 6,
-   "minD": 3.44,
-   "span": 140
+   "n": 68,
+   "minD": 3.24,
+   "span": 152
   },
   "sea": {
-   "n": 19,
+   "n": 78,
    "minD": 4.49,
-   "span": 144
+   "span": 152
   },
   "town": {
-   "n": 8,
-   "minD": 4.47,
-   "span": 140
+   "n": 48,
+   "minD": 3.24,
+   "span": 151
   },
   "beach": {
-   "n": 8,
-   "minD": 5,
+   "n": 20,
+   "minD": 4.66,
    "span": 156
   },
   "mainland": {
-   "n": 59,
+   "n": 159,
    "minD": 3.79,
-   "span": 236
+   "span": 238
   }
  }
 }
