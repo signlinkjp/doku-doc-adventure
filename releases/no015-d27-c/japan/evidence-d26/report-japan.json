@@ -5,10 +5,10 @@
     "lazy payload keeps 3D data (wild > 10MB)",
     "boot with no page error",
     "split scripts are external (no inline 29MB script)",
-    "all 10 lazy payload files loaded",
+    "all 9 lazy payload files loaded",
     "no lazy payload failed",
     "wild models present (incl. onihitode)",
-    "nature + island payload loaded",
+    "nature payload loaded; D22-I island payload retired for the D28-J tree",
     "100 topics / 412 questions",
     "Japan edition keeps 100 entries and no foreign zones",
     "free gate blocks overseas",
@@ -66,9 +66,9 @@
         },
         "rockReady": true,
         "gpuError": null,
-        "draws": 231,
-        "triangles": 142624,
-        "textured": 19
+        "draws": 139,
+        "triangles": 74856,
+        "textured": 15
       },
       "f": {
         "materials": {
@@ -83,8 +83,8 @@
         "autoScale": 1.5,
         "quality": "high",
         "zone": "forest",
-        "samples": 3,
-        "p95FrameMs": 216.5,
+        "samples": 10,
+        "p95FrameMs": 133.30000000000018,
         "renderer": "WebGL"
       },
       "err": 0
@@ -114,9 +114,9 @@
         },
         "rockReady": true,
         "gpuError": null,
-        "draws": 142,
-        "triangles": 35712,
-        "textured": 10
+        "draws": 157,
+        "triangles": 63365,
+        "textured": 30
       },
       "f": {
         "materials": {
@@ -131,8 +131,8 @@
         "autoScale": 1.5,
         "quality": "high",
         "zone": "mainland",
-        "samples": 0,
-        "p95FrameMs": null,
+        "samples": 5,
+        "p95FrameMs": 166.6999999999989,
         "renderer": "WebGL"
       },
       "err": 0
@@ -162,9 +162,9 @@
         },
         "rockReady": true,
         "gpuError": null,
-        "draws": 100,
-        "triangles": 11510,
-        "textured": 0
+        "draws": 192,
+        "triangles": 26562,
+        "textured": 5
       },
       "f": {
         "materials": {
@@ -179,8 +179,8 @@
         "autoScale": 1.5,
         "quality": "high",
         "zone": "town",
-        "samples": 7,
-        "p95FrameMs": 150,
+        "samples": 8,
+        "p95FrameMs": 150.09999999999854,
         "renderer": "WebGL"
       },
       "err": 0
@@ -210,9 +210,9 @@
         },
         "rockReady": true,
         "gpuError": null,
-        "draws": 114,
-        "triangles": 14250,
-        "textured": 14
+        "draws": 106,
+        "triangles": 22834,
+        "textured": 16
       },
       "f": {
         "materials": {
@@ -227,8 +227,8 @@
         "autoScale": 1.5,
         "quality": "high",
         "zone": "beach",
-        "samples": 10,
-        "p95FrameMs": 83.40000000000146,
+        "samples": 4,
+        "p95FrameMs": 150,
         "renderer": "WebGL"
       },
       "err": 0
@@ -258,9 +258,9 @@
         },
         "rockReady": true,
         "gpuError": null,
-        "draws": 471,
-        "triangles": 66012,
-        "textured": 38
+        "draws": 116,
+        "triangles": 37564,
+        "textured": 23
       },
       "f": {
         "materials": {
@@ -275,8 +275,8 @@
         "autoScale": 1.5,
         "quality": "high",
         "zone": "sea",
-        "samples": 9,
-        "p95FrameMs": 66.69999999999709,
+        "samples": 5,
+        "p95FrameMs": 133.29999999999927,
         "renderer": "WebGL"
       },
       "err": 0
@@ -323,8 +323,8 @@
         "autoScale": 1.5,
         "quality": "high",
         "zone": "museum",
-        "samples": 2,
-        "p95FrameMs": 83.39999999999782,
+        "samples": 9,
+        "p95FrameMs": 100,
         "renderer": "WebGL"
       },
       "err": 0
@@ -332,10 +332,10 @@
   ],
   "spread": {
     "forest": {
-      "n": 6,
+      "n": 68,
       "districts": 24,
       "minD": 3.31,
-      "span": 139.7,
+      "span": 152,
       "extent": 160,
       "hit": 0,
       "kinds": [
@@ -346,10 +346,10 @@
       ]
     },
     "sea": {
-      "n": 19,
+      "n": 78,
       "districts": 24,
       "minD": 4.49,
-      "span": 143.8,
+      "span": 152,
       "extent": 160,
       "hit": 0,
       "kinds": [
@@ -357,10 +357,10 @@
       ]
     },
     "town": {
-      "n": 8,
+      "n": 48,
       "districts": 24,
-      "minD": 4.47,
-      "span": 140.5,
+      "minD": 3.24,
+      "span": 151.3,
       "extent": 160,
       "hit": 0,
       "kinds": [
@@ -371,9 +371,9 @@
       ]
     },
     "beach": {
-      "n": 8,
+      "n": 20,
       "districts": 24,
-      "minD": 5,
+      "minD": 4.66,
       "span": 156.4,
       "extent": 160,
       "hit": 0,
@@ -385,10 +385,10 @@
       ]
     },
     "mainland": {
-      "n": 59,
+      "n": 159,
       "districts": 63,
       "minD": 3.79,
-      "span": 236,
+      "span": 238,
       "extent": 240,
       "hit": 0,
       "kinds": [

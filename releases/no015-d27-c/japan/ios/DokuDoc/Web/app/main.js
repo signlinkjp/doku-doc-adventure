@@ -347,9 +347,80 @@ function photoCardD29(e){const p=window.DokuPhotoApprovedD29B?.[e.id]||photosD29
  const img=p.photo?'<img loading="lazy" decoding="async" src="'+esc(p.photo)+'" alt="'+esc(p.taxon)+'">':(p.local?'<img loading="lazy" decoding="async" src="'+esc(p.local)+'" alt="'+esc(p.taxon)+'">':'<p class="muted">'+(ja?'アプリ内写真は準備中です。':'Bundled photograph pending.')+'</p>');
  const qual=p.identification&&p.identification!=='species'?' · '+(ja?'同属・上位分類の参考写真':'genus/higher reference photo'):'';
  return '<figure class="photoD29">'+img+'<figcaption>'+esc(p.taxon)+qual+'<br>'+(ja?'写真だけで種を判定しないでください。':'Do not identify species from a photo alone.')+'<br><a class="source" href="'+esc(p.source)+'">'+(ja?'実物写真の出典':'Photograph source')+'</a> · '+esc(p.credit)+' · '+'<a class="source" href="'+esc(p.licenseUrl)+'">'+esc(p.license||'License')+'</a></figcaption></figure>'}
-function photoGalleryD29(){const ja=locale()==='ja',list=Object.entries(photosD29C);
- list.sort((a,b)=>String(a[1].name||'').localeCompare(String(b[1].name||''),'ja'));
- open((ja?'実物写真図鑑 ':'Photo guide ')+list.length+(ja?'種':' photos'),'<p class="muted">'+(ja?'Wikimedia Commons と iNaturalist から、CC0・パブリックドメイン・CC BY（商用可）の写真だけを100点収録しています。撮影者・出典・ライセンスは各写真の下に表示します。写真だけで種を判定しないでください。':'100 photographs licensed CC0, public domain or CC BY from Wikimedia Commons and iNaturalist. Every entry shows its author, source and licence. Do not identify species from a photo alone.')+'</p>'+list.map(([id,p])=>'<div class="tile photoD29" data-no-translate><h3>'+esc(p.name)+'</h3><p class="tag">'+esc(p.taxon)+(p.identification&&p.identification!=='species'?(ja?'（同属・上位分類）':' (genus/higher)'):'')+'</p>'+'<img loading="lazy" decoding="async" src="'+esc(p.photo)+'" alt="'+esc(p.name)+'" style="max-height:240px">'+'<p class="muted">'+esc(p.credit)+' · <a class="source" href="'+esc(p.licenseUrl)+'">'+esc(p.license)+'</a> · <a class="source" href="'+esc(p.source)+'">'+(ja?'出典':'source')+'</a></p></div>').join(''))}
+function photoGalleryD29(){/* D29-E: searchable, filterable photo field guide (wire-compatible name) */
+ const ja=locale()==='ja',idx=guideIndexD29E();
+ open((ja?'実物写真図鑑 ':'Photo guide ')+idx.length+(ja?'種':' photos'),`<section data-no-translate class="guideD29E"><p class="muted">${ja?'Wikimedia Commons と iNaturalist から、CC0・パブリックドメイン・CC BY（商用可）の写真だけを100点収録しています。撮影者・出典・ライセンスは各写真の下に表示します。写真だけで種を判定しないでください。':'100 photographs licensed CC0, public domain or CC BY from Wikimedia Commons and iNaturalist. Every entry shows its author, source and licence. Do not identify species from a photo alone.'}</p>
+ <div class="guideSearchD29E"><label class="formrow"><span class="guideLabelD29E">${ja?'検索':'Search'}</span><input id="guideQ29E" type="search" autocomplete="off" enterkeyhint="search" placeholder="${ja?'和名・英名・学名・特徴・毒成分':'Japanese/English name, taxon, trait or toxin'}" value="${esc(guideFilterD29E.q)}"></label>
+ <div class="guideFiltersD29E"><label><span class="guideLabelD29E">${ja?'分類':'Group'}</span><select id="guideCat29E">${guideCatsD29E.map(([v,t])=>`<option value="${v}" ${guideFilterD29E.cat===v?'selected':''}>${ja?t[0]:t[1]}</option>`).join('')}</select></label><label><span class="guideLabelD29E">${ja?'生息地':'Habitat'}</span><select id="guideHab29E">${guideHabsD29E.map(([v,t])=>`<option value="${v}" ${guideFilterD29E.hab===v?'selected':''}>${ja?t[0]:t[1]}</option>`).join('')}</select></label><label><span class="guideLabelD29E">${ja?'危険度':'Hazard'}</span><select id="guideRisk29E">${guideRisksD29E.map(([v,t])=>`<option value="${v}" ${guideFilterD29E.risk===v?'selected':''}>${ja?t[0]:t[1]}</option>`).join('')}</select></label></div>
+ <div class="guideStatusD29E"><span id="guideCount29E" role="status" aria-live="polite"></span><button id="guideClear29E" type="button">${ja?'条件をクリア':'Clear filters'}</button></div></div>
+ <div id="guideGrid29E" class="guideGridD29E"></div>${btn('guideBack14D29',ja?'図鑑へ戻る':'Back to field guide','primary')}</section>`);
+ const refresh=()=>{
+  const list=guideMatchD29E(guideIndexD29E());
+  $('guideCount29E').textContent=(ja?'表示 ':'Showing ')+list.length+' / '+idx.length;
+  $('guideGrid29E').innerHTML=list.map(it=>`<button type="button" class="guideCardD29E" data-guide-photo="${esc(it.id)}"><img loading="lazy" decoding="async" src="${esc(it.thumb||it.photo)}" alt="${esc(it.name)}"><span class="guideCardNameD29E">${esc(it.name)}</span><span class="guideCardTaxonD29E">${esc(it.taxon)}</span><span class="guideChipsD29E">${guideChipD29E('cat',it.cat)}${guideChipD29E('risk',it.risk)}</span></button>`).join('')||`<p class="muted">${ja?'条件に合う写真がありません。検索語を短くするか、条件をクリアしてください。':'No photo matches. Shorten the search or clear the filters.'}</p>`;
+ };
+ $('guideQ29E').oninput=e=>{guideFilterD29E.q=e.target.value;refresh()};
+ $('guideCat29E').onchange=e=>{guideFilterD29E.cat=e.target.value;refresh()};
+ $('guideHab29E').onchange=e=>{guideFilterD29E.hab=e.target.value;refresh()};
+ $('guideRisk29E').onchange=e=>{guideFilterD29E.risk=e.target.value;refresh()};
+ $('guideClear29E').onclick=()=>{guideFilterD29E.q='';guideFilterD29E.cat='all';guideFilterD29E.hab='all';guideFilterD29E.risk='all';$('guideQ29E').value='';$('guideCat29E').value='all';$('guideHab29E').value='all';$('guideRisk29E').value='all';refresh()};
+ $('guideGrid29E').onclick=e=>{const b=e.target.closest('[data-guide-photo]');if(b)photoDetailD29E(b.dataset.guidePhoto)};
+ $('guideBack14D29').onclick=book;
+ refresh();
+}
+function photoDetailD29E(id){
+ const ja=locale()==='ja',it=guideIndexD29E().find(x=>x.id===id);if(!it)return;
+ const e=it.entry,seen=e&&S.observed.includes(e.id),tox=it.toxins;
+ open(it.name,`<section data-no-translate class="guideDetailD29E"><img class="guidePhotoD29E" loading="lazy" decoding="async" src="${esc(it.photo)}" alt="${esc(it.name)}">
+ <p class="tag">${esc(it.taxon)}${it.identification&&it.identification!=='species'?(ja?'（同属・上位分類の参考写真）':' (genus/higher reference photo)'):''}</p>
+ <div class="guideChipsD29E">${guideChipD29E('cat',it.cat)}${guideChipD29E('risk',it.risk)}${guideChipD29E('hab',it.hab)}</div>
+ <div class="tile"><h3>${ja?'くらしと特徴':'Traits and habitat'}</h3><p>${esc((ja?e?.info:e?.en)||(ja?it.habJa:it.habEn))}</p><p class="muted">${ja?'生息環境: ':'Habitat: '}${esc(e?.habitatD27?.label||(ja?it.habJa:it.habEn))}</p></div>
+ ${tox.length?`<div class="tile"><h3>${ja?'毒・注意成分':'Toxin notes'}</h3>${tox.map(r=>`<p><b>${esc(ja?r[3]:r[4])}</b> · ${esc(ja?r[1]:r[2])}<br>${esc(ja?r[7]:r[8])}<br><span class="muted">${esc(ja?r[9]:r[10])}</span></p>`).join('')}<p class="muted">${ja?'症状から原因を診断するための情報ではありません。':'This does not diagnose a cause from symptoms.'}</p></div>`:`<div class="tile"><h3>${ja?'注意':'Caution'}</h3><p class="muted">${ja?'この写真の対象に登録された毒成分情報はありません。見た目だけで安全と判断しないでください。':'No toxin record is linked to this photo. Never assume something is safe from its appearance.'}</p></div>`}
+ <p class="muted">${ja?'写真だけで種を判定しないでください。':'Do not identify species from a photo alone.'}</p>
+ <p class="muted"><a class="source" href="${esc(it.source)}">${ja?'実物写真の出典':'Photograph source'}</a> · ${esc(it.credit)} · <a class="source" href="${esc(it.licenseUrl)}">${esc(it.license||'License')}</a></p>
+ <div class="guideDetailButtonsD29E">${seen?`<button data-guide-model="${esc(it.id)}">${ja?'3Dで観察':'3D observation'}</button>`:''}${tox.length?`<button data-lex-topic14="${esc(it.id)}">${ja?'📚 関連する毒成分':'📚 Related toxins'}</button>`:''}<button id="guideBack29E" class="primary">${ja?'写真図鑑へ戻る':'Back to photo guide'}</button></div></section>`);
+ $('guideBack29E').onclick=photoGalleryD29;
+ const m=document.querySelector('[data-guide-model]');if(m)m.onclick=()=>{const entry=entries.find(x=>x.id===it.id);if(entry)openSpecimen7(entry,'book')};
+}
+const guideFilterD29E={q:'',cat:'all',hab:'all',risk:'all'};
+const guideLabelsD29E={cat:{plant:['植物','Plants'],mushroom:['キノコ','Mushrooms'],snake:['ヘビ・爬虫類','Snakes & reptiles'],sea:['海の生き物・サンゴ','Sea life & coral'],insect:['虫・クモ・環形動物','Insects, spiders & worms'],chem:['化学物質・薬','Chemicals & medicines'],other:['その他','Other']},hab:{wood:['森・林・水辺','Forest & fresh water'],sea:['海・サンゴ礁','Sea & reef'],shore:['浜・潮だまり','Beach & tide pool'],town:['街・庭','Town & garden'],rock:['岩場','Rocky ground']},risk:{high:['高（神経・循環器など）','High (nerve/heart etc.)'],mid:['中（消化器・皮膚など）','Moderate (digestive/skin)'],low:['注意（毒情報なし）','Caution (no toxin record)']}};
+const guideCatsD29E=[['all',['すべて','All']],...Object.entries(guideLabelsD29E.cat).map(([k,v])=>[k,v])];
+const guideHabsD29E=[['all',['すべて','All']],...Object.entries(guideLabelsD29E.hab).map(([k,v])=>[k,v])];
+const guideRisksD29E=[['all',['すべて','All']],...Object.entries(guideLabelsD29E.risk).map(([k,v])=>[k,v])];
+const guideMetaD29E={asia_hornet_reference:['insect','wood','high'],asia_kingcobra:['snake','wood','high'],hk_bamboo:['snake','wood','high'],sg_spitting:['snake','town','high'],tw_cobra:['snake','wood','high'],tw_greenpit:['snake','wood','high'],tw_hundredpace:['snake','wood','high'],tw_krait:['snake','wood','high'],tw_pitviper:['snake','wood','high'],tw_russells:['snake','wood','high']};
+function guideCatD29E(icon){return {'🌿':'plant','🌼':'plant','🌺':'plant','🌷':'plant','🥔':'plant','🥒':'plant','🍄':'mushroom','🐍':'snake','🐟':'sea','🪼':'sea','⭐':'sea','🐙':'sea','🟣':'sea','🐚':'sea','🪸':'sea','🦀':'sea','🐝':'insect','🕷':'insect','🪱':'insect','🧴':'chem','💊':'chem','🐸':'other'}[icon]||'other'}
+function guideHabMapD29E(h){return {forest:'wood',grass:'wood',deadwood:'wood',riverbank:'wood',wetland:'wood',reef:'sea',reef_garden:'sea',shallow_water:'sea',sandy_bottom:'sea',sand:'shore',dune:'shore',rock_pool:'shore',garden:'town',street:'town',rock:'rock'}[h]||'rock'}
+function guideIndexD29E(){
+ if(guideIndexD29E.cache)return guideIndexD29E.cache;
+ const riskCats=new Set(['神経','循環器','細胞・臓器','全身']),out=[];
+ for(const [id,p] of Object.entries(photosD29C)){
+  const e=entries.find(x=>x.id===id)||null,tox=toxinLexD14.filter(r=>r[6].includes(id)),meta=guideMetaD29E[id]||null;
+  const cat=meta?meta[0]:e?guideCatD29E(e.icon):'other';
+  const hab=meta?meta[1]:(e?.habitatD27?.habitats||[]).map(guideHabMapD29E)[0]||'rock';
+  const risk=meta?meta[2]:tox.length?(tox.some(r=>riskCats.has(r[1]))||cat==='snake'?'high':'mid'):'low';
+  const habJa=(e?.habitatD27?.habitats||[]).map(h=>({forest:'森',grass:'草むら',deadwood:'枯れ木',riverbank:'水辺',wetland:'湿地',reef:'サンゴ礁',reef_garden:'サンゴの庭',shallow_water:'浅瀬',sandy_bottom:'砂底',sand:'砂浜',dune:'砂丘',rock_pool:'潮だまり',garden:'庭・街路',street:'街路',rock:'岩場'}[h]||h)).join('・');
+  const hay=[p.name,p.taxon,e?.en,e?.info,e?.scene,...tox.flatMap(r=>[r[3],r[4],r[5],r[7],r[9],r[6].join(' ')]),habJa].filter(Boolean).join(' ').normalize('NFKC').toLowerCase();
+  out.push({...p,id,entry:e,toxins:tox,cat,hab,risk,habJa,habEn:guideLabelsD29E.hab[hab]?.[1]||hab,hay});
+ }
+ const jaName=n=>/[\u3040-\u30ff\u4e00-\u9faf]/.test(String(n||''))?0:1;
+ out.sort((a,b)=>jaName(a.name)-jaName(b.name)||String(a.name||'').localeCompare(String(b.name||''),'ja'));
+ guideIndexD29E.cache=out;return out;
+}
+function guideMatchD29E(list){
+ const f=guideFilterD29E,term=f.q.trim().normalize('NFKC').toLowerCase();
+ const hit=list.filter(it=>(f.cat==='all'||it.cat===f.cat)&&(f.hab==='all'||it.hab===f.hab)&&(f.risk==='all'||it.risk===f.risk)&&(!term||it.hay.includes(term)));
+ if(!term)return hit;
+ /* Name matches first, then taxon, then traits and toxin text. */
+ const score=it=>{const n=String(it.name||'').normalize('NFKC').toLowerCase(),t=String(it.taxon||'').toLowerCase();
+  return n===term?0:n.startsWith(term)?1:n.includes(term)?2:t.includes(term)?3:it.toxins.some(r=>String(r[3]+r[4]).toLowerCase().includes(term))?4:5};
+ return hit.sort((a,b)=>score(a)-score(b)||String(a.name||'').localeCompare(String(b.name||''),'ja'));
+}
+function guideChipD29E(kind,key){
+ const t=guideLabelsD29E[kind]?.[key],ja=locale()==='ja';
+ if(!t)return '';
+ const cls=kind==='risk'?(key==='high'?'bad':key==='mid'?'danger':'muted'):'tag';
+ return `<span class="${cls} guideChipD29E">${esc(ja?t[0]:t[1])}</span>`;
+}
 function book(){let ja=locale()==='ja',stats=regionStatsD15();const choices=[['all',ja?'すべて':'All'],['okinawa',ja?'沖縄':'Okinawa'],['japan',ja?'日本本土':'Japan mainland'],...(releaseD18==='development'?[['world',ja?'海外開発版':'Overseas preview']]:[])];open('毒・危険対象図鑑 '+activeCountD12(S.observed)+'/'+entries.length,`<div data-no-translate><div class="booklab">${btn('lexOpen14',locale()==='ja'?'📚 毒成分・作用辞典':'📚 Toxin dictionary','primary')}${btn('quizLabOpen',locale()==='ja'?'🧪 毒クイズラボ（863問・4段階・3D観察）':'🧪 Quiz lab (863 questions, 4 levels, 3D)')}${btn('quizDictOpen',locale()==='ja'?'📖 毒成分辞典（50項目）':'📖 Toxin dictionary (50 items)')}${btn('photoGuideD29',locale()==='ja'?'📷 実物写真図鑑（'+(window.DokuPhotosD29C?DokuPhotosD29C.count:0)+'種）':'📷 Photo guide ('+(window.DokuPhotosD29C?DokuPhotosD29C.count:0)+')')}</div><label>${ja?'地域':'Region'} <select id="bookRegionD15">${choices.map(([v,t])=>`<option value="${v}" ${bookRegionD15===v?'selected':''}>${t}</option>`).join('')}</select></label><label>${ja?'図鑑内検索（観察済みの名称）':'Search observed names'} <input id="guideSearchD18" type="search" autocomplete="off"></label><p id="regionStatsD15" class="muted">${choices.slice(1).map(([v,t])=>`${t}: ${stats[v].observed}/${stats[v].topics} · ${stats[v].questions} ${ja?'問':'questions'}`).join(' / ')}</p></div>`+entries.filter(e=>bookRegionD15==='all'||regionOfD15(e)===bookRegionD15).map(e=>{let seen=S.observed.includes(e.id), mastered=S.master.includes(e.id);return tile(seen?e.icon+' '+e.name:'🔒 未発見',seen?`<p class="${mastered?'good':'muted'}">${mastered?'対応マスター':'観察済み'}</p><p>${e.info}</p>${link(e)}${photoCardD29(e)}<button data-train="${e.id}">救助訓練を復習</button>`:'<p>地域を探索して観察しよう。</p>')}).join(''));$('lexOpen14').onclick=()=>toxinLexiconD14();$('quizLabOpen').onclick=()=>openQuizLab('lab',book);$('quizDictOpen').onclick=()=>openQuizLab('dict',book);$('photoGuideD29').onclick=()=>photoGalleryD29();$('guideSearchD18').oninput=()=>{const q=$('guideSearchD18').value.trim().toLocaleLowerCase();for(const tile of $('modalBody').querySelectorAll('.tile'))tile.hidden=!!q&&!tile.textContent.toLocaleLowerCase().includes(q)};$('bookRegionD15').onchange=()=>{bookRegionD15=$('bookRegionD15').value;book()};document.querySelectorAll('[data-specimen7]').forEach(b=>b.onclick=()=>openSpecimen7(entries.find(e=>e.id===b.dataset.specimen7),'book'));document.querySelectorAll('[data-train]').forEach(b=>b.onclick=()=>begin(entries.find(e=>e.id===b.dataset.train)))}
 let exhibitPage=0;function museumEntries(){return entries.filter(e=>S.master.includes(e.id)).slice(exhibitPage*16,exhibitPage*16+16)}
 function museum(){open('DOKU DOC MUSEUM · 仮想展示',`<p class="muted">対応をマスターした対象が展示されます。3D展示室は試作モデルです。</p><div class="grid">${entries.map(e=>tile(S.master.includes(e.id)?e.icon+' '+e.name:'🔒 未獲得',`<p>${S.master.includes(e.id)?'対応マスター':'救助訓練で解放'}</p>${S.master.includes(e.id)?`<button data-exhibit7="${e.id}">${locale()==='ja'?'🔍 3D観察':'🔍 3D observation'}</button>`:''}`)).join('')}</div><label>展示ページ <select id="exhibitPage">${Array.from({length:Math.max(1,Math.ceil(activeCountD12(S.master)/16))},(_,i)=>`<option value="${i}" ${i===exhibitPage?'selected':''}>${i+1}</option>`).join('')}</select></label>${btn('enterMuseum','3D展示室へ入る','primary')}`);document.querySelectorAll('[data-exhibit7]').forEach(b=>b.onclick=()=>openSpecimen7(entries.find(e=>e.id===b.dataset.exhibit7),'museumList'));$('enterMuseum').onclick=()=>{exhibitPage=Number($('exhibitPage').value);S.zone='museum';S.x=5;S.z=5;save();close();say('展示室へようこそ。地域ボタンから探索へ戻れます。')}}
@@ -579,7 +650,7 @@ function bedGain(){return bedActive()?.16:.4}
  function halt(){epoch++;pending=false;stopAmbient();stopFX();stopMusic();stopWater();stopBeds();lastPos=null;travel=0}
  function tick(){
   if(!S.effectsH||fxVolume()===0)stopFX();
-  if(!ctx||paused||document.hidden||!enabled()||ctx.state!=='running'){stopAmbient();stopMusic();stopWater();return}
+  if(!ctx||paused||document.hidden||!enabled()||ctx.state!=='running'){stopAmbient();stopMusic();stopWater();stopBeds();audioHintD29E();return}
   updateMusic();updateWater();updateBeds();
   const k=S.ambientF?zoneKey(S.zone):null;if(!k){stopAmbient();return}
   if(k===key&&ambient){bus.gain.setTargetAtTime(volume()*bedGain(),ctx.currentTime,.06);return}
@@ -620,11 +691,31 @@ function bedGain(){return bedActive()?.16:.4}
   if(travel>=step&&t-lastStep>=(swim?450:260)){travel=0;if(effect(swim?'swim':'step',t))lastStep=t}
  }
  function suspend(){paused=true;halt();if(ctx?.state==='running')ctx.suspend().catch(()=>{})}
- document.addEventListener('visibilitychange',()=>{if(document.hidden)suspend();else paused=false});
+ /* D29-E: iOS pauses WebAudio when the app loses focus or is interrupted by a call.
+    Resume on every return path; the next touch retries if WebKit still refuses. */
+ function resumeAudio(){if(!enabled()||document.hidden)return;paused=false;if(!ctx){unlock();return}try{const p=ctx.resume?.();if(p&&p.catch)p.catch(()=>{})}catch(e){}tick();audioHintD29E()}
+ let hintNode=null;
+ function audioHintD29E(){
+  try{
+   if(!window.webkit?.messageHandlers||!enabled())return;
+   if(ctx&&ctx.state==='running'){if(hintNode){hintNode.remove();hintNode=null}return}
+   if(!hintNode){hintNode=document.createElement('div');hintNode.id='audioHintD29E';
+    hintNode.textContent=locale()==='ja'?'🔇 画面をタップすると音が鳴ります':'🔇 Tap the screen to enable sound';
+    hintNode.style.cssText='position:fixed;z-index:9;top:calc(env(safe-area-inset-top,0px) + 6px);left:50%;transform:translateX(-50%);background:#102322e0;color:#f6e7b0;font-size:11px;padding:5px 10px;border-radius:99px;border:1px solid #f6e7b055;pointer-events:none';document.body.appendChild(hintNode)}
+  }catch(e){}}
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)suspend();else resumeAudio()});
+ window.addEventListener('pageshow',()=>resumeAudio());
+ window.addEventListener('focus',()=>resumeAudio());
+ document.addEventListener('doku-resume-audio',()=>resumeAudio());
+ window.dokuResumeAudio=resumeAudio;
+ window.dokuAudioDiagnostics=()=>Object.assign(AudioH.status(),{state:ctx?.state||'none',sampleRate:ctx?.sampleRate||0,baseLatency:ctx?.baseLatency??null,webAudio:!!(window.AudioContext||window.webkitAudioContext),iosBridge:!!window.webkit?.messageHandlers?.dokuSave,visibility:document.visibilityState});
  window.addEventListener('pagehide',suspend);
+ setTimeout(()=>audioHintD29E(),1500);
  for(const e of ['pointerdown','pointerup','touchend','click','keydown'])document.addEventListener(e,v=>{if(v.isTrusted&&enabled()&&(paused||!ctx||ctx.state!=='running'))unlock()},{passive:true,capture:true});
  setInterval(tick,350);
  const oldSuspend=window.dokuSuspend;window.dokuSuspend=()=>{suspend();oldSuspend?.()};
+ // D29-E: iOS can drop the context into 'interrupted' after a call or Siri; keep retrying.
+ try{const watch=()=>{if(ctx){ctx.onstatechange=()=>{if(enabled()&&!document.hidden&&ctx.state!=='running')setTimeout(resumeAudio,120)}}};setTimeout(watch,0)}catch(e){}
  return {unlock,tick,suspend,halt,volume,fxVolume,musicVolume,effect,movement,status:()=>({enabled:!!S.ambientF,volume:volume(),key,context:ctx?.state||'not-created',playing:!!ambient,loop:ambient?.loop||false,duration:ambient?.buffer?.duration||0,cached:[...cache.keys()],error,effects:!!S.effectsH,effectsVolume:fxVolume(),voices:fx.size,noiseBuffers:noiseCache.size,music:musicKey,recordedWater:waterKey,recordingAvailable:!!window.DokuRecordedI,recordedLoadState,recordedCache:recordedCache?.key||null,spatialWater:!!water?.pan,channels:ambient?.buffer?.numberOfChannels||0,recordedBeds:{loaded:!!window.DokuRecordedJ,state:bedScript,playing:[...bedLayers.keys()],cache:[...bedCache.keys()],bytes:bedBytes,pending:[...bedPending],error:bedError},bedMix:(bedZones[S.zone]||[]).map(([k,w])=>k+':'+w).join(',')})};
 })();
 const AmbientF=AudioH;

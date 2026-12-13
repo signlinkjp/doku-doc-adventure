@@ -13,6 +13,8 @@
   "release_blocked meshes are excluded (8) and recorded",
   "main game boots with no page error",
   "boot fetches no quiz-lab file",
+  "D29 manual 2D switch is hidden and disabled",
+  "D29 world is active in WebGL at menu entry",
   "quick menu shows both entries",
   "payload loads on first open only (863 questions / 20 meshes / 50 dictionary)",
   "bank carries no release_blocked mesh",
@@ -52,10 +54,10 @@
   "lab.js": 7036,
   "lab.css": 3127,
   "engine.js": 3322,
-  "ui.js": 8402,
+  "ui.js": 8445,
   "bank.js": 900617,
   "models.js": 2862648
  },
- "bootPayload": 1321404,
- "indexBytes": 23869
+ "bootPayload": 1413292,
+ "indexBytes": 26214
 }
